@@ -1,81 +1,83 @@
 <!DOCTYPE html>
 <html lang="zh-TW">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>站長專用 - 流量儀表板</title>
-    <style>
-        body { font-family: '微軟正黑體', sans-serif; background: #f0f4f8; padding: 20px; color: #333; }
-        .dashboard { max-width: 500px; margin: 0 auto; background: white; border-radius: 12px; padding: 25px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
-        h2 { text-align: center; color: #2c3e50; border-bottom: 2px solid #eee; padding-bottom: 15px; margin-top: 0; }
-        .row { display: flex; justify-content: space-between; align-items: center; padding: 15px 0; border-bottom: 1px dashed #eee; }
-        .row:last-child { border-bottom: none; }
-        .page-name { font-weight: bold; font-size: 15px; text-decoration: none; color: #0056b3; transition: 0.2s; }
-        .page-name:hover { color: #d9534f; text-decoration: underline; }
-        
-        /* 升級版的站長提醒區塊 */
-        .warning { background: #fff3cd; color: #856404; padding: 15px; border-radius: 8px; font-size: 13.5px; margin-bottom: 20px; text-align: justify; line-height: 1.6; border: 1px solid #ffeeba; }
-        
-        .retired { background-color: #f8f9fa; }
-        .retired .page-name { color: #6c757d; }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow">
+<title>站長專用 - 流量儀表板</title>
+<style>
+body{font-family:'微軟正黑體','PingFang TC',sans-serif;background:#f0f4f8;padding:20px;color:#333;margin:0}
+.dashboard{max-width:500px;margin:0 auto;background:#fff;border-radius:12px;padding:25px;box-shadow:0 4px 15px rgba(0,0,0,.05)}
+h2{text-align:center;color:#2c3e50;border-bottom:2px solid #eee;padding-bottom:15px;margin-top:0}
+.box{padding:15px;border-radius:8px;font-size:13.5px;margin-bottom:20px;line-height:1.6;border:1px solid}
+.warning{background:#fff3cd;color:#856404;border-color:#ffeeba}
+.owner{background:#e8f5e9;color:#256029;border-color:#c8e6c9}
+.owner.off{background:#fdecea;color:#8a2a24;border-color:#f5c6cb}
+.owner button{margin-top:8px;padding:8px 14px;border:0;border-radius:8px;background:#2c3e50;color:#fff;font-size:14px;cursor:pointer;font-family:inherit}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 0;border-bottom:1px dashed #eee}
+.row:last-child{border-bottom:none}
+.page-name{font-weight:bold;font-size:15px;text-decoration:none;color:#0056b3}
+.page-name:hover{color:#d9534f;text-decoration:underline}
+.row{flex-wrap:wrap}.links{display:flex;gap:6px;flex-shrink:0}.stat-link{font-size:12.5px;text-decoration:none;color:#fff;background:#79C83D;padding:6px 9px;border-radius:8px}.stat-link.open{background:#3b8fd9}.stat-link.ret{background:#e67e22}
+.retired .page-name{color:#6c757d}
+.retired .stat-link{background:#b0b0b0!important}
+</style>
 </head>
 <body>
-
 <div class="dashboard">
-    <h2>📊 網站流量儀表板</h2>
-    
-    <div class="warning">
-        💡 <b>內部人員總觀看次數：</b><br>
-        <!-- 這是專屬於儀表板自己的計數器，用紅色顯示 -->
-        <img src="https://hits.sh/cyc7925.github.io/taitung-poster/stats.html.svg?label=站長儀表板觀看總數&color=d9534f" alt="Admin Hits" style="margin-top: 8px; margin-bottom: 12px; display: block;">
-        
-        <b>🎯 如何算出真實點擊？</b><br>
-        只要把下方各網頁的數字，<b>減掉上面這個紅色的總數</b>，就是最真實的客人點擊量！<br><br>
-        <b>✨ 雲端同步無死角：</b><br>
-        因為這個網址只有內部知道，所以不管用哪台手機、哪個瀏覽器看報表，紅色的數字都會在雲端自動統一增加。
-    </div>
+  <h2>📊 網站流量儀表板</h2>
 
-    <div class="row">
-        <a href="index.html" class="page-name" target="_blank">🏠 首頁 (index.html)</a>
-        <img src="https://hits.sh/cyc7925.github.io/taitung-poster/index.html.svg?label=index.html&color=79C83D" alt="Hits">
-    </div>
-    
-    <div class="row">
-        <a href="about.html" class="page-name" target="_blank">ℹ️ 關於我們 (about.html)</a>
-        <img src="https://hits.sh/cyc7925.github.io/taitung-poster/about.html.svg?label=about.html&color=79C83D" alt="Hits">
-    </div>
+  <div id="owner" class="box owner">
+    <b>🧑‍💼 站長裝置狀態：</b><span id="owner-state"></span><br>
+    <span id="owner-desc"></span><br>
+    <button id="owner-btn" type="button"></button>
+  </div>
 
-    <div class="row">
-        <a href="spa.html" class="page-name" target="_blank">♨️ 溫泉介紹 (spa.html)</a>
-        <img src="https://hits.sh/cyc7925.github.io/taitung-poster/spa.html.svg?label=spa.html&color=79C83D" alt="Hits">
-    </div>
+  <div class="box warning">
+    <b>✅ 這個頁面不會幫任何網頁 +1。</b><br>
+    每頁有三個數字，點進去才會看到：<br>
+    <b>不重複</b>：同一裝置、同一頁、同一天（台灣時間）算 1 次。<br>
+    <b>重開</b>：關掉瀏覽器或分頁後重新打開算 1 次，重新整理不算。<br>
+    <b>回訪</b>：曾經看過、隔天以後又回來算 1 次（可視為覺得有用）。<br>
+    站長裝置完全不計。<br><br>
+    <b>⚠️ 注意：</b>每支手機、每個瀏覽器都要各按一次上方按鈕（或在任何頁面網址後面加 <code>?owner=1</code>）。舊的數字已包含過去的測試與儀表板點擊，只能當參考。
+  </div>
 
-    <div class="row">
-        <a href="gallery.html" class="page-name" target="_blank">📸 相簿畫廊 (gallery.html)</a>
-        <img src="https://hits.sh/cyc7925.github.io/taitung-poster/gallery.html.svg?label=gallery.html&color=79C83D" alt="Hits">
-    </div>
-
-    <div class="row">
-        <a href="2026.html" class="page-name" target="_blank">📅 2026 頁面 (2026.html)</a>
-        <img src="https://hits.sh/cyc7925.github.io/taitung-poster/2026.html.svg?label=2026.html&color=79C83D" alt="Hits">
-    </div>
-
-    <div class="row">
-        <a href="2027.html" class="page-name" target="_blank">🚀 2027 預告 (2027.html)</a>
-        <img src="https://hits.sh/cyc7925.github.io/taitung-poster/2027.html.svg?label=2027.html&color=79C83D" alt="Hits">
-    </div>
-
-    <div class="row">
-        <a href="A4.html" class="page-name" target="_blank">📄 A4 頁面 (A4.html)</a>
-        <img src="https://hits.sh/cyc7925.github.io/taitung-poster/A4.html.svg?label=A4.html&color=79C83D" alt="Hits">
-    </div>
-
-    <div class="row retired">
-        <a href="home.html" class="page-name" target="_blank">⚠️ 舊首頁備份 (home.html)</a>
-        <img src="https://hits.sh/cyc7925.github.io/taitung-poster/home.html.svg?label=home.html&color=b0b0b0" alt="Hits">
-    </div>
+  <div id="list"></div>
 </div>
 
+<script>
+var BASE='https://hits.sh/cyc7925.github.io/taitung-poster/';
+var pages=[
+  ['🏠 首頁','index.html'],['ℹ️ 關於我們','about.html'],['♨️ 溫泉介紹','spa.html'],
+  ['📸 相簿畫廊','gallery.html'],['📅 2026 頁面','2026.html'],['🚀 2027 預告','2027.html'],
+  ['📄 A4 頁面','A4.html'],['⚠️ 舊首頁備份','home.html',true]
+];
+var list=document.getElementById('list');
+pages.forEach(function(p){
+  var row=document.createElement('div');row.className='row'+(p[2]?' retired':'');
+  var a=document.createElement('a');a.className='page-name';a.href=p[1]+'?owner=1';a.target='_blank';a.rel='noopener';
+  a.textContent=p[0]+' ('+p[1]+')';
+  var w=document.createElement('div');w.className='links';
+  [['不重複','',p[1]],['重開','open ','open/'+p[1]],['回訪','ret ','return/'+p[1]]].forEach(function(x){
+    var s=document.createElement('a');s.className='stat-link '+x[1];s.href=BASE+x[2]+'/';s.target='_blank';s.rel='noopener';s.textContent=x[0];w.appendChild(s);
+  });
+  row.appendChild(a);row.appendChild(w);list.appendChild(row);
+});
+
+function isOwner(){try{return localStorage.getItem('ownerMode')==='1'}catch(e){return false}}
+function render(){
+  var on=isOwner(),box=document.getElementById('owner');
+  box.className='box owner'+(on?'':' off');
+  document.getElementById('owner-state').textContent=on?'已啟用（不計次）':'尚未啟用';
+  document.getElementById('owner-desc').textContent=on?'這台裝置瀏覽網站不會增加任何人數。':'這台裝置瀏覽網站仍會被算成客人，請先啟用。';
+  document.getElementById('owner-btn').textContent=on?'取消站長裝置':'將此裝置設為站長裝置';
+}
+document.getElementById('owner-btn').onclick=function(){
+  try{isOwner()?localStorage.removeItem('ownerMode'):localStorage.setItem('ownerMode','1')}catch(e){alert('此瀏覽器無法儲存設定')}
+  render();
+};
+render();
+</script>
 </body>
 </html>
