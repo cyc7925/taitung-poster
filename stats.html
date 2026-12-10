@@ -6,78 +6,100 @@
 <meta name="robots" content="noindex,nofollow">
 <title>站長專用 - 流量儀表板</title>
 <style>
-body{font-family:'微軟正黑體','PingFang TC',sans-serif;background:#f0f4f8;padding:20px;color:#333;margin:0}
-.dashboard{max-width:500px;margin:0 auto;background:#fff;border-radius:12px;padding:25px;box-shadow:0 4px 15px rgba(0,0,0,.05)}
-h2{text-align:center;color:#2c3e50;border-bottom:2px solid #eee;padding-bottom:15px;margin-top:0}
-.box{padding:15px;border-radius:8px;font-size:13.5px;margin-bottom:20px;line-height:1.6;border:1px solid}
-.warning{background:#fff3cd;color:#856404;border-color:#ffeeba}
-.owner{background:#e8f5e9;color:#256029;border-color:#c8e6c9}
-.owner.off{background:#fdecea;color:#8a2a24;border-color:#f5c6cb}
-.owner button{margin-top:8px;padding:8px 14px;border:0;border-radius:8px;background:#2c3e50;color:#fff;font-size:14px;cursor:pointer;font-family:inherit}
-.row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 0;border-bottom:1px dashed #eee}
-.row:last-child{border-bottom:none}
-.page-name{font-weight:bold;font-size:15px;text-decoration:none;color:#0056b3}
-.page-name:hover{color:#d9534f;text-decoration:underline}
-.row{flex-wrap:wrap}.links{display:flex;gap:6px;flex-shrink:0}.stat-link{font-size:12.5px;text-decoration:none;color:#fff;background:#79C83D;padding:6px 9px;border-radius:8px}.stat-link.open{background:#3b8fd9}.stat-link.ret{background:#e67e22}
-.retired .page-name{color:#6c757d}
-.retired .stat-link{background:#b0b0b0!important}
+body{font-family:'微軟正黑體','PingFang TC',sans-serif;background:#f0f4f8;padding:16px;color:#333;margin:0}
+.dashboard{max-width:520px;margin:0 auto;background:#fff;border-radius:12px;padding:20px;box-shadow:0 4px 15px rgba(0,0,0,.05)}
+h2{text-align:center;color:#2c3e50;margin:0 0 6px}
+.time{text-align:center;font-size:14px;color:#555;margin-bottom:14px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:10px 4px;text-align:center;border-bottom:1px dashed #e3e3e3}
+th{font-size:13px;color:#fff}
+th:first-child,td:first-child{text-align:left}
+th.n{background:#2c3e50;border-radius:6px 0 0 0}
+th.u{background:#79C83D}th.o{background:#3b8fd9}th.r{background:#e67e22}th.p{background:#8e5bd4;border-radius:0 6px 0 0}
+td.name a{color:#0056b3;text-decoration:none;font-weight:bold}
+td.num{font-weight:bold;font-size:16px}
+tr.retired td{color:#999;background:#f8f9fa}tr.retired a{color:#999!important}
+.note{font-size:12.5px;line-height:1.6;color:#666;margin-top:14px}
+.legend{background:#fff3cd;color:#856404;border:1px solid #ffeeba;border-radius:8px;padding:10px 12px;font-size:12.5px;line-height:1.6;margin-top:14px}
+.bar{display:flex;gap:8px;margin-top:14px}
+.bar button{flex:1;padding:10px;border:0;border-radius:8px;background:#2c3e50;color:#fff;font-size:14px;font-family:inherit;cursor:pointer}
+.bar button.off{background:#c0392b}
+#owner{text-align:center;font-size:13px;margin-top:8px;color:#256029}
+#owner.off{color:#8a2a24}
 </style>
 </head>
 <body>
 <div class="dashboard">
   <h2>📊 網站流量儀表板</h2>
+  <div class="time" id="time">讀取中…</div>
 
-  <div id="owner" class="box owner">
-    <b>🧑‍💼 站長裝置狀態：</b><span id="owner-state"></span><br>
-    <span id="owner-desc"></span><br>
+  <table>
+    <thead><tr><th class="n">頁面</th><th class="u">不重複</th><th class="o">重開</th><th class="r">回訪</th><th class="p">回訪率</th></tr></thead>
+    <tbody id="body"></tbody>
+  </table>
+
+  <div class="legend">
+    <b>不重複</b>：同一裝置、同一頁、同一天算 1 次<br>
+    <b>重開</b>：關掉瀏覽器或分頁後重新打開算 1 次<br>
+    <b>回訪</b>：看過、隔天以後再回來算 1 次<br>
+    <b>回訪率</b>＝回訪 ÷ 不重複
+  </div>
+
+  <div class="bar">
+    <button id="refresh" type="button">🔄 重新讀取</button>
     <button id="owner-btn" type="button"></button>
   </div>
-
-  <div class="box warning">
-    <b>✅ 這個頁面不會幫任何網頁 +1。</b><br>
-    每頁有三個數字，點進去才會看到：<br>
-    <b>不重複</b>：同一裝置、同一頁、同一天（台灣時間）算 1 次。<br>
-    <b>重開</b>：關掉瀏覽器或分頁後重新打開算 1 次，重新整理不算。<br>
-    <b>回訪</b>：曾經看過、隔天以後又回來算 1 次（可視為覺得有用）。<br>
-    站長裝置完全不計。<br><br>
-    <b>⚠️ 注意：</b>每支手機、每個瀏覽器都要各按一次上方按鈕（或在任何頁面網址後面加 <code>?owner=1</code>）。舊的數字已包含過去的測試與儀表板點擊，只能當參考。
-  </div>
-
-  <div id="list"></div>
+  <div id="owner"></div>
+  <div class="note">開啟本頁只「讀取」數字，不會幫任何頁面增加次數。截圖時請連同上方時間一起截。每支手機、每個瀏覽器都要各自設定一次站長裝置。</div>
 </div>
 
 <script>
-var BASE='https://hits.sh/cyc7925.github.io/taitung-poster/';
-var pages=[
-  ['🏠 首頁','index.html'],['ℹ️ 關於我們','about.html'],['♨️ 溫泉介紹','spa.html'],
-  ['📸 相簿畫廊','gallery.html'],['📅 2026 頁面','2026.html'],['🚀 2027 預告','2027.html'],
-  ['📄 A4 頁面','A4.html'],['⚠️ 舊首頁備份','home.html',true]
-];
-var list=document.getElementById('list');
+var API='https://countapi.mileshilliard.com/api/v1/get/';
+var pages=[['🏠 首頁','index'],['ℹ️ 關於','about'],['♨️ 溫泉','spa'],['📸 相簿','gallery'],['📅 2026','2026'],['🚀 2027','2027'],['📄 A4','A4'],['⚠️ 舊首頁','home',true]];
+var body=document.getElementById('body');
+
 pages.forEach(function(p){
-  var row=document.createElement('div');row.className='row'+(p[2]?' retired':'');
-  var a=document.createElement('a');a.className='page-name';a.href=p[1]+'?owner=1';a.target='_blank';a.rel='noopener';
-  a.textContent=p[0]+' ('+p[1]+')';
-  var w=document.createElement('div');w.className='links';
-  [['不重複','',p[1]],['重開','open ','open/'+p[1]],['回訪','ret ','return/'+p[1]]].forEach(function(x){
-    var s=document.createElement('a');s.className='stat-link '+x[1];s.href=BASE+x[2]+'/';s.target='_blank';s.rel='noopener';s.textContent=x[0];w.appendChild(s);
-  });
-  row.appendChild(a);row.appendChild(w);list.appendChild(row);
+  var tr=document.createElement('tr');if(p[2])tr.className='retired';
+  tr.innerHTML='<td class="name"><a href="'+p[1]+'.html?owner=1" target="_blank" rel="noopener">'+p[0]+'</a></td>'+
+    '<td class="num" id="'+p[1]+'-u">…</td><td class="num" id="'+p[1]+'-o">…</td><td class="num" id="'+p[1]+'-r">…</td><td id="'+p[1]+'-p">…</td>';
+  body.appendChild(tr);
 });
+
+function read(page,t){
+  return fetch(API+'tp-'+page+'-'+t,{cache:'no-store'}).then(function(r){
+    if(r.status===404)return 0;
+    if(!r.ok)throw 0;
+    return r.json().then(function(j){var n=parseInt(j.value,10);return isNaN(n)?0:n});
+  }).catch(function(){return null});
+}
+function set(id,v){document.getElementById(id).textContent=(v===null?'—':v)}
+
+function load(){
+  document.getElementById('time').textContent='讀取中…';
+  var jobs=pages.map(function(p){
+    return Promise.all([read(p[1],'u'),read(p[1],'o'),read(p[1],'r')]).then(function(v){
+      set(p[1]+'-u',v[0]);set(p[1]+'-o',v[1]);set(p[1]+'-r',v[2]);
+      set(p[1]+'-p',(v[0]&&v[2]!==null)?Math.round(v[2]/v[0]*100)+'%':(v[0]===0?'0%':null));
+    });
+  });
+  Promise.all(jobs).then(function(){
+    document.getElementById('time').textContent='截圖時間：'+new Date().toLocaleString('zh-TW',{timeZone:'Asia/Taipei',hour12:false});
+  });
+}
 
 function isOwner(){try{return localStorage.getItem('ownerMode')==='1'}catch(e){return false}}
 function render(){
-  var on=isOwner(),box=document.getElementById('owner');
-  box.className='box owner'+(on?'':' off');
-  document.getElementById('owner-state').textContent=on?'已啟用（不計次）':'尚未啟用';
-  document.getElementById('owner-desc').textContent=on?'這台裝置瀏覽網站不會增加任何人數。':'這台裝置瀏覽網站仍會被算成客人，請先啟用。';
-  document.getElementById('owner-btn').textContent=on?'取消站長裝置':'將此裝置設為站長裝置';
+  var on=isOwner(),b=document.getElementById('owner-btn'),o=document.getElementById('owner');
+  b.textContent=on?'取消站長裝置':'設為站長裝置';b.className=on?'':'off';
+  o.textContent=on?'🧑‍💼 此裝置為站長裝置（瀏覽不計次）':'⚠️ 此裝置尚未設為站長裝置（瀏覽會被算成客人）';
+  o.className=on?'':'off';
 }
 document.getElementById('owner-btn').onclick=function(){
   try{isOwner()?localStorage.removeItem('ownerMode'):localStorage.setItem('ownerMode','1')}catch(e){alert('此瀏覽器無法儲存設定')}
   render();
 };
-render();
+document.getElementById('refresh').onclick=load;
+render();load();
 </script>
 </body>
 </html>
