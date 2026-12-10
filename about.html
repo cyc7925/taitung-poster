@@ -1,301 +1,196 @@
 <!DOCTYPE html>
 <html lang="zh-TW">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-    <title>關於東泳記 - 東泳記泳裝店</title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/justfont/open-huninn-font/font.css">
-    
-    <style>
-        :root {
-            --bg-yellow: #FFF9E6;    
-            --ink-dark: #2C3E50;     
-            --pop-blue: #4ECDC4;     
-            --pop-pink: #FF6B6B;     
-            --pop-yellow: #FFE66D;   
-            --text-scale: 1;   
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>關於東泳記 - 東泳記泳裝店</title>
+<meta name="description" content="東泳記泳裝店位於台東知本溫泉路，提供平價泳裝、優惠溫泉券、泳具與各式泳圈。這裡有本店位置、交通指引與地圖。">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/justfont/open-huninn-font/font.css">
+<script>
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;
+j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-ML95KLKB');
+</script>
+<style>
+:root{--ink-dark:#2C3E50;--pop-blue:#4ECDC4;--pop-pink:#FF6B6B;--pop-yellow:#FFE66D;--text-scale:1}
+*{-webkit-tap-highlight-color:transparent}
+body{background:linear-gradient(180deg,#A8E6CF 0%,#E0F7FA 30%,#FFF9E6 70%,#FFF9E6 100%);color:var(--ink-dark);font-family:'jf-openhuninn-1.1','PingFang TC','Microsoft JhengHei',sans-serif;margin:0;padding:0;-webkit-text-size-adjust:100%;min-height:100vh}
+.container{max-width:500px;margin:0 auto;padding:10px 15px 90px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--pop-pink);outline-offset:2px}
+.info-link{color:var(--pop-pink);text-decoration:underline}
+.pink{color:var(--pop-pink)}
 
-        body {
-            /* 明顯的藍綠色漸層，往下融入溫暖的淡黃色 */
-            background: linear-gradient(180deg, #A8E6CF 0%, #E0F7FA 30%, #FFF9E6 70%, #FFF9E6 100%);
-            color: var(--ink-dark);
-            font-family: 'jf-openhuninn-1.1', sans-serif;
-            margin: 0; padding: 0; -webkit-text-size-adjust: 100%;
-            min-height: 100vh;
-        }
+.sticky-navbar{position:sticky;top:0;z-index:100;height:max(80px,calc(60px + env(safe-area-inset-top)));box-sizing:border-box;background:#fff;border-bottom:3px solid var(--ink-dark);padding:max(10px,env(safe-area-inset-top)) 15px 10px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 4px 0 rgba(0,0,0,.05)}
+.nav-info{display:flex;flex-direction:column;gap:2px;overflow:hidden}
+.nav-store{font-size:calc(22px*var(--text-scale));font-weight:bold;color:var(--pop-pink);letter-spacing:1px;line-height:1.1;white-space:nowrap}
+.nav-loc{color:var(--ink-dark);text-decoration:none;font-size:calc(13px*var(--text-scale));font-weight:bold;white-space:nowrap}
+.btn-call{background:var(--pop-yellow);border:3px solid var(--ink-dark);border-radius:12px;padding:8px 10px;font-size:calc(13px*var(--text-scale));font-weight:bold;color:var(--ink-dark);text-decoration:none;white-space:nowrap;flex-shrink:0;box-shadow:2px 2px 0 var(--ink-dark);display:flex;align-items:center;gap:4px}
+.btn-call:active{transform:translate(2px,2px);box-shadow:none}
 
-        .container { max-width: 500px; margin: 0 auto; padding: 10px 15px 90px 15px; }
+.emoji-cluster{text-align:center;margin:5px 0 10px;user-select:none}
+.emo-group{display:inline-block;position:relative}
+.e-ring{display:inline-block;font-size:32px;position:relative;animation:float1 3s ease-in-out infinite}
+.e-bikini{display:inline-block;font-size:42px;position:relative;z-index:2;animation:float2 3s ease-in-out .5s infinite}
+.e-goggles{display:inline-block;font-size:30px;position:relative;animation:float3 3s ease-in-out 1s infinite}
+.e-onepiece{display:block;font-size:30px;margin-top:-15px;animation:float4 3s ease-in-out 1.5s infinite}
+.e-sparkle,.e-sparkle-left{position:absolute;top:-8px;font-size:20px;text-shadow:0 0 5px rgba(255,215,0,.8)}
+.e-sparkle{right:-15px;transform:rotate(10deg)}
+.e-sparkle-left{left:-15px;transform:rotate(-20deg)}
+@keyframes float1{0%,100%{transform:rotate(-15deg) translate(-5px,-5px)}50%{transform:rotate(-15deg) translate(-5px,-10px)}}
+@keyframes float2{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes float3{0%,100%{transform:rotate(15deg) translate(5px,-10px)}50%{transform:rotate(15deg) translate(5px,-15px)}}
+@keyframes float4{0%,100%{transform:rotate(15deg) translate(25px,-15px)}50%{transform:rotate(15deg) translate(25px,-20px)}}
+@media (prefers-reduced-motion:reduce){.e-ring,.e-bikini,.e-goggles,.e-onepiece{animation:none}}
 
-        /* === 頂部導覽列 === */
-        .sticky-navbar {
-            position: sticky; top: 0; z-index: 100;
-            height: max(80px, calc(60px + env(safe-area-inset-top))); box-sizing: border-box; 
-            background: white; border-bottom: 3px solid var(--ink-dark);
-            padding: max(10px, env(safe-area-inset-top)) 15px 10px 15px; display: flex; align-items: center; justify-content: space-between;
-            box-shadow: 0 4px 0px rgba(0,0,0,0.05);
-        }
-        .nav-info { display: flex; flex-direction: column; gap: 2px; overflow: hidden; }
-        .nav-store { font-size: calc(22px * var(--text-scale)); font-weight: bold; color: var(--pop-pink); letter-spacing: 1px; line-height: 1.1; white-space: nowrap; }
-        .nav-loc { color: var(--ink-dark); text-decoration: none; font-size: calc(13px * var(--text-scale)); font-weight: bold; display: inline-block; white-space: nowrap; }
+.store-intro-clean{padding:0 10px;margin:2px 0 20px;font-size:calc(15.5px*var(--text-scale));line-height:1.6;color:#444;text-align:justify}
+.intro-title{font-size:calc(17px*var(--text-scale));font-weight:bold;color:var(--pop-pink);margin-bottom:8px}
+.intro-text{letter-spacing:-.2px;line-height:1.5}
+.section-title{font-size:calc(17px*var(--text-scale));font-weight:bold;margin:0 0 12px;display:flex;align-items:center;gap:6px}
+.section-divider{border-top:2px dashed rgba(176,190,197,.6);margin:30px 5px 20px}
 
-        .btn-call {
-            background: var(--pop-yellow); border: 3px solid var(--ink-dark); border-radius: 12px; padding: 8px 10px; 
-            font-size: calc(13px * var(--text-scale)); font-weight: bold; color: var(--ink-dark); text-decoration: none; transition: 0.2s;
-            white-space: nowrap; flex-shrink: 0; box-shadow: 2px 2px 0px var(--ink-dark); display: flex; align-items: center; gap: 4px;
-        }
-        .btn-call:active { transform: translate(2px,2px); box-shadow: 0px 0px 0px var(--ink-dark); }
+.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:5px}
+.product-card{background:#fff;border:2.5px solid var(--pop-pink);border-radius:12px;padding:18px 5px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:2px 2px 0 rgba(255,107,107,.2)}
+.product-icon{font-size:calc(32px*var(--text-scale));margin-bottom:8px;line-height:1}
+.product-name{font-size:calc(14.5px*var(--text-scale));font-weight:bold}
 
-        /* === 動畫與 Emoji === */
-        .emoji-cluster { text-align: center; margin-top: 5px; margin-bottom: 10px; user-select: none; }
-        .emo-group { display: inline-block; position: relative; }
-        .e-ring { display: inline-block; font-size: 32px; transform: rotate(-15deg) translate(-5px, -5px); animation: float1 3s ease-in-out infinite; position: relative; }
-        .e-bikini { display: inline-block; font-size: 42px; position: relative; z-index: 2; animation: float2 3s ease-in-out infinite 0.5s; }
-        .e-goggles { display: inline-block; font-size: 30px; transform: rotate(15deg) translate(5px, -10px); position: relative; animation: float3 3s ease-in-out infinite 1s; }
-        .e-sparkle { position: absolute; top: -10px; right: -15px; font-size: 20px; transform: rotate(10deg); color: #FFD700; text-shadow: 0 0 5px rgba(255,215,0,0.8); }
-        .e-sparkle-left { position: absolute; top: -5px; left: -15px; font-size: 20px; transform: rotate(-20deg); color: #FFD700; text-shadow: 0 0 5px rgba(255,215,0,0.8); }
-        .e-onepiece { display: block; font-size: 30px; transform: rotate(15deg) translate(25px, -15px); margin-top: -15px; animation: float4 3s ease-in-out infinite 1.5s; }
+.map-box{margin:20px 0;border-radius:16px;overflow:hidden;border:3px solid var(--ink-dark);box-shadow:4px 4px 0 rgba(44,62,80,.15)}
+.map-box iframe{border:0;display:block;width:100%;height:450px}
+.review{text-align:center;margin:10px 15px 20px;font-size:calc(16.5px*var(--text-scale));color:#555;line-height:1.5}
+.review a{color:#D9534F;font-weight:900;text-decoration:none;display:block;margin-top:5px}
+.slogan-area{text-align:center;margin-top:25px}
+.slogan-sub{font-size:calc(14px*var(--text-scale));font-weight:bold;color:#555;margin-bottom:6px}
+.footer-text{font-size:calc(13px*var(--text-scale));font-weight:bold}
 
-        @keyframes float1 { 0%, 100% { transform: rotate(-15deg) translate(-5px, -5px); } 50% { transform: rotate(-15deg) translate(-5px, -10px); } }
-        @keyframes float2 { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
-        @keyframes float3 { 0%, 100% { transform: rotate(15deg) translate(5px, -10px); } 50% { transform: rotate(15deg) translate(5px, -15px); } }
-        @keyframes float4 { 0%, 100% { transform: rotate(15deg) translate(25px, -15px); } 50% { transform: rotate(15deg) translate(25px, -20px); } }
+@media (min-width:768px){
+.container{max-width:800px;padding:30px 40px}
+.nav-store{font-size:26px}
+.product-grid{grid-template-columns:repeat(6,1fr)}
+}
 
-        /* === 內容區塊 (字體放大版) === */
-        .store-intro-clean {
-            padding: 0 10px; margin-top: 2px; margin-bottom: 20px;
-            font-size: calc(15.5px * var(--text-scale)); /* 從12.5px放大到15.5px */
-            line-height: 1.6; color: #444; text-align: justify;
-        }
-        .intro-title { font-size: calc(17px * var(--text-scale)); font-weight: bold; color: var(--pop-pink); margin-bottom: 8px; }
-        
-        .section-title { 
-            font-size: calc(17px * var(--text-scale)); font-weight: bold; color: var(--ink-dark); 
-            margin: 0 0 12px 0; display: flex; align-items: center; gap: 6px; 
-        }
-        
-        .product-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 5px; }
-        .product-card { 
-            background: white; border: 2.5px solid var(--pop-pink); border-radius: 12px; 
-            padding: 18px 5px; text-align: center; display: flex; flex-direction: column; 
-            align-items: center; justify-content: center;
-            box-shadow: 2px 2px 0px rgba(255, 107, 107, 0.2); transition: 0.2s;
-        }
-        .product-icon { font-size: calc(32px * var(--text-scale)); margin-bottom: 8px; line-height: 1; }
-        .product-name { font-size: calc(14.5px * var(--text-scale)); font-weight: bold; color: var(--ink-dark); }
+.font-floater{position:fixed;bottom:0;left:0;width:100%;display:flex;justify-content:space-around;background:rgba(255,255,255,.95);border-top:1.5px solid rgba(44,62,80,.2);border-radius:16px 16px 0 0;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);z-index:990;box-shadow:0 -2px 10px rgba(0,0,0,.05);padding:8px 0 calc(8px + env(safe-area-inset-bottom))}
+.font-floater button,.font-floater a{background:transparent;border:none;padding:8px 0;font-size:16px;font-weight:bold;font-family:inherit;color:#666;cursor:pointer;text-decoration:none;text-align:center;flex:1}
+.font-floater>*:not(:last-child){border-right:1px solid rgba(0,0,0,.08)}
+.font-floater>*:active{background:#F0F0F0;color:var(--pop-pink)}
+.menu-btn{color:var(--pop-pink)!important;font-weight:900!important;font-size:22px!important}
 
-        .section-divider { border-top: 2px dashed rgba(176, 190, 197, 0.6); margin: 30px 5px 20px 5px; }
-
-        .slogan-area { text-align: center; margin-top: 25px; }
-        .slogan-sub { font-size: calc(14px * var(--text-scale)); font-weight: bold; color: #555; margin-bottom: 6px; }
-        .footer-text { font-size: calc(13px * var(--text-scale)); font-weight: bold; color: var(--ink-dark); }
-
-        @media (min-width: 768px) {
-            .container { max-width: 800px; padding: 30px 40px; }
-            .nav-store { font-size: 26px; }
-            .product-grid { grid-template-columns: repeat(6, 1fr); }
-        }
-
-        /* === 底部工具列 (精簡為6個按鈕，觸控空間更大) === */
-        .font-floater {
-            position: fixed; 
-            bottom: 0; left: 0; width: 100%; 
-            display: flex; flex-direction: row; justify-content: space-around;
-            background: rgba(255, 255, 255, 0.95); 
-            border-top: 1.5px solid rgba(44, 62, 80, 0.2);
-            border-radius: 16px 16px 0 0; 
-            backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
-            z-index: 999; 
-            box-shadow: 0 -2px 10px rgba(0,0,0,0.05);
-            padding: 8px 0 calc(8px + env(safe-area-inset-bottom)) 0; 
-        }
-        .font-floater button, .font-floater a {
-            background: transparent; border: none; outline: none;
-            padding: 8px 0; font-size: 16px; font-weight: bold; font-family: inherit;
-            color: #666; cursor: pointer; transition: 0.2s; 
-            text-decoration: none; text-align: center; flex: 1; 
-        }
-        .font-floater button:not(:last-child), .font-floater a:not(:last-child) { border-right: 1px solid rgba(0,0,0,0.08); }
-        .font-floater button:active, .font-floater a:active { background: #F0F0F0; color: var(--pop-pink); }
-        
-        /* === 彈出式功能選單樣式 (極簡無框線版) === */
-        .menu-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); z-index: 995; opacity: 0; visibility: hidden; transition: 0.3s ease; }
-        .menu-overlay.active { opacity: 1; visibility: visible; }
-        
-        .popup-menu { position: fixed; bottom: -100%; left: 0; width: 100%; background: white; border-radius: 20px 20px 0 0; z-index: 999; transition: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.1); box-shadow: 0 -5px 20px rgba(0,0,0,0.1); padding-bottom: env(safe-area-inset-bottom); }
-        .popup-menu.active { bottom: 0; }
-        
-        .popup-header { display: flex; justify-content: space-between; align-items: center; padding: 15px 20px; border-bottom: 1px solid #eee; }
-        .popup-title { font-size: calc(16px * var(--text-scale)); font-weight: bold; color: var(--ink-dark); }
-        .close-btn { background: #f0f0f0; border: none; width: 30px; height: 30px; border-radius: 15px; font-weight: bold; color: #555; cursor: pointer; }
-        
-        .popup-content { padding: 5px 20px 25px 20px; display: flex; flex-direction: column; }
-        
-        .menu-link-clean { display: block; padding: 16px 10px; border-bottom: 1px dashed #e0e0e0; text-decoration: none; color: var(--ink-dark); font-weight: bold; font-size: calc(15px * var(--text-scale)); transition: 0.2s; }
-        .menu-link-clean:last-child { border-bottom: none; }
-        .menu-link-clean:active { background: #FFF9E6; color: var(--pop-pink); padding-left: 15px; }
-
-    </style>
+.menu-overlay{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:995;opacity:0;visibility:hidden;transition:.3s ease}
+.menu-overlay.active{opacity:1;visibility:visible}
+.popup-menu{position:fixed;bottom:0;left:0;width:100%;background:#fff;border-radius:20px 20px 0 0;z-index:999;transform:translateY(105%);visibility:hidden;transition:transform .35s ease,visibility .35s;box-shadow:0 -5px 20px rgba(0,0,0,.1);padding-bottom:env(safe-area-inset-bottom)}
+.popup-menu.active{transform:translateY(0);visibility:visible}
+.popup-header{display:flex;justify-content:space-between;align-items:center;padding:15px 20px;border-bottom:1px solid #eee}
+.popup-title{font-size:calc(16px*var(--text-scale));font-weight:bold}
+.close-btn{background:#f0f0f0;border:none;width:30px;height:30px;border-radius:15px;font-weight:bold;color:#555;cursor:pointer}
+.popup-content{padding:5px 20px 25px;display:flex;flex-direction:column}
+.menu-link-clean{display:block;padding:16px 10px;border-bottom:1px dashed #e0e0e0;text-decoration:none;color:var(--ink-dark);font-weight:bold;font-size:calc(15px*var(--text-scale))}
+.menu-link-clean:last-child{border-bottom:none}
+.menu-link-clean:active{background:#FFF9E6;color:var(--pop-pink)}
+</style>
 </head>
 <body>
 
-<!-- === 頂部導覽列 === -->
 <div class="sticky-navbar">
-    <div class="nav-info">
-        <div class="nav-store">東泳記泳裝店</div>
-        <a href="https://maps.app.goo.gl/YkHK24qn1kZsfBn38?g_st=ic" target="_blank" class="nav-loc">卑南鄉溫泉路370號🚗</a>
-    </div>
-    <a href="tel:0910557998" class="btn-call">📞 0910-557-998</a>
+  <div class="nav-info">
+    <div class="nav-store">東泳記泳裝店</div>
+    <a href="https://maps.app.goo.gl/YkHK24qn1kZsfBn38?g_st=ic" target="_blank" rel="noopener" class="nav-loc">卑南鄉溫泉路370號🚗</a>
+  </div>
+  <a href="tel:0910557998" class="btn-call">📞 0910-557-998</a>
 </div>
 
 <div class="container">
-    
-    <!-- 動畫與熱賣商品 -->
-    <div class="emoji-cluster">
-        <div class="emo-group">
-            <span class="e-ring">🛟<span class="e-sparkle-left">✨</span></span>
-            <span class="e-bikini">👙</span>
-            <span class="e-goggles">🥽<span class="e-sparkle">✨</span></span>
-            <span class="e-onepiece">🩱</span>
-        </div>
+
+  <div class="emoji-cluster" aria-hidden="true">
+    <div class="emo-group">
+      <span class="e-ring">🛟<span class="e-sparkle-left">✨</span></span>
+      <span class="e-bikini">👙</span>
+      <span class="e-goggles">🥽<span class="e-sparkle">✨</span></span>
+      <span class="e-onepiece">🩱</span>
     </div>
+  </div>
 
-    <div class="store-intro-clean">
-        <div style="letter-spacing: -0.2px;">
-            店內提供精選平價泳裝、優惠溫泉券、泳具週邊與大中小各式泳圈，讓您不傷荷包，就能輕鬆拿捏時尚穿搭。<br>
-        </div>
+  <div class="store-intro-clean">
+    <div class="intro-text">店內提供精選平價泳裝、優惠溫泉券、泳具週邊與大中小各式泳圈，讓您不傷荷包，就能輕鬆拿捏時尚穿搭。</div>
+  </div>
+
+  <div class="section-title"><span class="pink">🛍️</span> 本店熱賣商品</div>
+  <div class="product-grid">
+    <div class="product-card"><div class="product-icon">🎟️</div><div class="product-name">優惠溫泉券</div></div>
+    <div class="product-card"><div class="product-icon">👙</div><div class="product-name">精選泳裝</div></div>
+    <div class="product-card"><div class="product-icon">🥽</div><div class="product-name">泳具與配件</div></div>
+    <div class="product-card"><div class="product-icon">🛟</div><div class="product-name">各式泳圈</div></div>
+    <div class="product-card"><div class="product-icon">👶</div><div class="product-name">嬰幼兒童</div></div>
+    <div class="product-card"><div class="product-icon">🏖️</div><div class="product-name">玩水周邊</div></div>
+  </div>
+
+  <div class="section-divider"></div>
+  <div class="store-intro-clean">
+    <div class="intro-title">📍本店位置與交通指引</div>
+    <div class="intro-text">
+      本店位於溫泉路右側，不超過7-11東遊季門市。<br>
+      自行開車行經溫泉路，留意右手邊即可看見。<br>
+      若搭乘大眾交通工具，從<b><a href="https://maps.app.goo.gl/WWJ2iv5yCxNKcKRr8?g_st=ic" target="_blank" rel="noopener" class="info-link">知本車站</a></b>(距離約4.4公里)轉搭<b>公車<a href="https://www.taiwanbus.tw/eBUSPage/Query/QueryResult.aspx?rno=81290&rn=1747899072807&lan=C" target="_blank" rel="noopener" class="info-link">[8129]</a></b>至<b>東遊季站</b>下車步行約170公尺即可抵達；距YouBike站點只有短短50公尺，交通非常便利。<br>
+      從本店前往<b>東遊季溫泉區</b>約400公尺的距離。
     </div>
+  </div>
 
-    <div class="section-title"><span style="color:var(--pop-pink);">🛍️</span> 本店熱賣商品</div>
-    <div class="product-grid">
-        <div class="product-card">
-            <div class="product-icon">🎟️</div>
-            <div class="product-name">優惠溫泉券</div>
-        </div>
-        <div class="product-card">
-            <div class="product-icon">👙</div>
-            <div class="product-name">精選泳裝</div>
-        </div>
-        <div class="product-card">
-            <div class="product-icon">🥽</div>
-            <div class="product-name">泳具與配件</div>
-        </div>
-        <div class="product-card">
-            <div class="product-icon">🛟</div>
-            <div class="product-name">各式泳圈</div>
-        </div>
-        <div class="product-card">
-            <div class="product-icon">👶</div>
-            <div class="product-name">嬰幼兒童</div>
-        </div>
-        <div class="product-card">
-            <div class="product-icon">🏖️</div>
-            <div class="product-name">玩水周邊</div>
-        </div>
-    </div>
+  <div class="map-box">
+    <iframe title="東泳記泳裝店地圖" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3680.8607050580163!2d121.0228765!3d22.6962288!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x346fc9b770f6187f%3A0x5ae0913f6991da61!2z5p2x5rOz6KiY5rOz6KOd5bqX!5e0!3m2!1szh-TW!2stw!4v1796482968127!5m2!1szh-TW!2stw"></iframe>
+  </div>
 
-    <div class="section-divider"></div>
+  <div class="review">如果您也喜歡這份用心，歡迎給我們留個<a href="https://maps.app.goo.gl/QXSfAW5gbzAmZQbD6?g_st=ic" target="_blank" rel="noopener">有省錢/五星級⭐⭐⭐⭐⭐評論鼓勵დ</a></div>
 
-    <!-- 交通指引 -->
-    <div class="section-divider"></div>
-    <div class="store-intro-clean">
-        <div class="intro-title">📍本店位置與交通指引</div>
-        <div class="intro-text" style="letter-spacing: -0.2px; line-height: 1.45;">
-            本店位於溫泉路右側，不超過7-11東遊季門市。<br>
-            自行開車行經溫泉路，留意右手邊即可看見。<br>
-            若搭乘大眾交通工具，從<b><a href="https://maps.app.goo.gl/WWJ2iv5yCxNKcKRr8?g_st=ic" target="_blank" class="info-link">知本車站</a></b>(距離約4.4公里)轉搭<b>公車<a href="https://www.taiwanbus.tw/eBUSPage/Query/QueryResult.aspx?rno=81290&rn=1747899072807&lan=C" target="_blank" class="info-link">[8129]</a></b>至<b>東遊季站</b>下車步行約170公尺即可抵達；距YouBike站點只有短短50公尺，交通非常便利。<br>
-            從本店前往<b>東遊季溫泉區</b>約400公尺的距離。
-        </div>
-    </div>
-
-
-        <!-- 東泳記泳裝店 Google 地圖響應式區塊 -->
-<div style="margin-top: 20px; margin-bottom: 20px; border-radius: 16px; overflow: hidden; border: 3px solid var(--ink-dark); box-shadow: 4px 4px 0px rgba(44, 62, 80, 0.15);">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3680.8607050580163!2d121.0228765!3d22.6962288!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x346fc9b770f6187f%3A0x5ae0913f6991da61!2z5p2x5rOz6KiY5rOz6KOd5bqX!5e0!3m2!1szh-TW!2stw!4v1796482968127!5m2!1szh-TW!2stw" width="100%" height="450" style="border:0; display: block;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+  <div class="slogan-area">
+    <div class="slogan-sub"><span class="pink">♨️</span> 泡暖湯・穿泳裝・玩台東</div>
+    <div class="footer-text">慢下來，感受台東山海與人情的溫度 ❤️</div>
+  </div>
 </div>
 
-    
-    
-    <div style="text-align: center; margin: 10px 15px 20px 15px; font-size: calc(16.5px * var(--text-scale)); color: #555; line-height: 1.5;">
-        如果您也喜歡這份用心，歡迎給我們留個<a href="https://maps.app.goo.gl/QXSfAW5gbzAmZQbD6?g_st=ic" target="_blank" style="color: #D9534F; font-weight: 900; text-decoration: none; display: block; margin-top: 5px;">有省錢/五星級⭐⭐⭐⭐⭐評論鼓勵დ</a>
-    </div>
-    
-    <div class="slogan-area">
-        <div class="slogan-sub"><span style="color:var(--pop-pink);">♨️</span> 泡暖湯・穿泳裝・玩台東</div>
-        <div class="footer-text">慢下來，感受台東山海與人情的溫度 ❤️</div>
-    </div>
-
-</div>
-
-<!-- === 底部工具列 (主選單置中，3+1+3 對稱排版) === -->
 <div class="font-floater">
-    <!-- 左側：行動與位置 -->
-    <a href="tel:0910557998" title="撥打電話">📞</a>
-    <a href="https://maps.app.goo.gl/YkHK24qn1kZsfBn38?g_st=ic" target="_blank" title="導航">🚗</a>
-    <button onclick="scrollToTop()">🔝</button>
-
-    <!-- 正中間：功能選單 (字體稍微放大一點點，強調核心) -->
-    <button onclick="toggleMenu()" title="選單" style="color: var(--pop-pink); font-weight: 900; font-size: 22px;">☰</button>
-    
-    <!-- 右側：閱讀控制 -->
-    <button onclick="changeFont(-0.1)">A-</button>
-    <button onclick="resetFont()">A</button>
-    <button onclick="changeFont(0.1)">A+</button>
+  <a href="tel:0910557998" title="撥打電話" aria-label="撥打電話">📞</a>
+  <a href="https://maps.app.goo.gl/YkHK24qn1kZsfBn38?g_st=ic" target="_blank" rel="noopener" title="導航" aria-label="導航">🚗</a>
+  <button onclick="scrollToTop()" aria-label="回到頂端">🔝</button>
+  <button class="menu-btn" onclick="toggleMenu()" title="選單" aria-label="開啟選單">☰</button>
+  <button onclick="changeFont(-0.1)" aria-label="縮小字體">A-</button>
+  <button onclick="resetFont()" aria-label="還原字體">A</button>
+  <button onclick="changeFont(0.1)" aria-label="放大字體">A+</button>
 </div>
 
-
-
-<!-- === 彈出式功能選單 === -->
 <div id="menu-overlay" class="menu-overlay" onclick="toggleMenu()"></div>
 <div id="popup-menu" class="popup-menu">
-    <div class="popup-header">
-        <div class="popup-title">✨快速導覽</div>
-        <button class="close-btn" onclick="toggleMenu()">✕</button>
-    </div>
-    <div class="popup-content">
-        <a href="index.html" class="menu-link-clean">🏠 首頁</a>
-        <a href="about.html" class="menu-link-clean">ℹ️ 關於我們</a>
-        <a href="spa.html" class="menu-link-clean">♨️ 關於知本溫泉</a>
-        <a href="2026.html" class="menu-link-clean">📅 臺東近期活動</a>
-    </div>
+  <div class="popup-header">
+    <div class="popup-title">✨快速導覽</div>
+    <button class="close-btn" onclick="toggleMenu()" aria-label="關閉選單">✕</button>
+  </div>
+  <div class="popup-content">
+    <a href="index.html" class="menu-link-clean">🏠 首頁</a>
+    <a href="about.html" class="menu-link-clean">ℹ️ 關於我們</a>
+    <a href="spa.html" class="menu-link-clean">♨️ 關於知本溫泉</a>
+    <a href="2026.html" class="menu-link-clean">📅 2026年末活動倒數</a>
+    <a href="2027.html" class="menu-link-clean">🔮 2027活動預告</a>
+  </div>
 </div>
 
-<!-- === 腳本功能 === -->
 <script>
-    function toggleMenu() {
-        const menu = document.getElementById('popup-menu');
-        const overlay = document.getElementById('menu-overlay');
-        menu.classList.toggle('active');
-        overlay.classList.toggle('active');
-    }
-
-    let currentScale = parseFloat(localStorage.getItem('userFontScale')) || 1;
-    
-    function applyFontScale() {
-        document.documentElement.style.setProperty('--text-scale', currentScale);
-        localStorage.setItem('userFontScale', currentScale);
-    }
-    
-    function changeFont(step) {
-        currentScale += step;
-        currentScale = Math.round(currentScale * 10) / 10;
-        if (currentScale < 0.8) currentScale = 0.8;
-        if (currentScale > 1.2) currentScale = 1.2;
-        applyFontScale();
-    }
-    
-    function resetFont() {
-        currentScale = 1;
-        applyFontScale();
-    }
-
-    function scrollToTop() {
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-    }
-
-    applyFontScale();
+function toggleMenu(){
+  document.getElementById('popup-menu').classList.toggle('active');
+  document.getElementById('menu-overlay').classList.toggle('active');
+}
+var currentScale=1;
+try{currentScale=parseFloat(localStorage.getItem('userFontScale'))||1}catch(e){}
+function applyFontScale(){
+  document.documentElement.style.setProperty('--text-scale',currentScale);
+  try{localStorage.setItem('userFontScale',currentScale)}catch(e){}
+}
+function changeFont(step){
+  currentScale=Math.min(1.2,Math.max(0.8,Math.round((currentScale+step)*10)/10));
+  applyFontScale();
+}
+function resetFont(){currentScale=1;applyFontScale()}
+function scrollToTop(){window.scrollTo({top:0,behavior:'smooth'})}
+applyFontScale();
 </script>
-<!-- 隱藏的 Hits 計數器 (用來計算真實網頁瀏覽量) -->
-<img src="https://hits.sh/cyc7925.github.io/taitung-poster/about.html.svg" style="display:none;" alt="Hits">
+<img src="https://hits.sh/cyc7925.github.io/taitung-poster/about.html.svg" width="1" height="1" style="display:none" alt="" loading="lazy">
 </body>
 </html>
