@@ -1,489 +1,343 @@
-<!DOCTYPE html> 
+<!DOCTYPE html>
 <html lang="zh-TW">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-    <title>2027臺東縣近期活動資訊 - 東泳記泳裝店</title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/justfont/open-huninn-font/font.css">
-    
-    <style>
-        :root {
-            --bg-theme: #F0F8FF;     
-            --ink-dark: #1A365D;     
-            --pop-main: #3182CE;     
-            --pop-accent: #F6AD55;   
-            --pop-pink: #FF6B6B;     
-            --pop-yellow: #FFE66D;   
-            --pop-green: #A8E6CF;    
-            --pop-purple: #CBAACB;   
-            --text-scale: 1;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>2027臺東縣近期活動資訊 - 東泳記泳裝店</title>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/justfont/open-huninn-font/font.css">
+<script>
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;
+j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-ML95KLKB');
+</script>
+<style>
+:root{--bg-theme:#F0F8FF;--ink-dark:#1A365D;--pop-main:#3182CE;--pop-accent:#F6AD55;--pop-pink:#FF6B6B;--pop-yellow:#FFE66D;--pop-green:#A8E6CF;--pop-purple:#CBAACB;--text-scale:1}
+*{-webkit-tap-highlight-color:transparent}
+body{background-color:var(--bg-theme);color:var(--ink-dark);font-family:'jf-openhuninn-1.1','PingFang TC','Microsoft JhengHei',sans-serif;margin:0;padding:0;-webkit-text-size-adjust:100%}
+a:focus-visible,button:focus-visible{outline:3px solid var(--pop-main);outline-offset:2px}
+.container{max-width:500px;margin:0 auto;padding:0 15px}
 
-        body {
-            background-color: var(--bg-theme); color: var(--ink-dark);
-            font-family: 'jf-openhuninn-1.1', sans-serif;
-            margin: 0; padding: 0; -webkit-text-size-adjust: 100%;
-        }
+.sticky-navbar{position:sticky;top:0;z-index:100;height:max(80px,calc(60px + env(safe-area-inset-top)));box-sizing:border-box;background:#fff;border-bottom:3px solid var(--ink-dark);padding:max(10px,env(safe-area-inset-top)) 15px 10px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 4px 0 rgba(0,0,0,.05)}
+.nav-info{display:flex;flex-direction:column;gap:4px}
+.nav-store{font-size:calc(24px*var(--text-scale));font-weight:bold;color:var(--pop-main);letter-spacing:1px;line-height:1.1}
+.nav-loc{color:var(--ink-dark);text-decoration:none;font-size:calc(13px*var(--text-scale));font-weight:bold;display:inline-block;padding-bottom:1px}
+.btn-call{background:var(--pop-accent);border:3px solid var(--ink-dark);border-radius:12px;padding:8px 10px;font-size:calc(13px*var(--text-scale));font-weight:bold;color:var(--ink-dark);text-decoration:none;white-space:nowrap;flex-shrink:0;box-shadow:2px 2px 0 var(--ink-dark)}
+.btn-call:active{transform:translate(2px,2px);box-shadow:none}
 
-        .container { max-width: 500px; margin: 0 auto; padding: 0 15px; }
+.month-header{position:sticky;top:max(80px,calc(60px + env(safe-area-inset-top)));z-index:90;background-color:var(--bg-theme);padding:10px 15px 5px;margin:0 -15px;display:flex;flex-direction:column;gap:4px}
+.content-section{padding-bottom:90px}
+.timeline{border-left:4px dotted var(--pop-main);margin-left:20px;padding-left:25px;padding-bottom:5px;padding-top:5px}
+.event{position:relative;margin-bottom:25px}
+.event::before{content:'';position:absolute;left:-35px;top:15px;width:14px;height:14px;background:var(--pop-accent);border:4px solid var(--ink-dark);border-radius:50%}
 
-        /* === 店家導覽列 === */
-        .sticky-navbar {
-            position: sticky; top: 0; z-index: 100;
-            height: max(80px, calc(60px + env(safe-area-inset-top))); box-sizing: border-box; 
-            background: white; border-bottom: 3px solid var(--ink-dark);
-            padding: max(10px, env(safe-area-inset-top)) 15px 10px 15px; display: flex; align-items: center; justify-content: space-between;
-            box-shadow: 0 4px 0px rgba(0,0,0,0.05);
-        }
-        .nav-info { display: flex; flex-direction: column; gap: 4px; }
-        
-        .nav-store { font-size: calc(24px * var(--text-scale)); font-weight: bold; color: var(--pop-main); letter-spacing: 1px; line-height: 1.1; }
-        .nav-loc { color: var(--ink-dark); text-decoration: none; font-size: calc(13px * var(--text-scale)); font-weight: bold; display: inline-block; padding-bottom: 1px;}
-        
-        .btn-call {
-            background: var(--pop-accent); border: 3px solid var(--ink-dark); border-radius: 12px; padding: 8px 10px; 
-            font-size: calc(13px * var(--text-scale)); font-weight: bold; color: var(--ink-dark); text-decoration: none; transition: 0.2s;
-            white-space: nowrap; flex-shrink: 0; box-shadow: 2px 2px 0px var(--ink-dark);
-        }
-        .btn-call:active { transform: translate(2px,2px); box-shadow: 0px 0px 0px var(--ink-dark); }
+.event-card{background:#fff;border:3px solid var(--ink-dark);border-radius:16px;padding:15px;box-shadow:4px 4px 0 rgba(26,54,93,.15);transition:.4s ease-out;display:flex;flex-direction:column;align-items:flex-start;gap:8px;overflow:hidden}
+.event-card>a>img,.event-card>img{width:100%!important;max-width:100%;height:auto;display:block;border-radius:0;margin:0 -15px!important;padding:0!important;width:calc(100% + 30px)!important}
+.event-card>a:not(.event-loc){display:block;width:calc(100% + 30px);margin:-4px -15px 4px!important}
 
-        /* === 雙層月份子標題 === */
-        .month-header { 
-            position: sticky; top: max(80px, calc(60px + env(safe-area-inset-top))); z-index: 90; 
-            background-color: var(--bg-theme); 
-            padding: 10px 15px 5px 15px; 
-            margin: 0 -15px; 
-            display: flex; flex-direction: column; gap: 4px;
-        }
-        
-        .content-section { padding-bottom: 90px; } 
-        
-        .timeline { border-left: 4px dotted var(--pop-main); margin-left: 20px; padding-left: 25px; padding-bottom: 5px; padding-top: 5px;}
-        .event { position: relative; margin-bottom: 25px; }
-        .event::before {
-            content: ''; position: absolute; left: -35px; top: 15px; width: 14px; height: 14px;
-            background: var(--pop-accent); border: 4px solid var(--ink-dark); border-radius: 50%;
-        }
-        
-        /* === 活動卡片樣式 === */
-        .event-card { 
-            background: white; border: 3px solid var(--ink-dark); border-radius: 16px; 
-            padding: 15px; box-shadow: 4px 4px 0px rgba(26, 54, 93, 0.15); transition: 0.4s ease-out;
-            display: flex; flex-direction: column; align-items: flex-start; 
-            gap: 8px; overflow: hidden;
-        }
+.card-header{margin-bottom:2px;line-height:1.8}
+.event-date{font-weight:bold;font-size:calc(16px*var(--text-scale));margin-right:6px}
+.tag{font-size:calc(12px*var(--text-scale));padding:2px 8px;border-radius:8px;font-weight:bold;letter-spacing:.5px;border:2px solid var(--ink-dark);display:inline-block;vertical-align:middle;margin-right:4px;margin-bottom:4px}
+.tag-music{background:var(--pop-yellow)}
+.tag-market{background:var(--pop-pink);color:#fff}
+.tag-sport{background:var(--pop-main);color:#fff}
+.tag-art{background:var(--pop-green)}
+.event-title{font-size:calc(16px*var(--text-scale));font-weight:bold;line-height:1.3}
+.event-desc{font-size:calc(14px*var(--text-scale));color:#555;line-height:1.5}
+.event-loc{font-size:calc(13px*var(--text-scale));font-weight:bold;color:var(--ink-dark);background:#f0f4f8;padding:6px 12px;border-radius:8px;display:inline-block;text-decoration:none;border:1px solid #d1d9e6;transition:.2s;margin-top:4px;white-space:nowrap}
+.event-loc:active{background:#dce4ec;transform:scale(.97)}
 
-        .event-card > a > img, 
-        .event-card > img {
-            width: 100% !important; max-width: 100%; height: auto; display: block; border-radius: 0;
-            margin: 0 -15px !important; padding: 0 !important; width: calc(100% + 30px) !important;
-        }
-        .event-card > a:not(.event-loc) {
-            display: block; width: calc(100% + 30px); margin: -4px -15px 4px -15px !important;
-        }
-        
-        .card-header { margin-bottom: 2px; line-height: 1.8; }
-        .event-date { font-weight: bold; font-size: calc(16px * var(--text-scale)); color: var(--ink-dark); margin-right: 6px; }
-        
-        .tag { 
-            font-size: calc(12px * var(--text-scale)); padding: 2px 8px; border-radius: 8px; font-weight: bold; 
-            letter-spacing: 0.5px; border: 2px solid var(--ink-dark); 
-            display: inline-block; vertical-align: middle; margin-right: 4px; margin-bottom: 4px;
-        }
-        .tag-music { background: var(--pop-yellow); color: var(--ink-dark); } 
-        .tag-market { background: var(--pop-pink); color: white; }   
-        .tag-sport { background: var(--pop-main); color: white; }   
-        .tag-free { background: white; color: var(--pop-pink); }     
-        .tag-fee { background: var(--pop-purple); color: white; }     
-        .tag-art { background: var(--pop-green); color: var(--ink-dark); }
+.disclaimer{font-size:calc(13px*var(--text-scale));color:#888;font-weight:bold;line-height:1.5;text-align:left;margin:25px 15px;padding-top:20px;border-top:1px dashed #CCC}
+.home-btn{display:inline-block;background:#fff;border:3px solid var(--ink-dark);border-radius:15px;padding:10px 20px;font-size:calc(16px*var(--text-scale));font-weight:bold;color:var(--ink-dark);text-decoration:none;box-shadow:3px 3px 0 var(--ink-dark);margin-bottom:20px}
+.home-btn:active{transform:translate(2px,2px);box-shadow:none}
 
-        .event-title { font-size: calc(16px * var(--text-scale)); font-weight: bold; line-height: 1.3;}
-        .event-desc { font-size: calc(14px * var(--text-scale)); color: #555; line-height: 1.5; }
-        
-        .event-loc { 
-            font-size: calc(13px * var(--text-scale)); font-weight: bold; color: var(--ink-dark); 
-            background: #f0f4f8; padding: 6px 12px; border-radius: 8px; 
-            display: inline-block; text-decoration: none; border: 1px solid #d1d9e6;
-            transition: 0.2s; margin-top: 4px; white-space: nowrap;
-        }
-        .event-loc:active { background: #dce4ec; transform: scale(0.97); }
+.bottom-bar-wrapper{position:fixed;bottom:0;left:0;width:100%;background:rgba(255,255,255,.95);border-top:1.5px solid rgba(26,54,93,.2);border-radius:16px 16px 0 0;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);z-index:990;box-shadow:0 -4px 15px rgba(0,0,0,.05);display:flex;flex-direction:column}
+.slogan-footer{text-align:center;padding:8px 0 2px;display:flex;align-items:center;justify-content:center}
+.slogan-text{font-size:calc(13px*var(--text-scale));font-weight:bold;letter-spacing:1px}
+.font-floater{display:flex;justify-content:space-around;padding:6px 0 calc(8px + env(safe-area-inset-bottom));border-top:1px solid rgba(0,0,0,.05)}
+.font-floater button,.font-floater a{background:transparent;border:none;padding:4px 0;font-size:16px;font-weight:bold;font-family:inherit;color:#666;cursor:pointer;text-decoration:none;text-align:center;flex:1}
+.font-floater>*:not(:last-child){border-right:1px solid rgba(0,0,0,.08)}
+.font-floater>*:active{background:#F0F0F0;color:var(--pop-main)}
+.menu-btn{color:var(--pop-main)!important;font-weight:900!important;font-size:22px!important}
 
-        .disclaimer {
-            font-size: calc(13px * var(--text-scale)); color: #888; font-weight: bold; line-height: 1.5;
-            text-align: left; margin: 25px 15px; padding-top: 20px; border-top: 1px dashed #CCC;
-        }
+.menu-overlay{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:995;opacity:0;visibility:hidden;transition:.3s ease}
+.menu-overlay.active{opacity:1;visibility:visible}
+.popup-menu{position:fixed;bottom:0;left:0;width:100%;background:#fff;border-radius:20px 20px 0 0;z-index:999;transform:translateY(105%);visibility:hidden;transition:transform .35s ease,visibility .35s;box-shadow:0 -5px 20px rgba(0,0,0,.1);padding-bottom:env(safe-area-inset-bottom)}
+.popup-menu.active{transform:translateY(0);visibility:visible}
+.popup-header{display:flex;justify-content:space-between;align-items:center;padding:15px 20px;border-bottom:1px solid #eee}
+.popup-title{font-size:calc(16px*var(--text-scale));font-weight:bold}
+.close-btn{background:#f0f0f0;border:none;width:30px;height:30px;border-radius:15px;font-weight:bold;color:#555;cursor:pointer}
+.popup-content{padding:5px 20px 25px;display:flex;flex-direction:column}
+.menu-link-clean{display:block;padding:16px 10px;border-bottom:1px dashed #e0e0e0;text-decoration:none;color:var(--ink-dark);font-weight:bold;font-size:calc(15px*var(--text-scale))}
+.menu-link-clean:last-child{border-bottom:none}
+.menu-link-clean:active{background:var(--bg-theme);color:var(--pop-main)}
 
-        .home-btn {
-            display: inline-block; background: white; border: 3px solid var(--ink-dark); border-radius: 15px;
-            padding: 10px 20px; font-size: calc(16px * var(--text-scale)); font-weight: bold; color: var(--ink-dark);
-            text-decoration: none; box-shadow: 3px 3px 0px var(--ink-dark); transition: 0.2s; margin-bottom: 20px;
-        }
-        .home-btn:active { transform: translate(2px, 2px); box-shadow: 0px 0px 0px var(--ink-dark); }
-
-        .bottom-bar-wrapper { 
-            position: fixed; bottom: 0; left: 0; width: 100%; background: rgba(255, 255, 255, 0.95); 
-            border-top: 1.5px solid rgba(26, 54, 93, 0.2); border-radius: 16px 16px 0 0; 
-            backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); z-index: 990; 
-            box-shadow: 0 -4px 15px rgba(0,0,0,0.05); display: flex; flex-direction: column; 
-        }
-        
-        .slogan-footer { text-align: center; padding: 8px 0 2px 0; display: flex; align-items: center; justify-content: center; }
-        .slogan-text { font-size: calc(13px * var(--text-scale)); font-weight: bold; color: var(--ink-dark); letter-spacing: 1px; }
-
-        .font-floater { display: flex; flex-direction: row; justify-content: space-around; padding: 6px 0 calc(8px + env(safe-area-inset-bottom)) 0; border-top: 1px solid rgba(0,0,0,0.05); }
-        .font-floater button, .font-floater a { background: transparent; border: none; outline: none; padding: 4px 0; font-size: 16px; font-weight: bold; font-family: inherit; color: #666; cursor: pointer; transition: 0.2s; text-decoration: none; text-align: center; flex: 1; }
-        .font-floater button:not(:last-child), .font-floater a:not(:last-child) { border-right: 1px solid rgba(0,0,0,0.08); }
-        .font-floater button:active, .font-floater a:active { background: #F0F0F0; color: var(--pop-main); }
-        
-        .menu-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); z-index: 995; opacity: 0; visibility: hidden; transition: 0.3s ease; }
-        .menu-overlay.active { opacity: 1; visibility: visible; }
-        .popup-menu { position: fixed; bottom: -100%; left: 0; width: 100%; background: white; border-radius: 20px 20px 0 0; z-index: 999; transition: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.1); box-shadow: 0 -5px 20px rgba(0,0,0,0.1); padding-bottom: env(safe-area-inset-bottom); }
-        .popup-menu.active { bottom: 0; }
-        .popup-header { display: flex; justify-content: space-between; align-items: center; padding: 15px 20px; border-bottom: 1px solid #eee; }
-        .popup-title { font-size: calc(16px * var(--text-scale)); font-weight: bold; color: var(--ink-dark); }
-        .close-btn { background: #f0f0f0; border: none; width: 30px; height: 30px; border-radius: 15px; font-weight: bold; color: #555; cursor: pointer; }
-        .popup-content { padding: 5px 20px 25px 20px; display: flex; flex-direction: column; }
-        .menu-link-clean { display: block; padding: 16px 10px; border-bottom: 1px dashed #e0e0e0; text-decoration: none; color: var(--ink-dark); font-weight: bold; font-size: calc(15px * var(--text-scale)); transition: 0.2s; }
-        .menu-link-clean:last-child { border-bottom: none; }
-        .menu-link-clean:active { background: var(--bg-theme); color: var(--pop-main); padding-left: 15px; }
-
-        @media (min-width: 768px) {
-            .container { max-width: 800px; padding: 30px 40px; }
-            .nav-store { font-size: 26px; }
-        }
-    </style>
+@media (min-width:768px){.container{max-width:800px;padding:30px 40px}.nav-store{font-size:26px}}
+</style>
 </head>
 <body>
 
 <div class="sticky-navbar">
-    <div class="nav-info">
-        <div class="nav-store">東泳記泳裝店</div>
-        <a href="https://maps.google.com/?q=東泳記泳裝店" target="_blank" class="nav-loc">卑南鄉溫泉路370號🚗</a>
-    </div>
-    <a href="tel:0910557998" class="btn-call">📞 0910-557-998</a>
+  <div class="nav-info">
+    <div class="nav-store">東泳記泳裝店</div>
+    <a href="https://maps.google.com/?q=東泳記泳裝店" target="_blank" class="nav-loc">卑南鄉溫泉路370號🚗</a>
+  </div>
+  <a href="tel:0910557998" class="btn-call">📞 0910-557-998</a>
 </div>
 
 <div class="container">
-    <div class="content-section">
-        
-        <!-- 1月活動標題 -->
-        <div class="month-header">
-            <div style="font-size: calc(15px * var(--text-scale)); color: var(--pop-main); font-weight: bold; margin-bottom: -2px; line-height: 1; letter-spacing: 1px;">臺東縣近期活動資訊</div>
-            <div style="display: flex; align-items: flex-end;">
-                <div style="font-size: calc(20px * var(--text-scale)); font-weight: 900; color: #333; letter-spacing: 0.5px; white-space: nowrap; line-height: 1;">1月 January</div>
-                <div style="flex-grow: 1; border-bottom: 3px solid #90CDF4; margin-left: 12px; position: relative; height: 28px;">
-                    <div style="position: absolute; right: 15px; bottom: -2px; font-size: calc(32px * var(--text-scale)); font-weight: 900; color: var(--pop-main); font-style: italic; line-height: 1;">2027</div>
-                </div>
-            </div>
-        </div>
+<div class="content-section">
 
-        <div class="timeline">
-            <!-- 跨年活動 -->
-            <div class="event" data-end="0101">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">2026/12/31 - 2027/1/1</span>
-                        <span class="tag tag-music">跨年晚會</span>
-                        <span class="tag tag-art" style="background:#FF6B6B; color:white;">免費入場</span>
-                    </div>
-                    <div class="event-title">🎉2027台東跨年晚會－東漂去旅行</div>
-                    
-                    <a href="https://tour.taitung.gov.tw/image/57158/1024x768" target="_blank" style="display: block; margin: -4px -15px 4px -15px !important; border-radius: 0; overflow: hidden;">
-                        <img src="https://tour.taitung.gov.tw/image/57158/1024x768" alt="2027台東跨年晚會" style="width: 100%; display: block; border-radius: 0; margin: 0 !important; padding: 0 !important;">
-                    </a>
-                    
-                    <div class="event-desc">
-                        <div style="font-weight: bold; color: var(--ink-dark); margin-bottom: 6px;">⏰2026/12/31 17:30 起｜戶外萬人大合唱</div>
-                        
-                        <div style="background: #FFF0F5; border-left: 3px solid #E91E63; padding: 6px 10px; border-radius: 0 4px 4px 0; margin-bottom: 8px;">
-                            <div style="font-weight: bold; color: #C2185B; font-size: 13px;">🔥第2波卡司公布</div>
-                            <div style="font-size: 13px; color: #333; margin-top: 2px;"><b>告五人 Accusefive</b>🎤台東獨家熱唱50分鐘</div>
-                        </div>
-                        
-                        <div style="margin-bottom: 4px;">
-                            <span style="font-weight: bold; color: var(--ink-dark);">🎵第1波卡司：</span>徐佳瑩、蔡健雅、彭佳慧、韋禮安<br>
-                            <span style="font-size: 12px; color: #666;">🎤Full band形式演唱40分鐘以上</span>
-                        </div>
-                    </div>
-                    
-                    <a href="https://maps.google.com/?q=台東市國際地標" target="_blank" class="event-loc" style="margin-top: 8px;">📍 台東市國際地標</a>
-                </div>
-            </div>
-
-
-        </div>
-
-        <!-- 5月活動標題 -->
-        <div class="month-header">
-            <div style="font-size: calc(15px * var(--text-scale)); color: var(--pop-main); font-weight: bold; margin-bottom: -2px; line-height: 1; letter-spacing: 1px;">臺東縣近期活動資訊</div>
-            <div style="display: flex; align-items: flex-end;">
-                <div style="font-size: calc(20px * var(--text-scale)); font-weight: 900; color: #333; letter-spacing: 0.5px; white-space: nowrap; line-height: 1;">5月 May</div>
-                <div style="flex-grow: 1; border-bottom: 3px solid #90CDF4; margin-left: 12px; position: relative; height: 28px;">
-                    <div style="position: absolute; right: 15px; bottom: -2px; font-size: calc(32px * var(--text-scale)); font-weight: 900; color: var(--pop-main); font-style: italic; line-height: 1;">2027</div>
-                </div>
-            </div>
-        </div>
-
-        <div class="timeline">
-                       <!-- 5/9 金剛馬拉松 -->
-            <div class="event" data-end="0509">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">5/9</span>
-                        <span class="tag tag-sport" style="background:#4ECDC4; color:white;">馬拉松</span>
-                    </div>
-                    <div class="event-title">🏃‍♂️ 2027長濱雙浪金剛馬拉松</div>
-                    
-                    <a href="https://www.eastcoast-nsa.gov.tw/image/92571/1024x768" target="_blank" style="display: block; margin: -4px -15px !important; border-radius: 0; overflow: hidden;">
-                        <img src="https://www.eastcoast-nsa.gov.tw/image/92571/1024x768" alt="2027長濱雙浪金剛馬拉松" style="width: 100%; display: block; border-radius: 0; margin: 0 !important; padding: 0 !important;">
-                    </a>
-                    
-                    <div class="event-desc">
-                        <div style="font-weight: bold; color: var(--ink-dark); margin-bottom: 8px;">2027，準備好一起「運動一夏」了嗎？😎<br>日期先存起來，訓練可以開始，訂房也要準備開搶啦！</div>
-                        
-                        <div style="display: flex; align-items: flex-start; margin-bottom: 2px;">
-                            <span style="flex-shrink: 0; font-weight: bold;">📍 活動會場：</span>
-                            <div>台東長濱鄉長濱國小</div>
-                        </div>
-                        <div style="display: flex; align-items: flex-start; margin-bottom: 2px;">
-                            <span style="flex-shrink: 0; font-weight: bold;">📣 報名狀態：</span>
-                            <div style="color: #E74C3C; font-weight: bold;">活動詳情及報名資訊 敬請期待</div>
-                        </div>
-                    </div>
-                    
-                    <div style="display: flex; gap: 8px; margin-top: 15px;">
-                        <a href="https://maps.google.com/?q=台東縣長濱鄉長濱國小" target="_blank" class="event-loc" style="margin-top: 0; flex: 1; text-align: center;">📍 導航至會場</a>
-                        <a href="#" class="event-loc" style="margin-top: 0; background: #e0e0e0; border-color: #ccc; color: #666; flex: 1; text-align: center; pointer-events: none;">⏳ 報名尚未開放</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- 6月活動標題 -->
-        <div class="month-header">
-            <div style="font-size: calc(15px * var(--text-scale)); color: var(--pop-main); font-weight: bold; margin-bottom: -2px; line-height: 1; letter-spacing: 1px;">臺東縣近期活動資訊</div>
-            <div style="display: flex; align-items: flex-end;">
-                <div style="font-size: calc(20px * var(--text-scale)); font-weight: 900; color: #333; letter-spacing: 0.5px; white-space: nowrap; line-height: 1;">6月 June</div>
-                <div style="flex-grow: 1; border-bottom: 3px solid #90CDF4; margin-left: 12px; position: relative; height: 28px;">
-                    <div style="position: absolute; right: 15px; bottom: -2px; font-size: calc(32px * var(--text-scale)); font-weight: 900; color: var(--pop-main); font-style: italic; line-height: 1;">2027</div>
-                </div>
-            </div>
-        </div>
-        
-        <div class="timeline">
-            <div class="event" data-end="0622">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">6/21 - 6/22</span>
-                        <span class="tag tag-music">音樂會</span>
-                        <span class="tag tag-art" style="background:#A8E6CF; color:#2C3E50;">市集</span>
-                    </div>
-                    <div class="event-title">🌕 2027 月光·海音樂會 (6月場)</div>
-                    
-                    <a href="https://www.eastcoast-nsa.gov.tw/image/92567/1024x768" target="_blank" style="display: block; margin: -4px -15px !important; border-radius: 0; overflow: hidden;">
-                        <img src="https://www.eastcoast-nsa.gov.tw/image/92567/1024x768" alt="2027月光海音樂會" style="width: 100%; display: block; border-radius: 0; margin: 0 !important; padding: 0 !important;">
-                    </a>
-                    
-                    <div class="event-desc">
-                        <div style="margin-bottom: 6px;">以太平洋為天然背景、自然月相為天然光影。配合滿月及月升時序的經典夏日饗宴！</div>
-                        <div style="font-weight: bold; color: var(--ink-dark); margin-bottom: 2px;">【6月演出日期】</div>
-                        <div>■ 6/21 (一)<br>■ 6/22 (二)</div>
-                    </div>
-                    
-                    <div style="display: flex; gap: 8px; margin-top: 10px;">
-                        <a href="https://maps.google.com/?q=都歷遊客中心" target="_blank" class="event-loc" style="margin-top: 0; flex: 1; text-align: center;">📍 都歷遊客中心</a>
-                        <a href="https://www.teclandart.tw/" target="_blank" class="event-loc" style="margin-top: 0; background: #FFF9E6; border-color: #FAD7A1; color: #D35400; flex: 1; text-align: center;">🔗 官方網站資訊</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- 7月活動標題 -->
-        <div class="month-header">
-            <div style="font-size: calc(15px * var(--text-scale)); color: var(--pop-main); font-weight: bold; margin-bottom: -2px; line-height: 1; letter-spacing: 1px;">臺東縣近期活動資訊</div>
-            <div style="display: flex; align-items: flex-end;">
-                <div style="font-size: calc(20px * var(--text-scale)); font-weight: 900; color: #333; letter-spacing: 0.5px; white-space: nowrap; line-height: 1;">7月 July</div>
-                <div style="flex-grow: 1; border-bottom: 3px solid #90CDF4; margin-left: 12px; position: relative; height: 28px;">
-                    <div style="position: absolute; right: 15px; bottom: -2px; font-size: calc(32px * var(--text-scale)); font-weight: 900; color: var(--pop-main); font-style: italic; line-height: 1;">2027</div>
-                </div>
-            </div>
-        </div>
-        
-        <div class="timeline">
-            <div class="event" data-end="0720">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">7/19 - 7/20</span>
-                        <span class="tag tag-music">音樂會</span>
-                        <span class="tag tag-art" style="background:#A8E6CF; color:#2C3E50;">市集</span>
-                    </div>
-                    <div class="event-title">🌕 2027 月光·海音樂會 (7月場)</div>
-                    
-                    <a href="https://www.eastcoast-nsa.gov.tw/image/92567/1024x768" target="_blank" style="display: block; margin: -4px -15px !important; border-radius: 0; overflow: hidden;">
-                        <img src="https://www.eastcoast-nsa.gov.tw/image/92567/1024x768" alt="2027月光海音樂會" style="width: 100%; display: block; border-radius: 0; margin: 0 !important; padding: 0 !important;">
-                    </a>
-                    
-                    <div class="event-desc">
-                        <div style="margin-bottom: 6px;">仲夏夜的東海岸，結合在地人文與音樂創作的獨特場域氛圍。</div>
-                        <div style="font-weight: bold; color: var(--ink-dark); margin-bottom: 2px;">【7月演出日期】</div>
-                        <div>■ 7/19 (一)<br>■ 7/20 (二)</div>
-                    </div>
-                    
-                    <div style="display: flex; gap: 8px; margin-top: 10px;">
-                        <a href="https://maps.google.com/?q=都歷遊客中心" target="_blank" class="event-loc" style="margin-top: 0; flex: 1; text-align: center;">📍 都歷遊客中心</a>
-                        <a href="https://www.teclandart.tw/" target="_blank" class="event-loc" style="margin-top: 0; background: #FFF9E6; border-color: #FAD7A1; color: #D35400; flex: 1; text-align: center;">🔗 官方網站資訊</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- 8月活動標題 -->
-        <div class="month-header">
-            <div style="font-size: calc(15px * var(--text-scale)); color: var(--pop-main); font-weight: bold; margin-bottom: -2px; line-height: 1; letter-spacing: 1px;">臺東縣近期活動資訊</div>
-            <div style="display: flex; align-items: flex-end;">
-                <div style="font-size: calc(20px * var(--text-scale)); font-weight: 900; color: #333; letter-spacing: 0.5px; white-space: nowrap; line-height: 1;">8月 August</div>
-                <div style="flex-grow: 1; border-bottom: 3px solid #90CDF4; margin-left: 12px; position: relative; height: 28px;">
-                    <div style="position: absolute; right: 15px; bottom: -2px; font-size: calc(32px * var(--text-scale)); font-weight: 900; color: var(--pop-main); font-style: italic; line-height: 1;">2027</div>
-                </div>
-            </div>
-        </div>
-        
-        <div class="timeline">
-            <div class="event" data-end="0819">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">8/18 - 8/19</span>
-                        <span class="tag tag-music">音樂會</span>
-                        <span class="tag tag-art" style="background:#A8E6CF; color:#2C3E50;">市集</span>
-                    </div>
-                    <div class="event-title">🌕 2027 月光·海音樂會 (8月場)</div>
-                    
-                    <a href="https://www.eastcoast-nsa.gov.tw/image/92567/1024x768" target="_blank" style="display: block; margin: -4px -15px !important; border-radius: 0; overflow: hidden;">
-                        <img src="https://www.eastcoast-nsa.gov.tw/image/92567/1024x768" alt="2027月光海音樂會" style="width: 100%; display: block; border-radius: 0; margin: 0 !important; padding: 0 !important;">
-                    </a>
-                    
-                    <div class="event-desc">
-                        <div style="margin-bottom: 6px;">涼爽海風與皎潔月光下，沈浸於山海、星空與旋律交織的浪漫夜。</div>
-                        <div style="font-weight: bold; color: var(--ink-dark); margin-bottom: 2px;">【8月演出日期】</div>
-                        <div>■ 8/18 (三)<br>■ 8/19 (四)</div>
-                    </div>
-                    
-                    <div style="display: flex; gap: 8px; margin-top: 10px;">
-                        <a href="https://maps.google.com/?q=都歷遊客中心" target="_blank" class="event-loc" style="margin-top: 0; flex: 1; text-align: center;">📍 都歷遊客中心</a>
-                        <a href="https://www.teclandart.tw/" target="_blank" class="event-loc" style="margin-top: 0; background: #FFF9E6; border-color: #FAD7A1; color: #D35400; flex: 1; text-align: center;">🔗 官方網站資訊</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- 9月活動標題 -->
-        <div class="month-header">
-            <div style="font-size: calc(15px * var(--text-scale)); color: var(--pop-main); font-weight: bold; margin-bottom: -2px; line-height: 1; letter-spacing: 1px;">臺東縣近期活動資訊</div>
-            <div style="display: flex; align-items: flex-end;">
-                <div style="font-size: calc(20px * var(--text-scale)); font-weight: 900; color: #333; letter-spacing: 0.5px; white-space: nowrap; line-height: 1;">9月 September</div>
-                <div style="flex-grow: 1; border-bottom: 3px solid #90CDF4; margin-left: 12px; position: relative; height: 28px;">
-                    <div style="position: absolute; right: 15px; bottom: -2px; font-size: calc(32px * var(--text-scale)); font-weight: 900; color: var(--pop-main); font-style: italic; line-height: 1;">2027</div>
-                </div>
-            </div>
-        </div>
-        
-        <div class="timeline">
-            <div class="event" data-end="0919">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">9/18 - 9/19</span>
-                        <span class="tag tag-music">音樂會</span>
-                        <span class="tag tag-art" style="background:#A8E6CF; color:#2C3E50;">市集</span>
-                    </div>
-                    <div class="event-title">🌕 2027 月光·海音樂會 (9月場·壓軸)</div>
-                    
-                    <a href="https://www.eastcoast-nsa.gov.tw/image/92567/1024x768" target="_blank" style="display: block; margin: -4px -15px !important; border-radius: 0; overflow: hidden;">
-                        <img src="https://www.eastcoast-nsa.gov.tw/image/92567/1024x768" alt="2027月光海音樂會" style="width: 100%; display: block; border-radius: 0; margin: 0 !important; padding: 0 !important;">
-                    </a>
-                    
-                    <div class="event-desc">
-                        <div style="margin-bottom: 6px;">年度壓軸場次，把握夏季尾聲，重返東海岸感受最終場的感動。</div>
-                        <div style="font-weight: bold; color: var(--ink-dark); margin-bottom: 2px;">【9月演出日期】</div>
-                        <div>■ 9/18 (六)<br>■ 9/19 (日)</div>
-                    </div>
-                    
-                    <div style="display: flex; gap: 8px; margin-top: 10px;">
-                        <a href="https://maps.google.com/?q=都歷遊客中心" target="_blank" class="event-loc" style="margin-top: 0; flex: 1; text-align: center;">📍 都歷遊客中心</a>
-                        <a href="https://www.teclandart.tw/" target="_blank" class="event-loc" style="margin-top: 0; background: #FFF9E6; border-color: #FAD7A1; color: #D35400; flex: 1; text-align: center;">🔗 官方網站資訊</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="disclaimer" style="padding-left: 5em; text-indent: -5em;">
-            溫馨提醒：本網頁整理之活動資訊僅供旅客參考，實際活動時間、地點與收費標準，請依各主辦單位最新公告為準。
-        </div>
-
-        <!-- 頁尾按鈕區 -->
-        <div style="display: flex; flex-direction: column; align-items: center; gap: 15px; margin-top: 35px;">
-            <a href="2026.html" class="home-btn" style="background: #EBF8FF; border-color: var(--pop-main); color: var(--pop-main); width: 85%; max-width: 320px; box-sizing: border-box; text-align: center; font-size: calc(18px * var(--text-scale)); letter-spacing: 1px; box-shadow: 3px 3px 0px var(--pop-main);">回顧 2026</a>
-        </div>
+<!-- 1月 -->
+<div class="month-header">
+  <div style="font-size:calc(15px*var(--text-scale));color:var(--pop-main);font-weight:bold;margin-bottom:-2px;line-height:1;letter-spacing:1px;">臺東縣近期活動資訊</div>
+  <div style="display:flex;align-items:flex-end;">
+    <div style="font-size:calc(20px*var(--text-scale));font-weight:900;color:#333;letter-spacing:.5px;white-space:nowrap;line-height:1;">1月 January</div>
+    <div style="flex-grow:1;border-bottom:3px solid #90CDF4;margin-left:12px;position:relative;height:28px;">
+      <div style="position:absolute;right:15px;bottom:-2px;font-size:calc(32px*var(--text-scale));font-weight:900;color:var(--pop-main);font-style:italic;line-height:1;">2027</div>
     </div>
+  </div>
+</div>
+
+<div class="timeline">
+  <div class="event" data-end="0101">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">2026/12/31 - 2027/1/1</span><span class="tag tag-music">跨年晚會</span><span class="tag tag-art" style="background:#FF6B6B;color:white;">免費入場</span></div>
+      <div class="event-title">🎉2027台東跨年晚會－東漂去旅行</div>
+      <a href="https://tour.taitung.gov.tw/image/57158/1024x768" target="_blank" style="display:block;margin:-4px -15px 4px -15px!important;border-radius:0;overflow:hidden;">
+        <img src="https://tour.taitung.gov.tw/image/57158/1024x768" loading="lazy" decoding="async" alt="2027台東跨年晚會" style="width:100%;display:block;border-radius:0;margin:0!important;padding:0!important;">
+      </a>
+      <div class="event-desc">
+        <div style="font-weight:bold;color:var(--ink-dark);margin-bottom:6px;">⏰2026/12/31 17:30 起｜戶外萬人大合唱</div>
+        <div style="background:#FFF0F5;border-left:3px solid #E91E63;padding:6px 10px;border-radius:0 4px 4px 0;margin-bottom:8px;">
+          <div style="font-weight:bold;color:#C2185B;font-size:13px;">🔥第2波卡司公布</div>
+          <div style="font-size:13px;color:#333;margin-top:2px;"><b>告五人 Accusefive</b>🎤台東獨家熱唱50分鐘</div>
+        </div>
+        <div style="margin-bottom:4px;"><span style="font-weight:bold;color:var(--ink-dark);">🎵第1波卡司：</span>徐佳瑩、蔡健雅、彭佳慧、韋禮安<br><span style="font-size:12px;color:#666;">🎤Full band形式演唱40分鐘以上</span></div>
+      </div>
+      <a href="https://maps.google.com/?q=台東市國際地標" target="_blank" class="event-loc" style="margin-top:8px;">📍 台東市國際地標</a>
+    </div>
+  </div>
+</div>
+
+<!-- 5月 -->
+<div class="month-header">
+  <div style="font-size:calc(15px*var(--text-scale));color:var(--pop-main);font-weight:bold;margin-bottom:-2px;line-height:1;letter-spacing:1px;">臺東縣近期活動資訊</div>
+  <div style="display:flex;align-items:flex-end;">
+    <div style="font-size:calc(20px*var(--text-scale));font-weight:900;color:#333;letter-spacing:.5px;white-space:nowrap;line-height:1;">5月 May</div>
+    <div style="flex-grow:1;border-bottom:3px solid #90CDF4;margin-left:12px;position:relative;height:28px;">
+      <div style="position:absolute;right:15px;bottom:-2px;font-size:calc(32px*var(--text-scale));font-weight:900;color:var(--pop-main);font-style:italic;line-height:1;">2027</div>
+    </div>
+  </div>
+</div>
+
+<div class="timeline">
+  <div class="event" data-end="0509">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">5/9</span><span class="tag tag-sport" style="background:#4ECDC4;color:white;">馬拉松</span></div>
+      <div class="event-title">🏃‍♂️ 2027長濱雙浪金剛馬拉松</div>
+      <a href="https://www.eastcoast-nsa.gov.tw/image/92571/1024x768" target="_blank" style="display:block;margin:-4px -15px!important;border-radius:0;overflow:hidden;">
+        <img src="https://www.eastcoast-nsa.gov.tw/image/92571/1024x768" loading="lazy" decoding="async" alt="2027長濱雙浪金剛馬拉松" style="width:100%;display:block;border-radius:0;margin:0!important;padding:0!important;">
+      </a>
+      <div class="event-desc">
+        <div style="font-weight:bold;color:var(--ink-dark);margin-bottom:8px;">2027，準備好一起「運動一夏」了嗎？😎<br>日期先存起來，訓練可以開始，訂房也要準備開搶啦！</div>
+        <div style="display:flex;align-items:flex-start;margin-bottom:2px;"><span style="flex-shrink:0;font-weight:bold;">📍 活動會場：</span><div>台東長濱鄉長濱國小</div></div>
+        <div style="display:flex;align-items:flex-start;margin-bottom:2px;"><span style="flex-shrink:0;font-weight:bold;">📣 報名狀態：</span><div style="color:#E74C3C;font-weight:bold;">活動詳情及報名資訊 敬請期待</div></div>
+      </div>
+      <div style="display:flex;gap:8px;margin-top:15px;">
+        <a href="https://maps.google.com/?q=台東縣長濱鄉長濱國小" target="_blank" class="event-loc" style="margin-top:0;flex:1;text-align:center;">📍 導航至會場</a>
+        <a href="#" class="event-loc" style="margin-top:0;background:#e0e0e0;border-color:#ccc;color:#666;flex:1;text-align:center;pointer-events:none;">⏳ 報名尚未開放</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 6月 -->
+<div class="month-header">
+  <div style="font-size:calc(15px*var(--text-scale));color:var(--pop-main);font-weight:bold;margin-bottom:-2px;line-height:1;letter-spacing:1px;">臺東縣近期活動資訊</div>
+  <div style="display:flex;align-items:flex-end;">
+    <div style="font-size:calc(20px*var(--text-scale));font-weight:900;color:#333;letter-spacing:.5px;white-space:nowrap;line-height:1;">6月 June</div>
+    <div style="flex-grow:1;border-bottom:3px solid #90CDF4;margin-left:12px;position:relative;height:28px;">
+      <div style="position:absolute;right:15px;bottom:-2px;font-size:calc(32px*var(--text-scale));font-weight:900;color:var(--pop-main);font-style:italic;line-height:1;">2027</div>
+    </div>
+  </div>
+</div>
+
+<div class="timeline">
+  <div class="event" data-end="0622">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">6/21 - 6/22</span><span class="tag tag-music">音樂會</span><span class="tag tag-art" style="background:#A8E6CF;color:#2C3E50;">市集</span></div>
+      <div class="event-title">🌕 2027 月光·海音樂會 (6月場)</div>
+      <a href="https://www.eastcoast-nsa.gov.tw/image/92567/1024x768" target="_blank" style="display:block;margin:-4px -15px!important;border-radius:0;overflow:hidden;">
+        <img src="https://www.eastcoast-nsa.gov.tw/image/92567/1024x768" loading="lazy" decoding="async" alt="2027月光海音樂會" style="width:100%;display:block;border-radius:0;margin:0!important;padding:0!important;">
+      </a>
+      <div class="event-desc">
+        <div style="margin-bottom:6px;">以太平洋為天然背景、自然月相為天然光影。配合滿月及月升時序的經典夏日饗宴！</div>
+        <div style="font-weight:bold;color:var(--ink-dark);margin-bottom:2px;">【6月演出日期】</div>
+        <div>■ 6/21 (一)<br>■ 6/22 (二)</div>
+      </div>
+      <div style="display:flex;gap:8px;margin-top:10px;">
+        <a href="https://maps.google.com/?q=都歷遊客中心" target="_blank" class="event-loc" style="margin-top:0;flex:1;text-align:center;">📍 都歷遊客中心</a>
+        <a href="https://www.teclandart.tw/" target="_blank" class="event-loc" style="margin-top:0;background:#FFF9E6;border-color:#FAD7A1;color:#D35400;flex:1;text-align:center;">🔗 官方網站資訊</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 7月 -->
+<div class="month-header">
+  <div style="font-size:calc(15px*var(--text-scale));color:var(--pop-main);font-weight:bold;margin-bottom:-2px;line-height:1;letter-spacing:1px;">臺東縣近期活動資訊</div>
+  <div style="display:flex;align-items:flex-end;">
+    <div style="font-size:calc(20px*var(--text-scale));font-weight:900;color:#333;letter-spacing:.5px;white-space:nowrap;line-height:1;">7月 July</div>
+    <div style="flex-grow:1;border-bottom:3px solid #90CDF4;margin-left:12px;position:relative;height:28px;">
+      <div style="position:absolute;right:15px;bottom:-2px;font-size:calc(32px*var(--text-scale));font-weight:900;color:var(--pop-main);font-style:italic;line-height:1;">2027</div>
+    </div>
+  </div>
+</div>
+
+<div class="timeline">
+  <div class="event" data-end="0720">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">7/19 - 7/20</span><span class="tag tag-music">音樂會</span><span class="tag tag-art" style="background:#A8E6CF;color:#2C3E50;">市集</span></div>
+      <div class="event-title">🌕 2027 月光·海音樂會 (7月場)</div>
+      <a href="https://www.eastcoast-nsa.gov.tw/image/92567/1024x768" target="_blank" style="display:block;margin:-4px -15px!important;border-radius:0;overflow:hidden;">
+        <img src="https://www.eastcoast-nsa.gov.tw/image/92567/1024x768" loading="lazy" decoding="async" alt="2027月光海音樂會" style="width:100%;display:block;border-radius:0;margin:0!important;padding:0!important;">
+      </a>
+      <div class="event-desc">
+        <div style="margin-bottom:6px;">仲夏夜的東海岸，結合在地人文與音樂創作的獨特場域氛圍。</div>
+        <div style="font-weight:bold;color:var(--ink-dark);margin-bottom:2px;">【7月演出日期】</div>
+        <div>■ 7/19 (一)<br>■ 7/20 (二)</div>
+      </div>
+      <div style="display:flex;gap:8px;margin-top:10px;">
+        <a href="https://maps.google.com/?q=都歷遊客中心" target="_blank" class="event-loc" style="margin-top:0;flex:1;text-align:center;">📍 都歷遊客中心</a>
+        <a href="https://www.teclandart.tw/" target="_blank" class="event-loc" style="margin-top:0;background:#FFF9E6;border-color:#FAD7A1;color:#D35400;flex:1;text-align:center;">🔗 官方網站資訊</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 8月 -->
+<div class="month-header">
+  <div style="font-size:calc(15px*var(--text-scale));color:var(--pop-main);font-weight:bold;margin-bottom:-2px;line-height:1;letter-spacing:1px;">臺東縣近期活動資訊</div>
+  <div style="display:flex;align-items:flex-end;">
+    <div style="font-size:calc(20px*var(--text-scale));font-weight:900;color:#333;letter-spacing:.5px;white-space:nowrap;line-height:1;">8月 August</div>
+    <div style="flex-grow:1;border-bottom:3px solid #90CDF4;margin-left:12px;position:relative;height:28px;">
+      <div style="position:absolute;right:15px;bottom:-2px;font-size:calc(32px*var(--text-scale));font-weight:900;color:var(--pop-main);font-style:italic;line-height:1;">2027</div>
+    </div>
+  </div>
+</div>
+
+<div class="timeline">
+  <div class="event" data-end="0819">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">8/18 - 8/19</span><span class="tag tag-music">音樂會</span><span class="tag tag-art" style="background:#A8E6CF;color:#2C3E50;">市集</span></div>
+      <div class="event-title">🌕 2027 月光·海音樂會 (8月場)</div>
+      <a href="https://www.eastcoast-nsa.gov.tw/image/92567/1024x768" target="_blank" style="display:block;margin:-4px -15px!important;border-radius:0;overflow:hidden;">
+        <img src="https://www.eastcoast-nsa.gov.tw/image/92567/1024x768" loading="lazy" decoding="async" alt="2027月光海音樂會" style="width:100%;display:block;border-radius:0;margin:0!important;padding:0!important;">
+      </a>
+      <div class="event-desc">
+        <div style="margin-bottom:6px;">涼爽海風與皎潔月光下，沈浸於山海、星空與旋律交織的浪漫夜。</div>
+        <div style="font-weight:bold;color:var(--ink-dark);margin-bottom:2px;">【8月演出日期】</div>
+        <div>■ 8/18 (三)<br>■ 8/19 (四)</div>
+      </div>
+      <div style="display:flex;gap:8px;margin-top:10px;">
+        <a href="https://maps.google.com/?q=都歷遊客中心" target="_blank" class="event-loc" style="margin-top:0;flex:1;text-align:center;">📍 都歷遊客中心</a>
+        <a href="https://www.teclandart.tw/" target="_blank" class="event-loc" style="margin-top:0;background:#FFF9E6;border-color:#FAD7A1;color:#D35400;flex:1;text-align:center;">🔗 官方網站資訊</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 9月 -->
+<div class="month-header">
+  <div style="font-size:calc(15px*var(--text-scale));color:var(--pop-main);font-weight:bold;margin-bottom:-2px;line-height:1;letter-spacing:1px;">臺東縣近期活動資訊</div>
+  <div style="display:flex;align-items:flex-end;">
+    <div style="font-size:calc(20px*var(--text-scale));font-weight:900;color:#333;letter-spacing:.5px;white-space:nowrap;line-height:1;">9月 September</div>
+    <div style="flex-grow:1;border-bottom:3px solid #90CDF4;margin-left:12px;position:relative;height:28px;">
+      <div style="position:absolute;right:15px;bottom:-2px;font-size:calc(32px*var(--text-scale));font-weight:900;color:var(--pop-main);font-style:italic;line-height:1;">2027</div>
+    </div>
+  </div>
+</div>
+
+<div class="timeline">
+  <div class="event" data-end="0919">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">9/18 - 9/19</span><span class="tag tag-music">音樂會</span><span class="tag tag-art" style="background:#A8E6CF;color:#2C3E50;">市集</span></div>
+      <div class="event-title">🌕 2027 月光·海音樂會 (9月場·壓軸)</div>
+      <a href="https://www.eastcoast-nsa.gov.tw/image/92567/1024x768" target="_blank" style="display:block;margin:-4px -15px!important;border-radius:0;overflow:hidden;">
+        <img src="https://www.eastcoast-nsa.gov.tw/image/92567/1024x768" loading="lazy" decoding="async" alt="2027月光海音樂會" style="width:100%;display:block;border-radius:0;margin:0!important;padding:0!important;">
+      </a>
+      <div class="event-desc">
+        <div style="margin-bottom:6px;">年度壓軸場次，把握夏季尾聲，重返東海岸感受最終場的感動。</div>
+        <div style="font-weight:bold;color:var(--ink-dark);margin-bottom:2px;">【9月演出日期】</div>
+        <div>■ 9/18 (六)<br>■ 9/19 (日)</div>
+      </div>
+      <div style="display:flex;gap:8px;margin-top:10px;">
+        <a href="https://maps.google.com/?q=都歷遊客中心" target="_blank" class="event-loc" style="margin-top:0;flex:1;text-align:center;">📍 都歷遊客中心</a>
+        <a href="https://www.teclandart.tw/" target="_blank" class="event-loc" style="margin-top:0;background:#FFF9E6;border-color:#FAD7A1;color:#D35400;flex:1;text-align:center;">🔗 官方網站資訊</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="disclaimer" style="padding-left:5em;text-indent:-5em;">溫馨提醒：本網頁整理之活動資訊僅供旅客參考，實際活動時間、地點與收費標準，請依各主辦單位最新公告為準。</div>
+
+<div style="display:flex;flex-direction:column;align-items:center;gap:15px;margin-top:35px;">
+  <a href="2026.html" class="home-btn" style="background:#EBF8FF;border-color:var(--pop-main);color:var(--pop-main);width:85%;max-width:320px;box-sizing:border-box;text-align:center;font-size:calc(18px*var(--text-scale));letter-spacing:1px;box-shadow:3px 3px 0 var(--pop-main);">回顧 2026</a>
+</div>
+
+</div>
 </div>
 
 <div class="bottom-bar-wrapper">
-    <div class="slogan-footer">
-        <div class="slogan-text">慢下來，感受台東山海與人情的溫度 ❤️</div>
-    </div>
-    <div class="font-floater">
-        <a href="tel:0910557998" title="撥打電話">📞</a>
-        <a href="https://maps.app.goo.gl/YkHK24qn1kZsfBn38?g_st=ic" target="_blank" title="導航">🚗</a>
-        <button onclick="scrollToTop()">🔝</button>
-        <button onclick="toggleMenu()" title="選單" style="color: var(--pop-main); font-weight: 900; font-size: 22px;">☰</button>
-        <button onclick="changeFont(-0.1)">A-</button>
-        <button onclick="resetFont()">A</button>
-        <button onclick="changeFont(0.1)">A+</button>
-    </div>
+  <div class="slogan-footer"><div class="slogan-text">慢下來，感受台東山海與人情的溫度 ❤️</div></div>
+  <div class="font-floater">
+    <a href="tel:0910557998" title="撥打電話" aria-label="撥打電話">📞</a>
+    <a href="https://maps.app.goo.gl/YkHK24qn1kZsfBn38?g_st=ic" target="_blank" title="導航" aria-label="導航">🚗</a>
+    <button onclick="scrollToTop()" aria-label="回到頂端">🔝</button>
+    <button class="menu-btn" onclick="toggleMenu()" title="選單" aria-label="開啟選單">☰</button>
+    <button onclick="changeFont(-0.1)" aria-label="縮小字體">A-</button>
+    <button onclick="resetFont()" aria-label="還原字體">A</button>
+    <button onclick="changeFont(0.1)" aria-label="放大字體">A+</button>
+  </div>
 </div>
 
 <div id="menu-overlay" class="menu-overlay" onclick="toggleMenu()"></div>
 <div id="popup-menu" class="popup-menu">
-    <div class="popup-header">
-        <div class="popup-title">✨快速導覽</div>
-        <button class="close-btn" onclick="toggleMenu()">✕</button>
-    </div>
-    <div class="popup-content">
-        <a href="index.html" class="menu-link-clean">🏠 首頁</a>
-        <a href="about.html" class="menu-link-clean">ℹ️ 關於我們</a>
-        <a href="spa.html" class="menu-link-clean">♨️ 關於知本溫泉</a>
-        <a href="2027.html" class="menu-link-clean" style="color: var(--pop-main);">📅 2027 預告活動</a>
-    </div>
+  <div class="popup-header">
+    <div class="popup-title">✨快速導覽</div>
+    <button class="close-btn" onclick="toggleMenu()" aria-label="關閉選單">✕</button>
+  </div>
+  <div class="popup-content">
+    <a href="index.html" class="menu-link-clean">🏠 首頁</a>
+    <a href="about.html" class="menu-link-clean">ℹ️ 關於我們</a>
+    <a href="spa.html" class="menu-link-clean">♨️ 關於知本溫泉</a>
+    <a href="2026.html" class="menu-link-clean">📅 2026年末活動倒數</a>
+    <a href="2027.html" class="menu-link-clean" style="color:var(--pop-main);">🔮 2027活動預告</a>
+  </div>
 </div>
 
 <script>
-    function toggleMenu() {
-        const menu = document.getElementById('popup-menu');
-        const overlay = document.getElementById('menu-overlay');
-        menu.classList.toggle('active');
-        overlay.classList.toggle('active');
-    }
-
-    let currentScale = parseFloat(localStorage.getItem('userFontScale')) || 1;
-    function applyFontScale() {
-        document.documentElement.style.setProperty('--text-scale', currentScale);
-        localStorage.setItem('userFontScale', currentScale);
-    }
-    function changeFont(step) {
-        currentScale += step;
-        if (currentScale < 0.8) currentScale = 0.8;
-        if (currentScale > 1.4) currentScale = 1.4;
-        applyFontScale();
-    }
-    function resetFont() {
-        currentScale = 1;
-        applyFontScale();
-    }
-    function scrollToTop() {
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-    }
-    applyFontScale();
+function toggleMenu(){
+  document.getElementById('popup-menu').classList.toggle('active');
+  document.getElementById('menu-overlay').classList.toggle('active');
+}
+var currentScale=1;
+try{currentScale=parseFloat(localStorage.getItem('userFontScale'))||1}catch(e){}
+function applyFontScale(){
+  document.documentElement.style.setProperty('--text-scale',currentScale);
+  try{localStorage.setItem('userFontScale',currentScale)}catch(e){}
+}
+function changeFont(step){
+  currentScale=Math.min(1.4,Math.max(0.8,Math.round((currentScale+step)*10)/10));
+  applyFontScale();
+}
+function resetFont(){currentScale=1;applyFontScale()}
+function scrollToTop(){window.scrollTo({top:0,behavior:'smooth'})}
+applyFontScale();
+document.querySelectorAll('a[target=_blank]').forEach(function(a){a.rel='noopener'});
 </script>
-<!-- 隱藏的 Hits 計數器 (用來計算真實網頁瀏覽量) -->
-https://hits.sh/cyc7925.github.io/taitung-poster/2027.html.svg
+<script src="track.js" defer></script>
 </body>
 </html>
