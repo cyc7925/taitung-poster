@@ -1,1418 +1,874 @@
-<!DOCTYPE html> 
+<!DOCTYPE html>
 <html lang="zh-TW">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-    <title>2026臺東縣近期活動資訊 - 東泳記泳裝店</title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/justfont/open-huninn-font/font.css">
-    
-    <style>
-        :root {
-            --bg-yellow: #FFF9E6;    
-            --ink-dark: #2C3E50;     
-            --pop-blue: #4ECDC4;     
-            --pop-pink: #FF6B6B;     
-            --pop-yellow: #FFE66D;   
-            --pop-green: #A8E6CF;    
-            --pop-purple: #CBAACB;   
-            --text-scale: 1;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>2026臺東縣近期活動資訊 - 東泳記泳裝店</title>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/justfont/open-huninn-font/font.css">
+<script>
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;
+j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-ML95KLKB');
+</script>
+<style>
+:root{--bg-yellow:#FFF9E6;--ink-dark:#2C3E50;--pop-blue:#4ECDC4;--pop-pink:#FF6B6B;--pop-yellow:#FFE66D;--pop-green:#A8E6CF;--pop-purple:#CBAACB;--text-scale:1}
+*{-webkit-tap-highlight-color:transparent}
+body{background-color:var(--bg-yellow);color:var(--ink-dark);font-family:'jf-openhuninn-1.1','PingFang TC','Microsoft JhengHei',sans-serif;margin:0;padding:0;-webkit-text-size-adjust:100%}
+a:focus-visible,button:focus-visible{outline:3px solid var(--pop-pink);outline-offset:2px}
+.container{max-width:500px;margin:0 auto;padding:0 15px}
 
-        body {
-            background-color: var(--bg-yellow); color: var(--ink-dark);
-            font-family: 'jf-openhuninn-1.1', sans-serif;
-            margin: 0; padding: 0; -webkit-text-size-adjust: 100%;
-        }
+.sticky-navbar{position:sticky;top:0;z-index:100;height:max(80px,calc(60px + env(safe-area-inset-top)));box-sizing:border-box;background:#fff;border-bottom:3px solid var(--ink-dark);padding:max(10px,env(safe-area-inset-top)) 15px 10px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 4px 0 rgba(0,0,0,.05)}
+.nav-info{display:flex;flex-direction:column;gap:4px}
+.nav-store{font-size:calc(24px*var(--text-scale));font-weight:bold;color:var(--pop-pink);letter-spacing:1px;line-height:1.1}
+.nav-loc{color:var(--ink-dark);text-decoration:none;font-size:calc(13px*var(--text-scale));font-weight:bold;display:inline-block;padding-bottom:1px}
+.btn-call{background:var(--pop-yellow);border:3px solid var(--ink-dark);border-radius:12px;padding:8px 10px;font-size:calc(13px*var(--text-scale));font-weight:bold;color:var(--ink-dark);text-decoration:none;white-space:nowrap;flex-shrink:0;box-shadow:2px 2px 0 var(--ink-dark)}
+.btn-call:active{transform:translate(2px,2px);box-shadow:none}
 
-        .container { max-width: 500px; margin: 0 auto; padding: 0 15px; }
+.month-header{position:sticky;top:max(80px,calc(60px + env(safe-area-inset-top)));z-index:90;background-color:var(--bg-yellow);padding:10px 15px 5px;margin:0 -15px;display:flex;flex-direction:column;gap:4px}
+.content-section{padding-bottom:90px}
+.timeline{border-left:4px dotted var(--pop-blue);margin-left:20px;padding-left:25px;padding-bottom:5px;padding-top:5px}
+.event{position:relative;margin-bottom:25px}
+.event::before{content:'';position:absolute;left:-35px;top:15px;width:14px;height:14px;background:var(--pop-yellow);border:4px solid var(--ink-dark);border-radius:50%}
 
-        /* === 店家導覽列 === */
-        .sticky-navbar {
-            position: sticky; top: 0; z-index: 100;
-            height: max(80px, calc(60px + env(safe-area-inset-top))); box-sizing: border-box; 
-            background: white; border-bottom: 3px solid var(--ink-dark);
-            padding: max(10px, env(safe-area-inset-top)) 15px 10px 15px; display: flex; align-items: center; justify-content: space-between;
-            box-shadow: 0 4px 0px rgba(0,0,0,0.05);
-        }
-        .nav-info { display: flex; flex-direction: column; gap: 4px; }
-        
-        .nav-store { font-size: calc(24px * var(--text-scale)); font-weight: bold; color: var(--pop-pink); letter-spacing: 1px; line-height: 1.1; }
-        .nav-loc { color: var(--ink-dark); text-decoration: none; font-size: calc(13px * var(--text-scale)); font-weight: bold; display: inline-block; padding-bottom: 1px;}
-        
-        .btn-call {
-            background: var(--pop-yellow); border: 3px solid var(--ink-dark); border-radius: 12px; padding: 8px 10px; 
-            font-size: calc(13px * var(--text-scale)); font-weight: bold; color: var(--ink-dark); text-decoration: none; transition: 0.2s;
-            white-space: nowrap; flex-shrink: 0; box-shadow: 2px 2px 0px var(--ink-dark);
-        }
-        .btn-call:active { transform: translate(2px,2px); box-shadow: 0px 0px 0px var(--ink-dark); }
+.event-card{background:#fff;border:3px solid var(--ink-dark);border-radius:16px;padding:15px;box-shadow:4px 4px 0 rgba(44,62,80,.15);transition:.4s ease-out;display:flex;flex-direction:column;align-items:flex-start;gap:8px;overflow:hidden}
+.event-card>a>img,.event-card>img{width:100%!important;max-width:100%;height:auto;display:block;border-radius:0;margin:0 -15px!important;padding:0!important;width:calc(100% + 30px)!important}
+.event-card>a:not(.event-loc){display:block;width:calc(100% + 30px);margin:-4px -15px 4px!important}
 
-        /* === 雙層月份子標題 === */
-        .month-header { 
-            position: sticky; top: max(80px, calc(60px + env(safe-area-inset-top))); z-index: 90; 
-            background-color: var(--bg-yellow); 
-            padding: 10px 15px 5px 15px; 
-            margin: 0 -15px; 
-            display: flex; flex-direction: column; gap: 4px;
-        }
-        
-        /* 內容區塊底部留白，確保滑到底時，標語不會被浮動按鈕擋住 */
-        .content-section { padding-bottom: 90px; } 
-        
-        .timeline { border-left: 4px dotted var(--pop-blue); margin-left: 20px; padding-left: 25px; padding-bottom: 5px; padding-top: 5px;}
-        .event { position: relative; margin-bottom: 25px; }
-        .event::before {
-            content: ''; position: absolute; left: -35px; top: 15px; width: 14px; height: 14px;
-            background: var(--pop-yellow); border: 4px solid var(--ink-dark); border-radius: 50%;
-        }
-        
-        /* === 活動卡片樣式 === */
-        .event-card { 
-            background: white; border: 3px solid var(--ink-dark); border-radius: 16px; 
-            padding: 15px; box-shadow: 4px 4px 0px rgba(44, 62, 80, 0.15); transition: 0.4s ease-out;
-            display: flex; flex-direction: column; align-items: flex-start; 
-            gap: 8px; overflow: hidden;
-        }
+.card-header{margin-bottom:2px;line-height:1.8}
+.event-date{font-weight:bold;font-size:calc(16px*var(--text-scale));margin-right:6px}
+.tag{font-size:calc(12px*var(--text-scale));padding:2px 8px;border-radius:8px;font-weight:bold;letter-spacing:.5px;border:2px solid var(--ink-dark);display:inline-block;vertical-align:middle;margin-right:4px;margin-bottom:4px}
+.tag-music{background:var(--pop-yellow)}
+.tag-market{background:var(--pop-pink);color:#fff}
+.tag-sport{background:var(--pop-blue);color:#fff}
+.tag-free{background:#fff;color:var(--pop-pink)}
+.tag-fee{background:var(--pop-purple);color:#fff}
+.tag-art{background:var(--pop-green)}
+.event-title{font-size:calc(16px*var(--text-scale));font-weight:bold;line-height:1.3}
+.event-desc{font-size:calc(14px*var(--text-scale));color:#555;line-height:1.5}
+.event-loc{font-size:calc(13px*var(--text-scale));font-weight:bold;color:var(--ink-dark);background:#f0f4f8;padding:6px 12px;border-radius:8px;display:inline-block;text-decoration:none;border:1px solid #d1d9e6;transition:.2s;margin-top:4px;white-space:nowrap}
+.event-loc:active{background:#dce4ec;transform:scale(.97)}
 
-        /* 強制卡片內的活動大圖寬度 100% 對齊左右邊緣 */
-        .event-card > a > img, 
-        .event-card > img {
-            width: 100% !important;
-            max-width: 100%;
-            height: auto;
-            display: block;
-            border-radius: 0;
-            margin: 0 -15px !important;
-            padding: 0 !important;
-            width: calc(100% + 30px) !important;
-        }
-        /* 避免誤傷地圖按鈕，只針對圖片連結放大滿版 */
-        .event-card > a:not(.event-loc) {
-            display: block;
-            width: calc(100% + 30px);
-            margin: -4px -15px 4px -15px !important;
-        }
-        
-        .card-header { margin-bottom: 2px; line-height: 1.8; }
-        .event-date { font-weight: bold; font-size: calc(16px * var(--text-scale)); color: var(--ink-dark); margin-right: 6px; }
-        
-        .tag { 
-            font-size: calc(12px * var(--text-scale)); padding: 2px 8px; border-radius: 8px; font-weight: bold; 
-            letter-spacing: 0.5px; border: 2px solid var(--ink-dark); 
-            display: inline-block; vertical-align: middle; margin-right: 4px; margin-bottom: 4px;
-        }
-        .tag-music { background: var(--pop-yellow); color: var(--ink-dark); } 
-        .tag-market { background: var(--pop-pink); color: white; }   
-        .tag-sport { background: var(--pop-blue); color: white; }   
-        .tag-free { background: white; color: var(--pop-pink); }     
-        .tag-fee { background: var(--pop-purple); color: white; }     
-        .tag-art { background: var(--pop-green); color: var(--ink-dark); }
+.postponed{background:#FFFBF0;border:3px dashed #F39C12;box-shadow:2px 2px 0 rgba(243,156,18,.2)}
+.postponed .event-desc{color:#D35400;font-weight:bold}
+.postponed .event-loc{opacity:.8;pointer-events:none}
+.cancelled{background:#FFF0F0;border:3px dashed #E74C3C;box-shadow:2px 2px 0 rgba(231,76,60,.2)}
+.cancelled .event-desc{color:#C0392B;font-weight:bold}
+.cancelled .event-loc{opacity:.8;pointer-events:none}
 
-        .event-title { font-size: calc(16px * var(--text-scale)); font-weight: bold; line-height: 1.3;}
-        .event-desc { font-size: calc(14px * var(--text-scale)); color: #555; line-height: 1.5; }
-        
-        /* === 地圖按鈕樣式 (單顆按鈕恢復合身大小) === */
-        .event-loc { 
-            font-size: calc(13px * var(--text-scale)); font-weight: bold; color: var(--ink-dark); 
-            background: #f0f4f8; padding: 6px 12px; border-radius: 8px; 
-            display: inline-block; text-decoration: none; border: 1px solid #d1d9e6;
-            transition: 0.2s; margin-top: 4px;
-            white-space: nowrap; /* 確保文字絕對不斷行 */
-        }
-        .event-loc:active { background: #dce4ec; transform: scale(0.97); }
+.disclaimer{font-size:calc(13px*var(--text-scale));color:#888;font-weight:bold;line-height:1.5;text-align:left;margin:25px 15px;padding-top:20px;border-top:1px dashed #CCC}
+.home-btn{display:inline-block;background:#fff;border:3px solid var(--ink-dark);border-radius:15px;padding:10px 20px;font-size:calc(16px*var(--text-scale));font-weight:bold;color:var(--ink-dark);text-decoration:none;box-shadow:3px 3px 0 var(--ink-dark);margin-bottom:20px}
+.home-btn:active{transform:translate(2px,2px);box-shadow:none}
 
-        .postponed { background: #FFFBF0; border: 3px dashed #F39C12; box-shadow: 2px 2px 0px rgba(243, 156, 18, 0.2); }
-        .postponed .event-title { color: var(--ink-dark); text-decoration: none; }
-        .postponed .event-desc { color: #D35400; font-weight: bold; }
-        .postponed .event-loc { opacity: 0.8; pointer-events: none; } 
+.bottom-bar-wrapper{position:fixed;bottom:0;left:0;width:100%;background:rgba(255,255,255,.95);border-top:1.5px solid rgba(44,62,80,.2);border-radius:16px 16px 0 0;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);z-index:990;box-shadow:0 -4px 15px rgba(0,0,0,.05);display:flex;flex-direction:column}
+.slogan-footer{text-align:center;padding:8px 0 2px;display:flex;align-items:center;justify-content:center}
+.slogan-text{font-size:calc(13px*var(--text-scale));font-weight:bold;letter-spacing:1px}
+.font-floater{display:flex;justify-content:space-around;padding:6px 0 calc(8px + env(safe-area-inset-bottom));border-top:1px solid rgba(0,0,0,.05)}
+.font-floater button,.font-floater a{background:transparent;border:none;padding:4px 0;font-size:16px;font-weight:bold;font-family:inherit;color:#666;cursor:pointer;text-decoration:none;text-align:center;flex:1}
+.font-floater>*:not(:last-child){border-right:1px solid rgba(0,0,0,.08)}
+.font-floater>*:active{background:#F0F0F0;color:var(--pop-pink)}
+.menu-btn{color:var(--pop-pink)!important;font-weight:900!important;font-size:22px!important}
 
-        .cancelled { background: #FFF0F0; border: 3px dashed #E74C3C; box-shadow: 2px 2px 0px rgba(231, 76, 60, 0.2); }
-        .cancelled .event-title { color: var(--ink-dark); text-decoration: none; }
-        .cancelled .event-desc { color: #C0392B; font-weight: bold; }
-        .cancelled .event-loc { opacity: 0.8; pointer-events: none; } 
+.menu-overlay{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:995;opacity:0;visibility:hidden;transition:.3s ease}
+.menu-overlay.active{opacity:1;visibility:visible}
+.popup-menu{position:fixed;bottom:0;left:0;width:100%;background:#fff;border-radius:20px 20px 0 0;z-index:999;transform:translateY(105%);visibility:hidden;transition:transform .35s ease,visibility .35s;box-shadow:0 -5px 20px rgba(0,0,0,.1);padding-bottom:env(safe-area-inset-bottom)}
+.popup-menu.active{transform:translateY(0);visibility:visible}
+.popup-header{display:flex;justify-content:space-between;align-items:center;padding:15px 20px;border-bottom:1px solid #eee}
+.popup-title{font-size:calc(16px*var(--text-scale));font-weight:bold}
+.close-btn{background:#f0f0f0;border:none;width:30px;height:30px;border-radius:15px;font-weight:bold;color:#555;cursor:pointer}
+.popup-content{padding:5px 20px 25px;display:flex;flex-direction:column}
+.menu-link-clean{display:block;padding:16px 10px;border-bottom:1px dashed #e0e0e0;text-decoration:none;color:var(--ink-dark);font-weight:bold;font-size:calc(15px*var(--text-scale))}
+.menu-link-clean:last-child{border-bottom:none}
+.menu-link-clean:active{background:#FFF9E6;color:var(--pop-pink)}
 
-        /* === 溫馨提醒免責聲明 === */
-        .disclaimer {
-            font-size: calc(13px * var(--text-scale)); color: #888; font-weight: bold; line-height: 1.5;
-            text-align: left; margin: 25px 15px; padding-top: 20px;
-            border-top: 1px dashed #CCC;
-        }
-
-        .home-btn {
-            display: inline-block; background: white; border: 3px solid var(--ink-dark); border-radius: 15px;
-            padding: 10px 20px; font-size: calc(16px * var(--text-scale)); font-weight: bold; color: var(--ink-dark);
-            text-decoration: none; box-shadow: 3px 3px 0px var(--ink-dark); transition: 0.2s;
-            margin-bottom: 20px;
-        }
-        .home-btn:active { transform: translate(2px, 2px); box-shadow: 0px 0px 0px var(--ink-dark); }
-
-        /* === 合併浮動底端列 (標語在上面，按鈕在下面) === */
-        .bottom-bar-wrapper { 
-            position: fixed; bottom: 0; left: 0; width: 100%; 
-            background: rgba(255, 255, 255, 0.95); 
-            border-top: 1.5px solid rgba(44, 62, 80, 0.2); 
-            border-radius: 16px 16px 0 0; 
-            backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); 
-            z-index: 990; 
-            box-shadow: 0 -4px 15px rgba(0,0,0,0.05); 
-            display: flex; flex-direction: column; 
-        }
-        
-        .slogan-footer { 
-            text-align: center; 
-            padding: 8px 0 2px 0; 
-            display: flex; align-items: center; justify-content: center; 
-        }
-        .slogan-text { 
-            font-size: calc(13px * var(--text-scale)); font-weight: bold; 
-            color: var(--ink-dark); letter-spacing: 1px; 
-        }
-
-        .font-floater { 
-            display: flex; flex-direction: row; justify-content: space-around; 
-            padding: 6px 0 calc(8px + env(safe-area-inset-bottom)) 0; 
-            border-top: 1px solid rgba(0,0,0,0.05);
-        }
-        
-        .font-floater button, .font-floater a { 
-            background: transparent; border: none; outline: none; padding: 4px 0; 
-            font-size: 16px; font-weight: bold; font-family: inherit; color: #666; 
-            cursor: pointer; transition: 0.2s; text-decoration: none; text-align: center; flex: 1; 
-        }
-        
-        .font-floater button:not(:last-child), .font-floater a:not(:last-child) { 
-            border-right: 1px solid rgba(0,0,0,0.08); 
-        }
-        .font-floater button:active, .font-floater a:active { 
-            background: #F0F0F0; color: var(--pop-pink); 
-        }
-        
-        /* === 彈出式功能選單樣式 (極簡無框線版) === */
-        .menu-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); z-index: 995; opacity: 0; visibility: hidden; transition: 0.3s ease; }
-        .menu-overlay.active { opacity: 1; visibility: visible; }
-        .popup-menu { position: fixed; bottom: -100%; left: 0; width: 100%; background: white; border-radius: 20px 20px 0 0; z-index: 999; transition: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.1); box-shadow: 0 -5px 20px rgba(0,0,0,0.1); padding-bottom: env(safe-area-inset-bottom); }
-        .popup-menu.active { bottom: 0; }
-        .popup-header { display: flex; justify-content: space-between; align-items: center; padding: 15px 20px; border-bottom: 1px solid #eee; }
-        .popup-title { font-size: calc(16px * var(--text-scale)); font-weight: bold; color: var(--ink-dark); }
-        .close-btn { background: #f0f0f0; border: none; width: 30px; height: 30px; border-radius: 15px; font-weight: bold; color: #555; cursor: pointer; }
-        .popup-content { padding: 5px 20px 25px 20px; display: flex; flex-direction: column; }
-        .menu-link-clean { display: block; padding: 16px 10px; border-bottom: 1px dashed #e0e0e0; text-decoration: none; color: var(--ink-dark); font-weight: bold; font-size: calc(15px * var(--text-scale)); transition: 0.2s; }
-        .menu-link-clean:last-child { border-bottom: none; }
-        .menu-link-clean:active { background: #FFF9E6; color: var(--pop-pink); padding-left: 15px; }
-
-        @media (min-width: 768px) {
-            .container { max-width: 800px; padding: 30px 40px; }
-            .nav-store { font-size: 26px; }
-        }
-    </style>
+@media (min-width:768px){.container{max-width:800px;padding:30px 40px}.nav-store{font-size:26px}}
+</style>
 </head>
 <body>
 
 <div class="sticky-navbar">
-    <div class="nav-info">
-        <div class="nav-store">東泳記泳裝店</div>
-        <a href="https://maps.google.com/?q=東泳記泳裝店" target="_blank" class="nav-loc">卑南鄉溫泉路370號🚗</a>
-    </div>
-    <a href="tel:0910557998" class="btn-call">📞 0910-557-998</a>
+  <div class="nav-info">
+    <div class="nav-store">東泳記泳裝店</div>
+    <a href="https://maps.google.com/?q=東泳記泳裝店" target="_blank" class="nav-loc">卑南鄉溫泉路370號🚗</a>
+  </div>
+  <a href="tel:0910557998" class="btn-call">📞 0910-557-998</a>
 </div>
 
 <div class="container">
-    <div class="content-section">
-        
-        <!-- 跨月活動標題 -->
-        <div class="month-header">
-            <div style="margin-bottom: -2px; display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px;">
-    <div style="font-size: calc(15px * var(--text-scale)); color: #D9534F; font-weight: bold; line-height: 1; letter-spacing: 1px;">臺東縣近期活動資訊</div>
-    <div style="font-size: calc(10px * var(--text-scale)); color: #888; font-weight: normal; line-height: 1; letter-spacing: 0.5px;">※資訊僅供參考，以官方為主</div>
-</div>
-            <div style="display: flex; align-items: flex-end;">
-                <div style="font-size: calc(20px * var(--text-scale)); font-weight: 900; color: #333; letter-spacing: 0.5px; white-space: nowrap; line-height: 1;">持續展開 (跨月活動)</div>
-                <div style="flex-grow: 1; border-bottom: 3px solid #FFB6B9; margin-left: 12px; position: relative; height: 28px;">
-                    <div style="position: absolute; right: 15px; bottom: -2px; font-size: calc(32px * var(--text-scale)); font-weight: 900; color: #D9534F; font-style: italic; line-height: 1;">2026</div>
-                </div>
-            </div>
-        </div>
+<div class="content-section">
 
-        <div class="timeline">
-            <div class="event">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">7/1 - 10/31</span>
-                        <span class="tag tag-art">藝術</span>
-                    </div>
-                    <div class="event-title">2026南迴藝術季—山徑之流</div>
-                    <a href="https://maps.google.com/?q=南迴公路" target="_blank" class="event-loc">📍 南迴公路</a>
-                </div>
-            </div>
-            <div class="event">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">4/1 - 10/31</span>
-                        <span class="tag tag-art">生態導覽</span>
-                    </div>
-                    <div class="event-title">2026夜訪小野柳</div>
-                    <div class="event-desc">分為18:30場及19:00場</div>
-                    <a href="https://maps.google.com/?q=富岡地質公園小野柳遊憩區" target="_blank" class="event-loc">📍 富岡地質公園小野柳遊憩區</a>
-                </div>
-            </div>
-            <div class="event">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">即日起 - 11/28</span>
-                        <span class="tag tag-art">桌遊</span>
-                    </div>
-                    <div class="event-title">永續方舟館桌遊大挑戰</div>
-                    <div class="event-desc">每週六 09:30卡坦島 / 14:30循環之邦</div>
-                    <a href="https://maps.google.com/?q=永續方舟館" target="_blank" class="event-loc">📍 永續方舟館</a>
-                </div>
-            </div>
-        </div>
-
-        <!-- 10月活動標題 -->
-        <div class="month-header">
-            <div style="font-size: calc(15px * var(--text-scale)); color: #D9534F; font-weight: bold; margin-bottom: -2px; line-height: 1; letter-spacing: 1px;">臺東縣近期活動資訊</div>
-            <div style="display: flex; align-items: flex-end;">
-                <div style="font-size: calc(20px * var(--text-scale)); font-weight: 900; color: #333; letter-spacing: 0.5px; white-space: nowrap; line-height: 1;">10月 October</div>
-                <div style="flex-grow: 1; border-bottom: 3px solid #FFB6B9; margin-left: 12px; position: relative; height: 28px;">
-                    <div style="position: absolute; right: 15px; bottom: -2px; font-size: calc(32px * var(--text-scale)); font-weight: 900; color: #D9534F; font-style: italic; line-height: 1;">2026</div>
-                </div>
-            </div>
-        </div>
-
-        <div class="timeline">
-            <div class="event" data-end="1002">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">10/2</span>
-                        <span class="tag tag-music">音樂</span>
-                    </div>
-                    <div class="event-title">《那年，我們一起聽的歌》①</div>
-                    <a href="https://file.ttpush.app/ttpush/news/6aaa5ae056cc8.jpg" target="_blank" style="display: block; margin: -4px -15px !important; border-radius: 0; overflow: hidden;">
-                        <img src="https://file.ttpush.app/ttpush/news/6aaa5ae056cc8.jpg" alt="那年，我們一起聽的歌" style="width: 100%; display: block; border-radius: 0; margin: 0 !important; padding: 0 !important;">
-                    </a>
-                    <div class="event-desc">時間：19:00~21:00<br>咱的歌·咱的年代<br>洪榮宏, 沈文程, 荒山亮, 高欣欣, 吳淑敏</div>
-                    <a href="https://maps.google.com/?q=北町日式建築宿舍群" target="_blank" class="event-loc">📍 北町日式建築宿舍群</a>
-                </div>
-            </div>
-            <div class="event" data-end="1003">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">10/3</span>
-                        <span class="tag tag-music">音樂</span>
-                    </div>
-                    <div class="event-title">《那年，我們一起聽的歌》②</div>
-                    <a href="https://file.ttpush.app/ttpush/news/6aaa5ae056cc8.jpg" target="_blank" style="display: block; margin: -4px -15px !important; border-radius: 0; overflow: hidden;">
-                        <img src="https://file.ttpush.app/ttpush/news/6aaa5ae056cc8.jpg" alt="那年，我們一起聽的歌" style="width: 100%; display: block; border-radius: 0; margin: 0 !important; padding: 0 !important;">
-                    </a>
-                    <div class="event-desc">時間：19:00~21:00<br>跨世代·唱青春<br>陳昇&新寶島樂隊, 周蕙, 賴銘偉, 緯美雙雄</div>
-                    <a href="https://maps.google.com/?q=北町日式建築宿舍群" target="_blank" class="event-loc">📍 北町日式建築宿舍群</a>
-                </div>
-            </div>
-            <div class="event" data-end="1004">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">10/4</span>
-                        <span class="tag tag-sport">路跑</span>
-                        <span class="tag tag-fee">需報名</span>
-                    </div>
-                    <div class="event-title">2026火燒島馬拉松</div>
-                    <div class="event-desc">時間：05:00~13:00</div>
-                    <a href="https://maps.google.com/?q=綠島人權紀念公園" target="_blank" class="event-loc">📍 綠島人權紀念公園</a>
-                </div>
-            </div>
-            <div class="event" data-end="1010">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">10/10</span>
-                        <span class="tag tag-free">免費觀賞</span>
-                    </div>
-                    <div class="event-title">世界的方舟・南島台灣・國慶焰火晚會</div>
-                    <a href="https://tour.taitung.gov.tw/zh-tw/event-calendar/details/6518" target="_blank" style="display: block; margin: -4px -15px !important; border-radius: 0; overflow: hidden;">
-                        <img src="https://tour.taitung.gov.tw/image/56967/1024x768" alt="115年國慶焰火在臺東" style="width: 100%; display: block; border-radius: 0; margin: 0 !important; padding: 0 !important;">
-                    </a>
-                    <div class="event-desc">時間：19:00~20:30</div>
-                    <a href="https://maps.google.com/?q=台東市國際地標" target="_blank" class="event-loc">📍 台東市國際地標</a>
-                </div>
-            </div>
-            <div class="event" data-end="1017">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">10/17</span>
-                        <span class="tag tag-sport">健走</span>
-                    </div>
-                    <div class="event-title">雲端發票向前行 森林健走好心情</div>
-                    <div class="event-desc">時間：14:00~17:00</div>
-                    <a href="https://maps.google.com/?q=臺東森林公園" target="_blank" class="event-loc">📍 臺東森林公園</a>
-                </div>
-            </div>
-            <div class="event" data-end="1018">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">10/18</span>
-                        <span class="tag tag-sport">路跑</span>
-                        <span class="tag tag-market">市集</span>
-                    </div>
-                    <div class="event-title">達仁鄉縫迴山海祭路跑、市集音樂會</div>
-                    <div class="event-desc">時間：06:00~14:00</div>
-                    <a href="https://maps.google.com/?q=南田海岸親水公園" target="_blank" class="event-loc">📍 南田海岸親水公園</a>
-                </div>
-            </div>
-            
-            <div class="event" data-end="1231">
-                <div class="event-card cancelled">
-                    <div class="card-header">
-                        <span class="event-date">10/24 - 10/25</span>
-                        <span class="tag" style="background:#E74C3C; color:white; border-color:#E74C3C;">取消</span>
-                    </div>
-                    <div class="event-title">2026 池上秋收稻穗藝術節</div>
-                    <div class="event-desc">因薔琵颱風影響，本活動全數取消演出。</div>
-                    <div class="event-loc">📍 台東縣池上鄉萬安社區天堂路稻田區</div>
-                </div>
-            </div>
-
-            <div class="event" data-end="1025">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">10/24 - 10/25</span>
-                        <span class="tag tag-market">市集</span>
-                        <span class="tag tag-free" style="color:#F39C12; border-color:#F39C12;">延期更新</span>
-                    </div>
-                    <div class="event-title">南島咖啡節市集</div>
-                    
-                    <a href="https://tour.taitung.gov.tw/image/57032/?r=1792030684148" target="_blank" style="display: block; margin: -4px -15px !important; border-radius: 0; overflow: hidden;">
-                        <img src="https://tour.taitung.gov.tw/image/57032/?r=1792030684148" alt="南島咖啡節市集" style="width: 100%; display: block; border-radius: 0; margin: 0 !important; padding: 0 !important;">
-                    </a>
-                    
-                    <div class="event-desc">
-                        <div style="display: flex; align-items: flex-start; margin-bottom: 2px;">
-                            <div style="flex-shrink: 0; font-weight: bold;">10/24 (六)｜</div>
-                            <div>13:00~19:00</div>
-                        </div>
-                        <div style="display: flex; align-items: flex-start;">
-                            <div style="flex-shrink: 0; font-weight: bold;">10/25 (日)｜</div>
-                            <div>11:00~18:00</div>
-                        </div>
-                    </div>
-                    <a href="https://maps.google.com/?q=台東波浪屋" target="_blank" class="event-loc" style="margin-top: 8px;">📍 台東波浪屋前廣場</a>
-                </div>
-            </div>
-
-            <div class="event" data-end="1026">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">10/25 - 10/26</span>
-                        <span class="tag tag-market">美食</span>
-                        <span class="tag tag-free" style="color:#F39C12; border-color:#F39C12;">延期更新</span>
-                    </div>
-                    <div class="event-title">🧺2026臺東慢食節《夜食餐桌》</div>
-                    <a href="https://tour.taitung.gov.tw/image/57000/1024x768" target="_blank" style="display: block; margin: -4px -15px !important; border-radius: 0; overflow: hidden;">
-                        <img src="https://tour.taitung.gov.tw/image/57000/1024x768" alt="2026臺東慢食節" style="width: 100%; display: block; border-radius: 0; margin: 0 !important; padding: 0 !important;">
-                    </a>
-                    <div class="event-desc">時間：15:00~20:00</div>
-                    <a href="https://maps.google.com/?q=臺東新生公園" target="_blank" class="event-loc" style="margin-top: 4px;">📍臺東新生公園廣場</a>
-                </div>
-            </div>
-
-            <div class="event" data-end="1030">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">10/30</span>
-                        <span class="tag tag-music">音樂</span>
-                        <span class="tag tag-market">市集</span>
-                    </div>
-                    <div class="event-title">🎤微光集・卡K開麥拉</div>
-                    <div class="event-desc">時間：19:00~22:00<br>玩樂樂團, 思奈, 阿法, 巴大雄</div>
-                    <a href="https://maps.google.com/?q=台東市鐵花路371號" target="_blank" class="event-loc">📍微光集 (台東市鐵花路371號)</a>
-                </div>
-            </div>
-            
-            <div class="event" data-end="1031">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">10/31</span>
-                        <span class="tag tag-market">市集</span>
-                    </div>
-                    <div class="event-title">🥦台東純素市集 Taitung Vegan Market</div>
-                    <div class="event-desc">時間：15:00~19:00<br>台灣著名的草食百老匯，為大家帶來味蕾不一樣的感受！</div>
-                    <a href="https://maps.google.com/?q=台東市南京路市民廣場" target="_blank" class="event-loc">📍南京路市民廣場</a>
-                </div>
-            </div>
-
-            <div class="event" data-end="1031">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">10/31</span>
-                        <span class="tag tag-market">市集</span>
-                        <span class="tag tag-art" style="background:#A8E6CF; color:#2C3E50;">手作</span>
-                    </div>
-                    <div class="event-title">🌿我在太麻里好解憂＿好解憂散策市集</div>
-                    <div class="event-desc">
-                        13:00~17:00<br>
-                        特色手作、在地美食、農特產選物,文創設計、療癒生活與數位商圈掃碼活動。把美好帶回家，把消費留在地方！
-                    </div>
-                    <a href="https://maps.google.com/?q=太麻里福興宮" target="_blank" class="event-loc">📍太麻里福興宮前</a>
-                </div>
-            </div>
-
-            <div class="event" data-end="1031">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">10/31</span>
-                        <span class="tag tag-sport">療癒</span>
-                        <span class="tag tag-market">市集</span>
-                    </div>
-                    <div class="event-title">♨️2026漫遊知森</div>
-                    <a href="https://taitung.forest.gov.tw/news/0079261" target="_blank" style="display: block; margin: -4px -15px !important; border-radius: 0; overflow: hidden;">
-                        <img src="https://taitung.forest.gov.tw/Attachments/ArticlePicture/79261/1b56ec6ccc534f12a5280b4fdfedf55f.jpg" alt="漫遊2026知森" style="width: 100%; display: block; border-radius: 0; margin: 0 !important; padding: 0 !important;">
-                    </a>
-                    <div class="event-desc">時間：09:30~16:00<br>26攤知森市集 (部分體驗需事前付費報名)</div>
-                    <a href="https://maps.google.com/?q=知本國家森林遊樂區" target="_blank" class="event-loc">📍知本國家森林遊樂區</a>
-                </div>
-            </div>
-
-            <div class="event" data-end="1031">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">10/31</span>
-                        <span class="tag tag-music">音樂</span>
-                    </div>
-                    <div class="event-title">♨️知本溫泉路跑嘉年華音樂會</div>
-                    <div style="margin: -8px -15px 12px -15px; height: 160px; overflow: hidden; border-radius: 0;">
-                        <a href="https://www.beinan.gov.tw/wp-content/uploads/2026/10/%E5%8D%91%E5%8D%97%E9%84%89%E5%85%AC%E6%89%80_%E6%BA%AB%E6%B3%89%E8%B7%AF%E8%B7%91_A1%E6%B5%B7%E5%A0%B1_0-1-1447x2048.jpg" target="_blank" style="display: block;">
-                            <img src="https://www.beinan.gov.tw/wp-content/uploads/2026/10/%E5%8D%91%E5%8D%97%E9%84%89%E5%85%AC%E6%89%80_%E6%BA%AB%E6%B3%89%E8%B7%AF%E8%B7%91_A1%E6%B5%B7%E5%A0%B1_0-1-1447x2048.jpg" alt="知本溫泉路跑嘉年華音樂會" style="width: 100%; height: auto; display: block; margin: -35px 0 0 0; padding: 0;">
-                        </a>
-                    </div>
-                    <div class="event-desc">
-                        時間：16:00~21:00<br>
-                        <div style="margin-top: 4px;">🎵達魯瑪克古謠班, 卑南族青春歌隊, 思奈樂團, 孔亞明, 桑梅絹 (Seredaw)</div>
-                    </div>
-                    <a href="https://maps.google.com/?q=東遊季星星草原" target="_blank" class="event-loc" style="margin-top: 10px;">📍 東遊季星星草原</a>
-                </div>
-            </div>
-
-            <div class="event" data-end="1031">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">10/31</span>
-                        <span class="tag tag-music">音樂</span>
-                        <span class="tag tag-free">免費入場</span>
-                    </div>
-                    <div class="event-title">🐷𝟮𝟬𝟮𝟲 𝗧𝗮𝗶𝘄𝗮𝗻 𝗣𝗔𝗦𝗜𝗪𝗔𝗟𝗜 國際原住民音樂節</div>
-                    <div class="event-desc">13:00開始進場<br>范文凱, 高金龍, 呂薔, Parsha cluB (JP), Saya張惠春, Andrew Gurruwiwi Band (AU)</div>
-                    <a href="https://maps.google.com/?q=臺東森林公園" target="_blank" class="event-loc">📍臺東森林公園</a>
-                </div>
-            </div>
-            <div class="event" data-end="1031">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">10/31</span>
-                    </div>
-                    <div class="event-title">臺東市觀光夜市・精彩好市券</div>
-                    <div class="event-desc">時間：18:00起<br>自備指定環保用品，即可憑100元現金兌換200元好市券！(限量405份，兌完為止)</div>
-                    <a href="https://maps.google.com/?q=臺東市正氣路五權街口" target="_blank" class="event-loc">📍正氣路 × 五權街口 (桂田酒店旁)</a>
-                </div>
-            </div>
-        </div>
-
-        <!-- 11月活動標題 -->
-        <div class="month-header">
-            <div style="font-size: calc(15px * var(--text-scale)); color: #D9534F; font-weight: bold; margin-bottom: -2px; line-height: 1; letter-spacing: 1px;">臺東縣近期活動資訊</div>
-            <div style="display: flex; align-items: flex-end;">
-                <div style="font-size: calc(20px * var(--text-scale)); font-weight: 900; color: #333; letter-spacing: 0.5px; white-space: nowrap; line-height: 1;">11月 November</div>
-                <div style="flex-grow: 1; border-bottom: 3px solid #FFB6B9; margin-left: 12px; position: relative; height: 28px;">
-                    <div style="position: absolute; right: 15px; bottom: -2px; font-size: calc(32px * var(--text-scale)); font-weight: 900; color: #D9534F; font-style: italic; line-height: 1;">2026</div>
-                </div>
-            </div>
-        </div>
-
-        <div class="timeline">
-            <div class="event" data-end="1101">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">11/1</span>
-                        <span class="tag tag-music">音樂</span>
-                        <span class="tag tag-free">免費入場</span>
-                    </div>
-                    <div class="event-title">🐷𝟮𝟬𝟮𝟲 𝗧𝗮𝗶𝘄𝗮𝗻 𝗣𝗔𝗦𝗜𝗪𝗔𝗟𝗜 國際原住民音樂節</div>
-                    <div class="event-desc">13:00開始進場<br>巴燕庭, 鄒女在Party, 范逸臣, RHYTHM REBELS (Bali), 葛西瓦, Shepherds Reign (NZ)</div>
-                    <a href="https://maps.google.com/?q=臺東森林公園" target="_blank" class="event-loc">📍臺東森林公園</a>
-                </div>
-            </div>
-            
-            <div class="event" data-end="1101">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">11/1</span>
-                        <span class="tag tag-sport">路跑</span>
-                        <span class="tag tag-fee">需報名</span>
-                    </div>
-                    <div class="event-title">♨️跑吧！孩子｜2026知本溫泉公益馬拉松</div>
-                    <a href="https://tour.taitung.gov.tw/zh-tw/event-calendar/details/6252" target="_blank" style="display: block; margin: -4px -15px !important; border-radius: 0; overflow: hidden;">
-                        <img src="https://tour.taitung.gov.tw/image/55231/1024x768" alt="2026知本溫泉公益馬拉松" style="width: 100%; display: block; border-radius: 0; margin: 0 !important; padding: 0 !important;">
-                    </a>
-                    <div class="event-desc">06:00~14:30</div>
-                    <a href="https://maps.google.com/?q=知本龍泉路" target="_blank" class="event-loc">📍知本龍泉路第二停車場</a>
-                </div>
-            </div>
-
-            <div class="event" data-end="1105">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">11/5</span>
-                        <span class="tag tag-sport" style="background:#4ECDC4; color:white;">環保</span>
-                    </div>
-                    <div class="event-title">留一天給海洋 淨灘活動</div>
-                    <div class="event-desc">09:30~11:00<br>提供餐點及UV100防曬巾一份，為大自然減負擔！</div>
-                    <a href="https://maps.google.com/?q=臺東金樽漁港" target="_blank" class="event-loc">📍臺東金樽漁港</a>
-                </div>
-            </div>
-            
-            <div class="event" data-end="1107">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">11/6 - 11/7</span>
-                        <span class="tag tag-market">嘉年華</span>
-                        <span class="tag tag-art" style="background:#A8E6CF; color:#2C3E50;">文化體驗</span>
-                    </div>
-                    <div class="event-title">🔥115年原住民族教育成果展｜飲食文化饗宴</div>
-                    
-                    <div class="event-desc">
-                        <div style="margin-bottom: 8px; text-align: justify;">
-                            17所學校 × 7大族群，吃喝玩樂 ALL IN 臺東！結合原民美食、文化手作與趣味闖關的豐富饗宴。
-                        </div>
-                        <div style="font-weight: bold; color: var(--ink-dark); margin-bottom: 2px;">【開幕晚會：在臺東EAT起嗨！】</div>
-                        <div style="margin-bottom: 8px;">
-                            <span style="font-weight: bold;">時間：</span>11/06 (五) 18:00~21:00<br>
-                            童趣展演、水管阿民達人秀、跪父樂團、全民大圍舞接力登場！
-                        </div>
-                        <div style="font-weight: bold; color: var(--ink-dark); margin-bottom: 2px;">【走進臺東山海風景｜三大裝置】</div>
-                        <div style="margin-bottom: 4px;">
-                            設有瞭望台、嘉明湖意象，以及超好玩的<span style="font-weight: bold; color: var(--pop-pink);">傳統鞦韆架</span>！
-                        </div>
-                        <div style="display: flex; align-items: flex-start; margin-bottom: 8px; font-size: 12.5px;">
-                            <span style="flex-shrink: 0; color: #856404; font-weight: bold;">⚠️鞦韆體驗：</span>
-                            <div style="color: #666;">
-                                限11/6-11/7的15:00-16:00及17:00-18:00開放排隊體驗。(建議體重50公斤以下)
-                            </div>
-                        </div>
-                        <div style="font-weight: bold; color: var(--ink-dark); margin-bottom: 2px;">【知識延伸：原民論壇與分享】</div>
-                        <div style="margin-bottom: 4px;">
-                            地點：臺東大學台東校區 演藝廳<br>
-                            11/06 13:00~17:00 Ponay卜耐、瑞莎主題分享<br>
-                            11/07 08:00~17:00 原住民族教育論壇
-                        </div>
-                    </div>
-                    <a href="https://maps.google.com/?q=臺東市新生廣場" target="_blank" class="event-loc" style="margin-top: 8px;">📍臺東市新生廣場 (秀泰影城旁)</a>
-                </div>
-            </div>
-
-            <!-- 第一階段：衝浪相關賽事 (11/6-11/8) -->
-            <div class="event" data-end="1108">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">11/6 - 11/8</span>
-                        <span class="tag tag-sport">衝浪</span>
-                        <span class="tag tag-free">免費觀賽</span>
-                    </div>
-                    <div class="event-title">🏄‍♂️2026臺灣國際衝浪公開賽｜國內賽</div>
-                    <a href="https://www.facebook.com/share/1JC973mqgS/?mibextid=wwXIfr" target="_blank" style="display: block; margin: -4px -15px !important; border-radius: 0; overflow: hidden;">
-                        <img src="https://file.ttpush.app/ttpush/minucipalities/6aec3d984a9e9.png" alt="2026臺灣國際衝浪公開賽" style="width: 100%; display: block; border-radius: 0; margin: 0 !important; padding: 0 !important;">
-                    </a>
-                    <div class="event-desc">
-                        <div style="font-weight: bold; color: var(--ink-dark); margin-bottom: 2px;">【國內賽事期間】</div>
-                        <div>每日約07:00開始賽程 (實際依浪況調整)</div>
-                        <div style="color: var(--pop-pink); font-weight: bold; margin-top: 4px;">11/06 (五) 10:00~10:30 開幕儀式</div>
-                        <div style="margin-top: 4px; margin-bottom: 10px;">包含男女短板、長板、青少年短板等項目。</div>
-                        
-                        <a href="https://www.facebook.com/share/p/1FVva4v22c/?mibextid=wwXIfr" target="_blank" style="display: flex; align-items: center; justify-content: center; background-color: #E8F4FD; color: #0056B3; padding: 8px; border-radius: 8px; font-weight: bold; text-decoration: none; border: 1px solid #B8DAFF; box-shadow: 2px 2px 0px rgba(0,86,179,0.15); transition: 0.2s;">
-                            🚌查看「免費接駁專車」時刻表
-                        </a>
-                    </div>
-                    <a href="https://maps.google.com/?q=臺東金樽漁港" target="_blank" class="event-loc">📍臺東金樽漁港</a>
-                </div>
-            </div>
-
-            <div class="event" data-end="1108">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">11/6 - 11/8</span>
-                        <span class="tag tag-sport" style="background:#4ECDC4; color:white;">極限運動</span>
-                    </div>
-                    <div class="event-title">🛹滑板賽與體驗｜臺灣國際衝浪公開賽系列</div>
-                    <div class="event-desc">
-                        <div style="font-weight: bold; color: var(--ink-dark); margin-bottom: 2px;">【滑板賽 Skate Jam】</div>
-                        <div style="margin-bottom: 10px;">
-                            11/07(六) 13:30~17:30 頂尖滑板人同場較勁！<br>
-                            <a href="https://reurl.cc/MWmZav" target="_blank" style="display: inline-block; margin-top: 4px; color: var(--pop-pink); font-weight: bold; text-decoration: underline;">👉 賽事線上報名</a>
-                        </div>
-                        
-                        <div style="font-weight: bold; color: var(--ink-dark); margin-bottom: 4px;">【滑板體驗 (採現場報名)】</div>
-                        <div style="display: flex; align-items: flex-start; margin-bottom: 2px;">
-                            <span style="flex-shrink: 0; font-weight: bold;">11/06 (五)：</span><div>14:00~16:00</div>
-                        </div>
-                        <div style="display: flex; align-items: flex-start; margin-bottom: 2px;">
-                            <span style="flex-shrink: 0; font-weight: bold;">11/07 (六)：</span><div>10:00~12:00、14:00~16:00</div>
-                        </div>
-                        <div style="display: flex; align-items: flex-start;">
-                            <span style="flex-shrink: 0; font-weight: bold;">11/08 (日)：</span><div>10:00~12:00</div>
-                        </div>
-                    </div>
-                    <a href="https://maps.google.com/?q=臺東金樽漁港" target="_blank" class="event-loc" style="margin-top: 8px;">📍臺東金樽漁港</a>
-                </div>
-            </div>
-
-            <div class="event" data-end="1108">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">11/6 - 11/8</span>
-                        <span class="tag tag-market" style="background:#A8E6CF; color:#2C3E50;">旅遊</span>
-                        <span class="tag tag-fee">需付費</span>
-                    </div>
-                    <div class="event-title">🏄‍♂️衝浪小旅行 (第一梯次)｜臺灣國際衝浪公開賽</div>
-                    <div class="event-desc">
-                        <div style="font-weight: bold; color: var(--ink-dark); margin-bottom: 6px;">【專案優惠價$500/人】名額有限</div>
-                        <div style="display: flex; align-items: flex-start; margin-bottom: 6px;">
-                            <span style="flex-shrink: 0; font-weight: bold;">遊程①：</span>
-                            <div>
-                                新港職人見學一日遊<br>
-                                <span style="font-size: 0.9em; color: #666;">(魚市場見學、職人手作、永續午餐、衝浪導覽)</span><br>
-                                <a href="https://www.mytaitungtrip.com/surfingtour1" target="_blank" style="display: inline-block; margin-top: 2px; color: var(--pop-pink); font-weight: bold; text-decoration: underline;">👉 點此報名</a>
-                            </div>
-                        </div>
-                        <div style="display: flex; align-items: flex-start;">
-                            <span style="flex-shrink: 0; font-weight: bold;">遊程②：</span>
-                            <div>
-                                山海獵人足跡一日遊<br>
-                                <span style="font-size: 0.9em; color: #666;">(傳統射箭、山林走讀、永續午餐、衝浪導覽)</span><br>
-                                <a href="https://www.mytaitungtrip.com/surfingtour2" target="_blank" style="display: inline-block; margin-top: 2px; color: var(--pop-pink); font-weight: bold; text-decoration: underline;">👉 點此報名</a>
-                            </div>
-                        </div>
-                    </div>
-                    <a href="https://maps.google.com/?q=臺東金樽漁港" target="_blank" class="event-loc" style="margin-top: 8px;">📍臺東金樽漁港</a>
-                </div>
-            </div>
-
-            <div class="event" data-end="1108">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">11/6 - 11/8</span>
-                        <span class="tag tag-market">市集</span>
-                        <span class="tag tag-art" style="background:#A8E6CF; color:#2C3E50;">環保</span>
-                    </div>
-                    <div class="event-title">🏄‍♂️海洋市集 (第一階段)｜臺灣國際衝浪公開賽</div>
-                    <div class="event-desc">
-                        <div style="display: flex; align-items: flex-start; margin-bottom: 4px;">
-                            <span style="flex-shrink: 0; font-weight: bold;">時間：</span>
-                            <div>12:00~17:00</div>
-                        </div>
-                        <div style="display: flex; align-items: flex-start; margin-bottom: 4px;">
-                            <span style="flex-shrink: 0; font-weight: bold;">好康：</span>
-                            <div>自備環保餐具或提袋消費（不限金額），可至服務台兌換限量「環保海龜杯墊」！</div>
-                        </div>
-                        <div style="display: flex; align-items: flex-start;">
-                            <span style="flex-shrink: 0; font-weight: bold;">美食：</span>
-                            <div>集結現炸鬼頭刀、披薩等多家在地人氣美食與文創品牌。</div>
-                        </div>
-                    </div>
-                    <a href="https://maps.google.com/?q=臺東金樽漁港" target="_blank" class="event-loc" style="margin-top: 8px;">📍臺東金樽漁港</a>
-                </div>
-            </div>
-            <!-- 衝浪第一階段結束 -->
-
-            <div class="event ongoing " data-end="1127">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">11/6 - 11/27</span>
-                        <span class="tag tag-art">藝文</span>
-                    </div>
-                    <div class="event-title">📸衝浪攝影比賽｜臺灣國際衝浪公開賽系列</div>
-                    <div class="event-desc">
-                        <div style="display: flex; align-items: flex-start; margin-bottom: 4px;">
-                            <span style="flex-shrink: 0; font-weight: bold;">作品徵件：</span>
-                            <div>11/06 05:00～11/22 17:00</div>
-                        </div>
-                        <div style="display: flex; align-items: flex-start; margin-bottom: 6px;">
-                            <span style="flex-shrink: 0; font-weight: bold;">全民投票：</span>
-                            <div>11/23 00:00～11/27 12:00 (參與投票可抽好禮)</div>
-                        </div>
-                        <div style="margin-bottom: 6px;">用相機定格金樽的溫度、浪尖的專注與市集的笑意，高額獎金等你帶回家！</div>
-                        <a href="https://contest.plus1today.tw/2026taiwanopenofsurfing" target="_blank" style="display: inline-block; color: var(--pop-pink); font-weight: bold; text-decoration: underline;">👉 詳細簡章與報名</a>
-                    </div>
-                    <a href="https://maps.google.com/?q=臺東金樽漁港" target="_blank" class="event-loc" style="margin-top: 4px;">📍臺東金樽漁港</a>
-                </div>
-            </div>
-
-            <div class="event" data-end="1107">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">11/7</span>
-                    </div>
-                    <div class="event-title">臺東市觀光夜市・精彩好市券</div>
-                    <div class="event-desc">18:00起<br>自備指定環保用品，即可憑100元現金兌換200元好市券！(限量405份，兌完為止)</div>
-                    <a href="https://maps.google.com/?q=臺東市正氣路五權街口" target="_blank" class="event-loc">📍正氣路 × 五權街口 (桂田酒店旁)</a>
-                </div>
-            </div>
-            
-            <div class="event" data-end="1108">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">11/7 - 11/8</span>
-                        <span class="tag tag-art">藝文展演</span>
-                        <span class="tag tag-fee">需購票</span>
-                    </div>
-                    <div class="event-title">🎭2026臺東藝穗節《找書・人》｜破藝術工作室</div>
-                    <div class="event-desc">
-                        <div style="font-weight: bold; color: var(--ink-dark); margin-bottom: 4px;">圖書館裡看一本正在被書寫的書？</div>
-                        <div style="margin-bottom: 8px;">以尋找一本神秘之書為起點，讓旅人走進一段與書本、閱讀及認知有關的旅程，在圖書館展開不同的探索。</div>
-                        
-                        <div style="font-weight: bold; color: var(--ink-dark); margin-bottom: 2px;">【展演場次】票價$100</div>
-                        <div style="display: flex; align-items: flex-start; margin-bottom: 2px;">
-                            <span style="flex-shrink: 0; font-weight: bold;">11/07 (六)：</span><div>18:00~18:45、19:30~20:15</div>
-                        </div>
-                        <div style="display: flex; align-items: flex-start; margin-bottom: 2px;">
-                            <span style="flex-shrink: 0; font-weight: bold;">11/08 (日)：</span><div>18:00~18:45、19:30~20:15</div>
-                        </div>
-                        
-                        <a href="https://www.accupass.com/go/TheMissingChapter" target="_blank" style="display: inline-block; margin-top: 6px; color: var(--pop-pink); font-weight: bold; text-decoration: underline;">👉 點此線上購票</a>
-                    </div>
-                    <a href="https://maps.google.com/?q=臺東縣立圖書館" target="_blank" class="event-loc" style="margin-top: 8px;">📍臺東縣立圖書館</a>
-                </div>
-            </div>
-
-            <div class="event" data-end="1108">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">11/8</span>
-                        <span class="tag tag-sport" style="background:#4ECDC4; color:white;">體能</span>
-                    </div>
-                    <div class="event-title">🏃太平洋體能挑戰賽｜臺灣國際衝浪公開賽系列</div>
-                    <div class="event-desc">
-                        <div style="font-weight: bold; color: var(--ink-dark); margin-bottom: 4px;">09:00~16:00</div>
-                        以陸連島與「貓洞」獨特地景為舞台的海岸線障礙賽，無論健身玩家、跑者或新手，一起踏上海灘突破極限！<br>
-                        <a href="https://www.focusline.com.tw/261108JB" target="_blank" style="display: inline-block; margin-top: 6px; color: var(--pop-pink); font-weight: bold; text-decoration: underline;">👉 賽事線上報名</a>
-                    </div>
-                    <a href="https://maps.google.com/?q=臺東金樽漁港" target="_blank" class="event-loc" style="margin-top: 4px;">📍臺東金樽漁港</a>
-                </div>
-            </div>
-            
-                        <!-- 2026 臺東藝穗節《山海象限》活動卡片 (圖片在中間版) -->
-            <div class="event" data-end="1113">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">11/13</span>
-                        <span class="tag tag-art">藝文展演</span>
-                    </div>
-                    
-                    <div class="event-title">🎭 2026臺東藝穗節《山海象限》</div>
-                    
-                    <!-- 圖片放回中間，並調整間距與其他卡片一致 -->
-                    <div class="event-img-container" style="margin: -4px -15px 4px -15px; overflow: hidden;">
-                        <img src="https://static.accupass.com/eventbanner/2610050044071937273144.jpg" alt="2026臺東藝穗節《山海象限》" style="width: 100%; height: auto; display: block; border-radius: 0;">
-                    </div>
-                    
-                    <div class="event-desc">
-                        <div style="font-weight: bold; color: var(--ink-dark); margin-bottom: 4px;">19:00</div>
-                        <div style="font-weight: bold; color: var(--ink-dark); margin-bottom: 4px;">山、海與火的相遇 🔥</div>
-                        <div style="margin-bottom: 8px;">當山海的壯闊遇上千變萬化的火焰，會交織出什麼樣的風景？邀請你一起見證這場充滿熱烈氣息的戶外演出。</div>
-                    </div>
-                    
-                    <a href="https://maps.google.com/?q=臺東新生公園" target="_blank" class="event-loc" style="margin-top: 4px;">📍 臺東新生公園 (秀泰影城旁)</a>
-                </div>
-            </div>
-
-            <!-- 2026 臺東藝穗節：精彩閉幕週總覽 -->
-            <div class="event" data-end="1115">
-                <div class="event-card">
-                    <!-- 1. 標籤與日期 (置頂) -->
-                    <div class="card-header">
-                        <span class="event-date">11/13 - 11/15</span>
-                        <span class="tag tag-art">藝穗閉幕週</span>
-                    </div>
-                    
-                    <!-- 2. 標題 -->
-                    <div class="event-title">🎭 2026臺東藝穗節：精彩閉幕週</div>
-                    
-                    <!-- 3. 圖片放回中間，並調整間距與其他卡片一致 -->
-                    <div class="event-img-container" style="margin: -4px -15px 4px -15px; overflow: hidden;">
-                        <img src="https://oa.taitung.gov.tw/fileView.do?realName=j3013_temp1791339541816.png&filePath=/eip2-slideshow/" alt="2026臺東藝穗節第四週節目表" style="width: 100%; height: auto; display: block; border-radius: 0;">
-                    </div>
-                    
-                    <!-- 4. 內文與精簡版活動連結 -->
-                    <div class="event-desc">
-                        <div style="margin-bottom: 8px; line-height: 1.5;">從山海之間走進城市日常，最後一週環境劇場與藝術工作坊壓軸登場，把週末放進藝穗的座標裡！✨</div>
-                        
-                        <div style="font-weight: bold; color: var(--ink-dark); margin-bottom: 8px; margin-top: 12px; font-size: 13px;">👇 點擊各節目直接前往 Accupass 索票 / 購票：</div>
-                        
-                        <!-- 獨立活動連結清單：只留「免費索票」與「售票」兩種不會變的屬性 -->
-                        <div style="display: flex; flex-direction: column; gap: 6px;">
-                            <a href="https://www.accupass.com/go/ttf0309" target="_blank" style="text-decoration: none; background: #f8f9fa; padding: 8px 12px; border-radius: 6px; color: #333; border: 1px solid #eee; display: flex; justify-content: space-between; align-items: center;">
-                                <span style="font-weight: bold; font-size: 14px;">《看海的人》</span><span style="font-size: 12px; color: #28a745; font-weight: bold;">免費索票</span>
-                            </a>
-                            <a href="https://www.accupass.com/go/ttf0307" target="_blank" style="text-decoration: none; background: #f8f9fa; padding: 8px 12px; border-radius: 6px; color: #333; border: 1px solid #eee; display: flex; justify-content: space-between; align-items: center;">
-                                <span style="font-weight: bold; font-size: 14px;">《桃妹》雙人演出</span><span style="font-size: 12px; color: #0056b3;">售票</span>
-                            </a>
-                            <a href="https://www.accupass.com/go/ttf0303" target="_blank" style="text-decoration: none; background: #f8f9fa; padding: 8px 12px; border-radius: 6px; color: #333; border: 1px solid #eee; display: flex; justify-content: space-between; align-items: center;">
-                                <span style="font-weight: bold; font-size: 14px;">《雙生之聲》</span><span style="font-size: 12px; color: #0056b3;">售票</span>
-                            </a>
-                            <a href="https://www.accupass.com/go/ttf0304" target="_blank" style="text-decoration: none; background: #f8f9fa; padding: 8px 12px; border-radius: 6px; color: #333; border: 1px solid #eee; display: flex; justify-content: space-between; align-items: center;">
-                                <span style="font-weight: bold; font-size: 14px;">《身體之書—消失》</span><span style="font-size: 12px; color: #28a745; font-weight: bold;">免費索票</span>
-                            </a>
-                            <a href="https://www.accupass.com/go/ttf0305" target="_blank" style="text-decoration: none; background: #f8f9fa; padding: 8px 12px; border-radius: 6px; color: #333; border: 1px solid #eee; display: flex; justify-content: space-between; align-items: center;">
-                                <span style="font-weight: bold; font-size: 14px;">《為了活上去》</span><span style="font-size: 12px; color: #28a745; font-weight: bold;">免費索票</span>
-                            </a>
-                            <a href="https://www.accupass.com/go/Writeaplay" target="_blank" style="text-decoration: none; background: #f8f9fa; padding: 8px 12px; border-radius: 6px; color: #333; border: 1px solid #eee; display: flex; justify-content: space-between; align-items: center;">
-                                <span style="font-weight: bold; font-size: 14px;">《編劇不難》工作坊</span><span style="font-size: 12px; color: #0056b3;">售票</span>
-                            </a>
-                            <a href="https://www.accupass.com/go/sound-collage" target="_blank" style="text-decoration: none; background: #f8f9fa; padding: 8px 12px; border-radius: 6px; color: #333; border: 1px solid #eee; display: flex; justify-content: space-between; align-items: center;">
-                                <span style="font-weight: bold; font-size: 14px;">《記憶疊影》拼貼</span><span style="font-size: 12px; color: #0056b3;">售票</span>
-                            </a>
-                            <a href="https://www.accupass.com/go/ttf0406" target="_blank" style="text-decoration: none; background: #f8f9fa; padding: 8px 12px; border-radius: 6px; color: #333; border: 1px solid #eee; display: flex; justify-content: space-between; align-items: center;">
-                                <span style="font-weight: bold; font-size: 14px;">🤡 《有趣！肢體喜劇》</span><span style="font-size: 12px; color: #28a745; font-weight: bold;">免費索票</span>
-                            </a>
-                        </div>
-                    </div>
-                    
-                    <a href="https://www.taitungfringefestival.com/" target="_blank" class="event-loc" style="margin-top: 12px; text-align: center; display: block; font-weight: bold;">🌐 前往藝穗節官方網站看更多資訊</a>
-                </div>
-            </div>
-
-
-
-
-
-           <!-- 勞工大學成果展 -->
-            <div class="event" data-end="1114">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">11/14</span>
-                        <span class="tag tag-art" style="background:#A8E6CF; color:#2C3E50;">體驗課程</span>
-                        <span class="tag tag-market" style="background:#E67E22;">打卡好禮</span>
-                    </div>
-                    <div class="event-title">🎓115年臺東縣勞工大學成果展</div>
-                    <div class="event-desc">
-                        <div style="font-weight: bold; color: var(--ink-dark); margin-bottom: 4px;">07:30~10:00 (早鳥限定)</div>
-                        <div style="margin-bottom: 6px;">現場限量體驗活動、體驗課程拿好物，還有拍照打卡送好禮，邀請大家一起來相聚！</div>
-                        <a href="https://ttlu.taitung.gov.tw/news/detail/257?page=1" target="_blank" style="display: inline-block; color: var(--pop-pink); font-weight: bold; text-decoration: underline;">👉 詳細活動公告</a>
-                    </div>
-                    <a href="https://maps.google.com/?q=臺東森林公園大草坪" target="_blank" class="event-loc" style="margin-top: 4px;">📍臺東森林公園 大草坪</a>
-                </div>
-            </div>
-
-
-                        <!-- 2026東海岸旗魚季 -->
-            <div class="event" data-end="1114">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">11/14</span>
-                        <span class="tag tag-music">嘉年華</span>
-                        <span class="tag tag-market">市集</span>
-                        <span class="tag tag-art" style="background:#A8E6CF; color:#2C3E50;">手作闖關</span>
-                    </div>
-                    <div class="event-title">🐟2026東海岸旗魚季｜旗享東岸嘉年華</div>
-                    <a href="https://file.ttpush.app/ttpush/news/6af28a0f36ae2.png" target="_blank" style="display: block; margin: -4px -15px !important; border-radius: 0; overflow: hidden;">
-                        <img src="https://file.ttpush.app/ttpush/news/6af28a0f36ae2.png" alt="2026東海岸旗魚季" style="width: 100%; display: block; border-radius: 0; margin: 0 !important; padding: 0 !important;">
-                    </a>
-                    
-                    <div class="event-desc">
-                        <div style="font-weight: bold; color: var(--ink-dark); margin-bottom: 8px;">【旗海永續・十大系列活動】(部分節錄)</div>
-                        
-                        <div style="display: flex; align-items: flex-start; margin-bottom: 6px;">
-                            <div style="flex-shrink: 0; font-weight: bold;">09:00起｜</div>
-                            <div>黑潮市集、漁村地圖集章、體驗講堂<br><span style="font-size: 12px; color: #666;">集結24組商家</span></div>
-                        </div>
-                        
-                        <div style="display: flex; align-items: flex-start; margin-bottom: 6px;">
-                            <div style="flex-shrink: 0; font-weight: bold;">09:30起｜</div>
-                            <div>海廢重生創意手作 (含現場報名)</div>
-                        </div>
-                        
-                        <div style="display: flex; align-items: flex-start; margin-bottom: 6px;">
-                            <div style="flex-shrink: 0; font-weight: bold;">10:30起｜</div>
-                            <div>親子闖關 (成功獲100元餐券)</div>
-                        </div>
-                        
-                        <div style="display: flex; align-items: flex-start; margin-bottom: 6px;">
-                            <div style="flex-shrink: 0; font-weight: bold;">13:00起｜</div>
-                            <div>旗魚神賜福<br><span style="font-size: 12px; color: #666;">成功擲出聖筊可獲好運「旗魚神御守」，送完為止</span></div>
-                        </div>
-                        
-                        <div style="display: flex; align-items: flex-start; margin-bottom: 12px;">
-                            <div style="flex-shrink: 0; font-weight: bold; color: var(--pop-pink);">15:30起｜</div>
-                            <div><span style="color: var(--pop-pink); font-weight: bold;">一盤東海岸 (限量免費品嚐)</span><br><span style="font-size: 12px; color: #666; font-weight: bold;">含旗魚生魚片、東海岸白蝦、鬼頭刀魚米花、旗魚丸湯。</span></div>
-                        </div>
-
-                        <div style="font-weight: bold; color: var(--ink-dark); margin-bottom: 2px;">17:30 千人金曲晚宴</div>
-                        <div>🎵葉璦菱, 曾心梅, 江志豐, 晨悠, 張芮菲</div>
-                    </div> 
-
-                    <!-- 雙按鈕模組：換上電子手冊 -->
-                    <div style="display: flex; gap: 8px; margin-top: 15px; flex-wrap: wrap;">
-                        <a href="https://maps.google.com/?q=成功鎮海濱公園" target="_blank" class="event-loc" style="margin-top: 0;">📍成功鎮海濱公園</a>
-                        <a href="https://reurl.cc/0k5xjx" target="_blank" class="event-loc" style="margin-top: 0; background: #FFF9E6; border-color: #FAD7A1; color: #D35400;">📱 專屬電子手冊</a>
-                    </div>
-                </div> 
-            </div>
-
-            <!-- 第二階段：衝浪相關賽事 (11/14-11/22) -->
-            <div class="event" data-end="1122">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">11/14 - 11/22</span>
-                        <span class="tag tag-sport">衝浪</span>
-                        <span class="tag tag-free">免費觀賽</span>
-                    </div>
-                    <div class="event-title">🏄‍♂️2026臺灣國際衝浪公開賽｜國際賽</div>
-                    <a href="https://oa.taitung.gov.tw/fileView.do?realName=j3013_temp1793086842857.jpg&filePath=/eip2-slideshow/" target="_blank" style="display: block; margin: -4px -15px !important; border-radius: 0; overflow: hidden;">
-                        <img src="https://oa.taitung.gov.tw/fileView.do?realName=j3013_temp1793086842857.jpg&filePath=/eip2-slideshow/" alt="2026臺灣國際衝浪公開賽" style="width: 100%; display: block; border-radius: 0; margin: 0 !important; padding: 0 !important;">
-                    </a>
-                    <div class="event-desc">
-                        <div style="font-weight: bold; color: var(--ink-dark); margin-bottom: 4px;">短版世界積分巡迴賽 INTL 6,000<br>★ WSL全球僅設四站的頂級賽事 ★</div>
-                        <div style="font-weight: bold; color: var(--ink-dark); margin-bottom: 2px;">【國際賽事期間】 (實際依浪況調整)</div>
-                        <div>11/14 08:30～15:30 練習日</div>
-                        <div style="color: var(--pop-pink); font-weight: bold; margin-top: 4px; margin-bottom: 4px;">11/14 (六) 14:00~14:30 開幕儀式 </div>
-                        <div style="margin-bottom: 10px;">11/15～11/22 06:00～17:00 巡迴賽</div>
-
-                        <a href="https://www.facebook.com/share/p/1FVva4v22c/?mibextid=wwXIfr" target="_blank" style="display: flex; align-items: center; justify-content: center; background-color: #E8F4FD; color: #0056B3; padding: 8px; border-radius: 8px; font-weight: bold; text-decoration: none; border: 1px solid #B8DAFF; box-shadow: 2px 2px 0px rgba(0,86,179,0.15); transition: 0.2s;">
-                            🚌查看「免費接駁專車」時刻表
-                        </a>
-                    </div>
-                    <a href="https://maps.google.com/?q=臺東金樽漁港" target="_blank" class="event-loc">📍臺東金樽漁港</a>
-                </div>
-            </div>
-
-            <div class="event" data-end="1122">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">11/14 - 11/22</span>
-                        <span class="tag tag-market" style="background:#A8E6CF; color:#2C3E50;">旅遊</span>
-                        <span class="tag tag-fee">需付費</span>
-                    </div>
-                    <div class="event-title">🏄‍♂️衝浪小旅行 (第二梯次)｜臺灣國際衝浪公開賽</div>
-                    <div class="event-desc">
-                        <div style="font-weight: bold; color: var(--ink-dark); margin-bottom: 6px;">【專案優惠價$500/人】名額有限</div>
-                        <div style="display: flex; align-items: flex-start; margin-bottom: 6px;">
-                            <span style="flex-shrink: 0; font-weight: bold;">遊程①：</span>
-                            <div>
-                                新港職人見學一日遊<br>
-                                <span style="font-size: 0.9em; color: #666;">魚市場見學、職人手作、永續午餐、衝浪導覽</span><br>
-                                <a href="https://www.mytaitungtrip.com/surfingtour1" target="_blank" style="display: inline-block; margin-top: 2px; color: var(--pop-pink); font-weight: bold; text-decoration: underline;">👉 點此報名</a>
-                            </div>
-                        </div>
-                        <div style="display: flex; align-items: flex-start;">
-                            <span style="flex-shrink: 0; font-weight: bold;">遊程②：</span>
-                            <div>
-                                山海獵人足跡一日遊<br>
-                                <span style="font-size: 0.9em; color: #666;">傳統射箭、山林走讀、永續午餐、衝浪導覽</span><br>
-                                <a href="https://www.mytaitungtrip.com/surfingtour2" target="_blank" style="display: inline-block; margin-top: 2px; color: var(--pop-pink); font-weight: bold; text-decoration: underline;">👉 點此報名</a>
-                            </div>
-                        </div>
-                    </div>
-                    <a href="https://maps.google.com/?q=臺東金樽漁港" target="_blank" class="event-loc" style="margin-top: 8px;">📍臺東金樽漁港</a>
-                </div>
-            </div>
-
-            <div class="event" data-end="1122">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">11/14 - 11/22</span>
-                        <span class="tag tag-market">市集</span>
-                        <span class="tag tag-art" style="background:#A8E6CF; color:#2C3E50;">環保</span>
-                    </div>
-                    <div class="event-title">🏄‍♂️海洋市集 (第二階段)｜臺灣國際衝浪公開賽</div>
-                    <div class="event-desc">
-                        <div style="display: flex; align-items: flex-start; margin-bottom: 4px;">
-                            <span style="flex-shrink: 0; font-weight: bold;">時間：</span>
-                            <div>12:00~17:00</div>
-                        </div>
-                        <div style="display: flex; align-items: flex-start; margin-bottom: 4px;">
-                            <span style="flex-shrink: 0; font-weight: bold;">好康：</span>
-                            <div>自備環保餐具或提袋消費（不限金額），可至服務台兌換限量「環保海龜杯墊」！</div>
-                        </div>
-                        <div style="display: flex; align-items: flex-start;">
-                            <span style="flex-shrink: 0; font-weight: bold;">美食：</span>
-                            <div>集結現炸鬼頭刀、披薩等多家在地人氣美食與文創品牌。</div>
-                        </div>
-                    </div>
-                    <a href="https://maps.google.com/?q=臺東金樽漁港" target="_blank" class="event-loc" style="margin-top: 8px;">📍臺東金樽漁港</a>
-                </div>
-            </div>
-            <!-- 衝浪第二階段結束 -->
-
-            <div class="event" data-end="1115">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">11/14 - 11/15</span>
-                        <span class="tag tag-music">音樂舞蹈</span>
-                        <span class="tag tag-free">免費索票</span>
-                    </div>
-                    <div class="event-title">🎭2026臺東藝穗節《身體之書—消失》｜南方跳實驗空間</div>
-                    <div class="event-desc">
-                        <div style="font-weight: bold; color: var(--ink-dark); margin-bottom: 4px;">從真實生命經驗出發的凝視</div>
-                        <div style="margin-bottom: 8px;">如果書本能留下文字，那麼身體呢？透過音樂與舞蹈呈現，將身體視為另一種可以閱讀的文本，探討消失與記憶的延續。</div>
-                        
-                        <div style="font-weight: bold; color: var(--ink-dark); margin-bottom: 2px;">【展演場次】免費索票</div>
-                        <div style="display: flex; align-items: flex-start; margin-bottom: 2px;">
-                            <span style="flex-shrink: 0; font-weight: bold;">11/14 (六)：</span><div>19:30~20:15</div>
-                        </div>
-                        <div style="display: flex; align-items: flex-start; margin-bottom: 2px;">
-                            <span style="flex-shrink: 0; font-weight: bold;">11/15 (日)：</span><div>17:45~18:30</div>
-                        </div>
-                        
-                        <a href="https://www.accupass.com/go/ttf0304" target="_blank" style="display: inline-block; margin-top: 6px; color: var(--pop-pink); font-weight: bold; text-decoration: underline;">👉 點此免費索票</a>
-                    </div>
-                    <a href="https://maps.google.com/?q=臺東縣立圖書館" target="_blank" class="event-loc" style="margin-top: 8px;">📍臺東縣立圖書館</a>
-                </div>
-            </div>
-            
-            <div class="event" data-end="1115">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">11/15</span>
-                        <span class="tag tag-music">舞蹈</span>
-                    </div>
-                    <div class="event-title">💃街舞大賽 Street Dance Battle｜臺灣國際衝浪公開賽系列</div>
-                    <div class="event-desc">
-                        <div style="font-weight: bold; color: var(--ink-dark); margin-bottom: 4px;">12:00~16:00</div>
-                        透過排舞競賽帶來海洋與街頭文化的跨界碰撞，號召各路舞者用最炸的節奏引爆東海岸熱情！<br>
-                        <a href="https://forms.gle/cNYKqthWaUTmnnYd8" target="_blank" style="display: inline-block; margin-top: 6px; color: var(--pop-pink); font-weight: bold; text-decoration: underline;">👉 賽事線上報名</a>
-                    </div>
-                    <a href="https://maps.google.com/?q=臺東金樽漁港" target="_blank" class="event-loc" style="margin-top: 4px;">📍臺東金樽漁港</a>
-                </div>
-            </div>
-                
-                <!-- 11/21 2026釣仔魚文化季・富岡旬味日 -->
-            <div class="event" data-end="1121">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">11/21</span>
-                        <span class="tag tag-market">市集</span>
-                        <span class="tag tag-art" style="background:#3498DB; color:white;">漁港體驗</span>
-                    </div>
-                    <div class="event-title">🌊2026釣仔魚文化季・富岡旬味日</div> 
-                                        <div class="event-desc">
-                        <div style="font-weight: bold; color: var(--ink-dark); margin-bottom: 6px;">⏰08:00-15:00｜四大亮點體驗</div>
-                        <div style="font-size: 13px; line-height: 1.5; margin-bottom: 6px;">
-                            <div style="padding-left: 1.2em; text-indent: -1.2em; margin-bottom: 3px;">①<b>08:00富岡走讀</b>：認識一支釣與糶手文化(免費/限20名)</div>
-                            <div style="padding-left: 1.2em; text-indent: -1.2em; margin-bottom: 3px;">②<b>10:00海廢再生DIY</b>：親子海洋永續手作(免費/限20份)</div>
-                            <div style="padding-left: 1.2em; text-indent: -1.2em; margin-bottom: 3px;">③<b>NT$299旬味體驗券</b>：4道鮮魚料理+50元市集園遊券</div>
-                            <div style="padding-left: 1.2em; text-indent: -1.2em;">④<b>13:00鮮魚直銷拍賣</b>：體驗舉牌競標(需預繳保證金)</div>
-                        </div>
-                        <div style="font-size: 12px; color: #666; padding-left: 1.1em; text-indent: -1.1em;">※走讀與DIY若尚有名額將開放現場報名；拍賣魚貨請自備保冷箱。</div>
-                    </div>
-
-                    
-                    <div style="display: flex; gap: 8px; margin-top: 12px;">
-                        <a href="https://maps.google.com/?q=台東縣台東市富岡街305號" target="_blank" class="event-loc" style="margin-top: 0; flex: 1; text-align: center;">📍富岡漁港</a>
-                        <a href="https://forms.gle/zWxeq4AzWRBxFUaC7" target="_blank" class="event-loc" style="margin-top: 0; background: #FFF9E6; border-color: #F39C12; color: #D35400; font-weight: bold; flex: 1; text-align: center;">📝線上報名/購券</a>
-                    </div>
-                </div>
-            </div>
-           
-                        
-                <div class="event" data-end="1121">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">11/21</span>
-                        <span class="tag tag-music">嘉年華</span>
-                        <span class="tag tag-market">市集</span>
-                        <span class="tag tag-art" style="background:#A8E6CF; color:#2C3E50;">親子毛孩</span>
-                    </div>
-                    <div class="event-title">🎈SHOW WHAT 幸福嘉年華</div>
-                    <div class="event-desc">
-                        <div style="font-weight: bold; color: var(--ink-dark); margin-bottom: 4px;">14:00~18:00</div>
-                        <div style="margin-bottom: 6px;">歡樂氣墊遊戲、親子繪畫、寵物同樂專區、LIVE演出與特色美食，好玩好吃通通有！🐶🐱</div>
-                        
-                        <div style="background: #FFF9E6; border-left: 3px solid #F39C12; padding: 6px 10px; border-radius: 0 4px 4px 0;">
-                            <div style="font-weight: bold; color: #D35400; font-size: 13px;">⚡ 戰鬥吧陀螺交流</div>
-                            <div style="font-size: 12px; color: #666; margin-top: 2px;">帶上自己的戰鬥盤與陀螺現場切磋，參與小朋友有機會獲精美小禮！🎁</div>
-                        </div>
-                    </div>
-                    <a href="https://maps.google.com/?q=台東市南京路市民廣場" target="_blank" class="event-loc" style="margin-top: 8px;">📍南京路市民廣場</a>
-                </div>
-            </div>
-
-        </div>
-
-        <!-- 12月活動標題 -->
-        <div class="month-header">
-            <div style="font-size: calc(15px * var(--text-scale)); color: #D9534F; font-weight: bold; margin-bottom: -2px; line-height: 1; letter-spacing: 1px;">臺東縣近期活動資訊</div>
-            <div style="display: flex; align-items: flex-end;">
-                <div style="font-size: calc(20px * var(--text-scale)); font-weight: 900; color: #333; letter-spacing: 0.5px; white-space: nowrap; line-height: 1;">12月 December</div>
-                <div style="flex-grow: 1; border-bottom: 3px solid #FFB6B9; margin-left: 12px; position: relative; height: 28px;">
-                    <div style="position: absolute; right: 15px; bottom: -2px; font-size: calc(32px * var(--text-scale)); font-weight: 900; color: #D9534F; font-style: italic; line-height: 1;">2026</div>
-                </div>
-            </div>
-        </div>
-        
-            <div class="event" data-end="1205">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">12/5</span>
-                        <span class="tag tag-market">市集</span>
-                        <span class="tag tag-sport" style="background:#4ECDC4; color:white;">小旅行</span>
-                    </div>
-                    <div class="event-title">🚴‍♂️2026馬到成功 達人帶路</div>
-                    
-                    <!-- 圖片區 -->
-                    <a href="https://www.eastcoast-nsa.gov.tw/image/92472/1024x768" target="_blank" style="display: block; margin: -4px -15px !important; border-radius: 0; overflow: hidden;">
-                        <img src="https://www.eastcoast-nsa.gov.tw/image/92472/1024x768" alt="2026 馬到成功 達人帶路" style="width: 100%; display: block; border-radius: 0; margin: 0 !important; padding: 0 !important;">
-                    </a>
-                    
-                    <!-- 資訊區 -->
-                    <div class="event-desc">
-                        <div style="font-weight: bold; color: var(--ink-dark); margin-bottom: 4px;">09:00~17:00</div>
-                        <div style="display: flex; align-items: flex-start; margin-bottom: 2px;">
-                            <span style="flex-shrink: 0; font-weight: bold;">🎶達人市集與音樂：</span>
-                            <div>11:00~17:00(免費入場)</div>
-                        </div>
-                        <div style="display: flex; align-items: flex-start; margin-bottom: 2px;">
-                            <span style="flex-shrink: 0; font-weight: bold;">🎨手作體驗：</span>
-                            <div>14:00魚皮畫 / 16:00石頭彩繪<br><span style="font-size: 12px; color: #666;">免費，須事先報名</span></div>
-                        </div>
-                        <div style="display: flex; align-items: flex-start;">
-                            <span style="flex-shrink: 0; font-weight: bold;">🚲電輔車小旅行：</span>
-                            <div>跟著達人走讀(報名費$990)</div>
-                        </div>
-                    </div>
-                    
-                    <!-- 雙按鈕模組 -->
-                    <div style="display: flex; gap: 8px; margin-top: 15px;">
-                        <a href="https://maps.google.com/?q=成功鎮海濱公園" target="_blank" class="event-loc" style="margin-top: 0; flex: 1; text-align: center;">📍成功鎮海濱公園</a>
-                        <a href="https://www.accupass.com/event/2608070837426425732540" target="_blank" class="event-loc" style="margin-top: 0; background: #FFF9E6; border-color: #FAD7A1; color: #D35400; flex: 1; text-align: center;">🔗 點此報名</a>
-                    </div>
-                </div>
-            </div>
-
-
-        <div class="timeline">
-            
-                        <!-- 香草生活節 -->
-            <div class="event" data-end="1212">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">12/11 - 12/12</span>
-                        <span class="tag tag-market">市集</span>
-                        <span class="tag tag-art" style="background:#A8E6CF; color:#2C3E50;">手作</span>
-                    </div>
-                    <div class="event-title">🌿2026台東香草生活節</div>
-                    
-                    <!-- 圖片區 -->
-                    <a href="https://tour.taitung.gov.tw/image/57456/1024x768" target="_blank" style="display: block; margin: -4px -15px !important; border-radius: 0; overflow: hidden;">
-                        <!-- ⚠️ 注意：這裡的 src 必須是 .jpg 或 .png 結尾的圖片網址。我先放了一張預設的灰色佔位圖，請務必替換！ -->
-                        <img src="https://tour.taitung.gov.tw/image/57456/1024x768" alt="2026台東香草生活節" style="width: 100%; display: block; border-radius: 0; margin: 0 !important; padding: 0 !important;">
-                    </a>
-                    
-                    <div class="event-desc">
-                        <div style="font-weight: bold; color: var(--ink-dark); margin-bottom: 4px;">時間：15:00~21:00</div>
-                        <div style="margin-bottom: 6px;">
-                            香草生活市集、手作體驗、森林舞台、風味課程，一起來享受香草療癒時光！
-                        </div>
-                        <!-- 早鳥優惠專屬框 -->
-                        <div style="background: #FFF9E6; border-left: 3px solid #F39C12; padding: 6px 10px; margin-bottom: 4px; border-radius: 0 4px 4px 0;">
-                            <div style="font-weight: bold; color: #D35400; font-size: 13px;">✨ 領取市集早鳥 9 折 PASS</div>
-                            <div style="font-size: 12px; color: #666; margin-top: 2px;">12/6(日) 20:00 前完成線上登錄，活動當日憑 PASS 享市集消費 9 折！</div>
-                        </div>
-                    </div>
-                    
-                    <!-- 雙按鈕模組 -->
-                    <div style="display: flex; gap: 8px; margin-top: 10px;">
-                        <!-- 📍 地圖按鈕：已經換成你提供的精準短網址 -->
-                        <a href="https://maps.app.goo.gl/easQZ4Jrz7DrTmKWA?g_st=ic" target="_blank" class="event-loc" style="margin-top: 0; flex: 1; text-align: center;">📍 鐵花步道旁草坪</a>
-                        <!-- 🔗 登錄按鈕 -->
-                        <a href="https://forms.gle/YTAAaUDTncsBMPTU7" target="_blank" class="event-loc" style="margin-top: 0; background: #FFF9E6; border-color: #FAD7A1; color: #D35400; flex: 1; text-align: center;">🔗 早鳥9折登錄</a>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="event" data-end="1220">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">12/20</span>
-                        <span class="tag tag-music">音樂</span>
-                        <span class="tag tag-art" style="background:#A8E6CF; color:#2C3E50;">視覺饗宴</span>
-                    </div>
-                    <div class="event-title">🌊聲之海境 冬日音樂會｜臺東大學管樂社</div>
-                    <div class="event-desc">
-                        <div style="font-weight: bold; color: var(--ink-dark); margin-bottom: 4px;">14:15 入場 / 14:30 開始</div>
-                        <div style="margin-bottom: 6px;">不只是聽覺，更是一場視覺體驗！結合團員親手繪製的電繪投影與情緒燈光，帶來近17首耳熟能詳曲目的90分鐘沉浸式管樂饗宴。</div>
-                    </div>
-                    <a href="https://maps.google.com/?q=臺東就藝會" target="_blank" class="event-loc" style="margin-top: 4px;">📍臺東就藝會 1F小劇場</a>
-                </div>
-            </div>
-
-
-
-
-                        <!-- 2027台東跨年晚會 -->
-            <div class="event" data-end="1231">
-                <div class="event-card">
-                    <div class="card-header">
-                        <span class="event-date">12/31</span>
-                        <span class="tag tag-music">跨年晚會</span>
-                        <span class="tag tag-art" style="background:#FF6B6B; color:white;">免費入場</span>
-                    </div>
-                    <div class="event-title">🎉 2027台東跨年晚會－東漂去旅行</div>
-                    
-                    <a href="https://tour.taitung.gov.tw/image/57158/1024x768" target="_blank" style="display: block; margin: -4px -15px 4px -15px !important; border-radius: 0; overflow: hidden;">
-                        <img src="https://tour.taitung.gov.tw/image/57158/1024x768" alt="2027台東跨年晚會" style="width: 100%; display: block; border-radius: 0; margin: 0 !important; padding: 0 !important;">
-                    </a>
-                    
-                    <div class="event-desc">
-                        <div style="font-weight: bold; color: var(--ink-dark); margin-bottom: 6px;">⏰ 17:30 起｜戶外萬人大合唱</div>
-                        
-                        <div style="background: #FFF0F5; border-left: 3px solid #E91E63; padding: 6px 10px; border-radius: 0 4px 4px 0; margin-bottom: 8px;">
-                            <div style="font-weight: bold; color: #C2185B; font-size: 13px;">🔥 第2波卡司公布</div>
-                            <div style="font-size: 13px; color: #333; margin-top: 2px;"><b>告五人 Accusefive</b>（台東獨家熱唱50分鐘！）</div>
-                        </div>
-                        
-                        <div style="margin-bottom: 4px;">
-                            <span style="font-weight: bold; color: var(--ink-dark);">🎵 第1波卡司：</span>徐佳瑩、蔡健雅、彭佳慧、韋禮安<br>
-                            <span style="font-size: 12px; color: #666;">（皆為 Full band 形式演唱 40 分鐘以上）</span>
-                        </div>
-                    </div>
-                    
-                    <a href="https://maps.google.com/?q=台東市國際地標" target="_blank" class="event-loc" style="margin-top: 8px;">📍 台東市國際地標</a>
-                </div>
-            </div>
-
-
-        </div>
-
-        <div class="disclaimer" style="padding-left: 5em; text-indent: -5em;">
-            溫馨提醒：本網頁整理之活動資訊僅供旅客參考，實際活動時間、地點與收費標準，請依各主辦單位最新公告為準。
-        </div>
-
-        <!-- 頁尾按鈕區 -->
-        <div style="display: flex; flex-direction: column; align-items: center; gap: 15px; margin-top: 35px;">
-            <!-- 搶先看2027 (唯一出口，最強烈引導) -->
-            <a href="2027.html" class="home-btn" style="background: var(--pop-yellow); width: 85%; max-width: 320px; box-sizing: border-box; text-align: center; font-size: calc(18px * var(--text-scale)); letter-spacing: 1px;">搶先看2027</a>
-        </div>
+<!-- 跨月活動標題 -->
+<div class="month-header">
+  <div style="margin-bottom:-2px;display:flex;align-items:baseline;flex-wrap:wrap;gap:8px;">
+    <div style="font-size:calc(15px*var(--text-scale));color:#D9534F;font-weight:bold;line-height:1;letter-spacing:1px;">臺東縣近期活動資訊</div>
+    <div style="font-size:calc(10px*var(--text-scale));color:#888;font-weight:normal;line-height:1;letter-spacing:.5px;">※資訊僅供參考，以官方為主</div>
+  </div>
+  <div style="display:flex;align-items:flex-end;">
+    <div style="font-size:calc(20px*var(--text-scale));font-weight:900;color:#333;letter-spacing:.5px;white-space:nowrap;line-height:1;">持續展開 (跨月活動)</div>
+    <div style="flex-grow:1;border-bottom:3px solid #FFB6B9;margin-left:12px;position:relative;height:28px;">
+      <div style="position:absolute;right:15px;bottom:-2px;font-size:calc(32px*var(--text-scale));font-weight:900;color:#D9534F;font-style:italic;line-height:1;">2026</div>
     </div>
+  </div>
 </div>
 
-<!-- =======================================================
-     🔥🔥🔥 合併浮動底端列 (標語在上面，按鈕在下面) 🔥🔥🔥
-     ======================================================= -->
+<div class="timeline">
+  <div class="event">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">7/1 - 10/31</span><span class="tag tag-art">藝術</span></div>
+      <div class="event-title">2026南迴藝術季—山徑之流</div>
+      <a href="https://maps.google.com/?q=南迴公路" target="_blank" class="event-loc">📍 南迴公路</a>
+    </div>
+  </div>
+  <div class="event">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">4/1 - 10/31</span><span class="tag tag-art">生態導覽</span></div>
+      <div class="event-title">2026夜訪小野柳</div>
+      <div class="event-desc">分為18:30場及19:00場</div>
+      <a href="https://maps.google.com/?q=富岡地質公園小野柳遊憩區" target="_blank" class="event-loc">📍 富岡地質公園小野柳遊憩區</a>
+    </div>
+  </div>
+  <div class="event">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">即日起 - 11/28</span><span class="tag tag-art">桌遊</span></div>
+      <div class="event-title">永續方舟館桌遊大挑戰</div>
+      <div class="event-desc">每週六 09:30卡坦島 / 14:30循環之邦</div>
+      <a href="https://maps.google.com/?q=永續方舟館" target="_blank" class="event-loc">📍 永續方舟館</a>
+    </div>
+  </div>
+</div>
+
+<!-- 10月 -->
+<div class="month-header">
+  <div style="font-size:calc(15px*var(--text-scale));color:#D9534F;font-weight:bold;margin-bottom:-2px;line-height:1;letter-spacing:1px;">臺東縣近期活動資訊</div>
+  <div style="display:flex;align-items:flex-end;">
+    <div style="font-size:calc(20px*var(--text-scale));font-weight:900;color:#333;letter-spacing:.5px;white-space:nowrap;line-height:1;">10月 October</div>
+    <div style="flex-grow:1;border-bottom:3px solid #FFB6B9;margin-left:12px;position:relative;height:28px;">
+      <div style="position:absolute;right:15px;bottom:-2px;font-size:calc(32px*var(--text-scale));font-weight:900;color:#D9534F;font-style:italic;line-height:1;">2026</div>
+    </div>
+  </div>
+</div>
+
+<div class="timeline">
+  <div class="event" data-end="1002">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">10/2</span><span class="tag tag-music">音樂</span></div>
+      <div class="event-title">《那年，我們一起聽的歌》①</div>
+      <a href="https://file.ttpush.app/ttpush/news/6aaa5ae056cc8.jpg" target="_blank" style="display:block;margin:-4px -15px!important;border-radius:0;overflow:hidden;">
+        <img src="https://file.ttpush.app/ttpush/news/6aaa5ae056cc8.jpg" loading="lazy" decoding="async" alt="那年，我們一起聽的歌" style="width:100%;display:block;border-radius:0;margin:0!important;padding:0!important;">
+      </a>
+      <div class="event-desc">時間：19:00~21:00<br>咱的歌·咱的年代<br>洪榮宏, 沈文程, 荒山亮, 高欣欣, 吳淑敏</div>
+      <a href="https://maps.google.com/?q=北町日式建築宿舍群" target="_blank" class="event-loc">📍 北町日式建築宿舍群</a>
+    </div>
+  </div>
+  <div class="event" data-end="1003">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">10/3</span><span class="tag tag-music">音樂</span></div>
+      <div class="event-title">《那年，我們一起聽的歌》②</div>
+      <a href="https://file.ttpush.app/ttpush/news/6aaa5ae056cc8.jpg" target="_blank" style="display:block;margin:-4px -15px!important;border-radius:0;overflow:hidden;">
+        <img src="https://file.ttpush.app/ttpush/news/6aaa5ae056cc8.jpg" loading="lazy" decoding="async" alt="那年，我們一起聽的歌" style="width:100%;display:block;border-radius:0;margin:0!important;padding:0!important;">
+      </a>
+      <div class="event-desc">時間：19:00~21:00<br>跨世代·唱青春<br>陳昇&新寶島樂隊, 周蕙, 賴銘偉, 緯美雙雄</div>
+      <a href="https://maps.google.com/?q=北町日式建築宿舍群" target="_blank" class="event-loc">📍 北町日式建築宿舍群</a>
+    </div>
+  </div>
+  <div class="event" data-end="1004">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">10/4</span><span class="tag tag-sport">路跑</span><span class="tag tag-fee">需報名</span></div>
+      <div class="event-title">2026火燒島馬拉松</div>
+      <div class="event-desc">時間：05:00~13:00</div>
+      <a href="https://maps.google.com/?q=綠島人權紀念公園" target="_blank" class="event-loc">📍 綠島人權紀念公園</a>
+    </div>
+  </div>
+  <div class="event" data-end="1010">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">10/10</span><span class="tag tag-free">免費觀賞</span></div>
+      <div class="event-title">世界的方舟・南島台灣・國慶焰火晚會</div>
+      <a href="https://tour.taitung.gov.tw/zh-tw/event-calendar/details/6518" target="_blank" style="display:block;margin:-4px -15px!important;border-radius:0;overflow:hidden;">
+        <img src="https://tour.taitung.gov.tw/image/56967/1024x768" loading="lazy" decoding="async" alt="115年國慶焰火在臺東" style="width:100%;display:block;border-radius:0;margin:0!important;padding:0!important;">
+      </a>
+      <div class="event-desc">時間：19:00~20:30</div>
+      <a href="https://maps.google.com/?q=台東市國際地標" target="_blank" class="event-loc">📍 台東市國際地標</a>
+    </div>
+  </div>
+  <div class="event" data-end="1017">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">10/17</span><span class="tag tag-sport">健走</span></div>
+      <div class="event-title">雲端發票向前行 森林健走好心情</div>
+      <div class="event-desc">時間：14:00~17:00</div>
+      <a href="https://maps.google.com/?q=臺東森林公園" target="_blank" class="event-loc">📍 臺東森林公園</a>
+    </div>
+  </div>
+  <div class="event" data-end="1018">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">10/18</span><span class="tag tag-sport">路跑</span><span class="tag tag-market">市集</span></div>
+      <div class="event-title">達仁鄉縫迴山海祭路跑、市集音樂會</div>
+      <div class="event-desc">時間：06:00~14:00</div>
+      <a href="https://maps.google.com/?q=南田海岸親水公園" target="_blank" class="event-loc">📍 南田海岸親水公園</a>
+    </div>
+  </div>
+
+  <div class="event" data-end="1231">
+    <div class="event-card cancelled">
+      <div class="card-header"><span class="event-date">10/24 - 10/25</span><span class="tag" style="background:#E74C3C;color:white;border-color:#E74C3C;">取消</span></div>
+      <div class="event-title">2026 池上秋收稻穗藝術節</div>
+      <div class="event-desc">因薔琵颱風影響，本活動全數取消演出。</div>
+      <div class="event-loc">📍 台東縣池上鄉萬安社區天堂路稻田區</div>
+    </div>
+  </div>
+
+  <div class="event" data-end="1025">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">10/24 - 10/25</span><span class="tag tag-market">市集</span><span class="tag tag-free" style="color:#F39C12;border-color:#F39C12;">延期更新</span></div>
+      <div class="event-title">南島咖啡節市集</div>
+      <a href="https://tour.taitung.gov.tw/image/57032/?r=1792030684148" target="_blank" style="display:block;margin:-4px -15px!important;border-radius:0;overflow:hidden;">
+        <img src="https://tour.taitung.gov.tw/image/57032/?r=1792030684148" loading="lazy" decoding="async" alt="南島咖啡節市集" style="width:100%;display:block;border-radius:0;margin:0!important;padding:0!important;">
+      </a>
+      <div class="event-desc">
+        <div style="display:flex;align-items:flex-start;margin-bottom:2px;"><div style="flex-shrink:0;font-weight:bold;">10/24 (六)｜</div><div>13:00~19:00</div></div>
+        <div style="display:flex;align-items:flex-start;"><div style="flex-shrink:0;font-weight:bold;">10/25 (日)｜</div><div>11:00~18:00</div></div>
+      </div>
+      <a href="https://maps.google.com/?q=台東波浪屋" target="_blank" class="event-loc" style="margin-top:8px;">📍 台東波浪屋前廣場</a>
+    </div>
+  </div>
+
+  <div class="event" data-end="1026">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">10/25 - 10/26</span><span class="tag tag-market">美食</span><span class="tag tag-free" style="color:#F39C12;border-color:#F39C12;">延期更新</span></div>
+      <div class="event-title">🧺2026臺東慢食節《夜食餐桌》</div>
+      <a href="https://tour.taitung.gov.tw/image/57000/1024x768" target="_blank" style="display:block;margin:-4px -15px!important;border-radius:0;overflow:hidden;">
+        <img src="https://tour.taitung.gov.tw/image/57000/1024x768" loading="lazy" decoding="async" alt="2026臺東慢食節" style="width:100%;display:block;border-radius:0;margin:0!important;padding:0!important;">
+      </a>
+      <div class="event-desc">時間：15:00~20:00</div>
+      <a href="https://maps.google.com/?q=臺東新生公園" target="_blank" class="event-loc" style="margin-top:4px;">📍臺東新生公園廣場</a>
+    </div>
+  </div>
+
+  <div class="event" data-end="1030">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">10/30</span><span class="tag tag-music">音樂</span><span class="tag tag-market">市集</span></div>
+      <div class="event-title">🎤微光集・卡K開麥拉</div>
+      <div class="event-desc">時間：19:00~22:00<br>玩樂樂團, 思奈, 阿法, 巴大雄</div>
+      <a href="https://maps.google.com/?q=台東市鐵花路371號" target="_blank" class="event-loc">📍微光集 (台東市鐵花路371號)</a>
+    </div>
+  </div>
+
+  <div class="event" data-end="1031">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">10/31</span><span class="tag tag-market">市集</span></div>
+      <div class="event-title">🥦台東純素市集 Taitung Vegan Market</div>
+      <div class="event-desc">時間：15:00~19:00<br>台灣著名的草食百老匯，為大家帶來味蕾不一樣的感受！</div>
+      <a href="https://maps.google.com/?q=台東市南京路市民廣場" target="_blank" class="event-loc">📍南京路市民廣場</a>
+    </div>
+  </div>
+
+  <div class="event" data-end="1031">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">10/31</span><span class="tag tag-market">市集</span><span class="tag tag-art" style="background:#A8E6CF;color:#2C3E50;">手作</span></div>
+      <div class="event-title">🌿我在太麻里好解憂＿好解憂散策市集</div>
+      <div class="event-desc">13:00~17:00<br>特色手作、在地美食、農特產選物,文創設計、療癒生活與數位商圈掃碼活動。把美好帶回家，把消費留在地方！</div>
+      <a href="https://maps.google.com/?q=太麻里福興宮" target="_blank" class="event-loc">📍太麻里福興宮前</a>
+    </div>
+  </div>
+
+  <div class="event" data-end="1031">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">10/31</span><span class="tag tag-sport">療癒</span><span class="tag tag-market">市集</span></div>
+      <div class="event-title">♨️2026漫遊知森</div>
+      <a href="https://taitung.forest.gov.tw/news/0079261" target="_blank" style="display:block;margin:-4px -15px!important;border-radius:0;overflow:hidden;">
+        <img src="https://taitung.forest.gov.tw/Attachments/ArticlePicture/79261/1b56ec6ccc534f12a5280b4fdfedf55f.jpg" loading="lazy" decoding="async" alt="漫遊2026知森" style="width:100%;display:block;border-radius:0;margin:0!important;padding:0!important;">
+      </a>
+      <div class="event-desc">時間：09:30~16:00<br>26攤知森市集 (部分體驗需事前付費報名)</div>
+      <a href="https://maps.google.com/?q=知本國家森林遊樂區" target="_blank" class="event-loc">📍知本國家森林遊樂區</a>
+    </div>
+  </div>
+
+  <div class="event" data-end="1031">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">10/31</span><span class="tag tag-music">音樂</span></div>
+      <div class="event-title">♨️知本溫泉路跑嘉年華音樂會</div>
+      <div style="margin:-8px -15px 12px -15px;height:160px;overflow:hidden;border-radius:0;">
+        <a href="https://www.beinan.gov.tw/wp-content/uploads/2026/10/%E5%8D%91%E5%8D%97%E9%84%89%E5%85%AC%E6%89%80_%E6%BA%AB%E6%B3%89%E8%B7%AF%E8%B7%91_A1%E6%B5%B7%E5%A0%B1_0-1-1447x2048.jpg" target="_blank" style="display:block;">
+          <img src="https://www.beinan.gov.tw/wp-content/uploads/2026/10/%E5%8D%91%E5%8D%97%E9%84%89%E5%85%AC%E6%89%80_%E6%BA%AB%E6%B3%89%E8%B7%AF%E8%B7%91_A1%E6%B5%B7%E5%A0%B1_0-1-1447x2048.jpg" loading="lazy" decoding="async" alt="知本溫泉路跑嘉年華音樂會" style="width:100%;height:auto;display:block;margin:-35px 0 0 0;padding:0;">
+        </a>
+      </div>
+      <div class="event-desc">時間：16:00~21:00<br><div style="margin-top:4px;">🎵達魯瑪克古謠班, 卑南族青春歌隊, 思奈樂團, 孔亞明, 桑梅絹 (Seredaw)</div></div>
+      <a href="https://maps.google.com/?q=東遊季星星草原" target="_blank" class="event-loc" style="margin-top:10px;">📍 東遊季星星草原</a>
+    </div>
+  </div>
+
+  <div class="event" data-end="1031">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">10/31</span><span class="tag tag-music">音樂</span><span class="tag tag-free">免費入場</span></div>
+      <div class="event-title">🐷𝟮𝟬𝟮𝟲 𝗧𝗮𝗶𝘄𝗮𝗻 𝗣𝗔𝗦𝗜𝗪𝗔𝗟𝗜 國際原住民音樂節</div>
+      <div class="event-desc">13:00開始進場<br>范文凱, 高金龍, 呂薔, Parsha cluB (JP), Saya張惠春, Andrew Gurruwiwi Band (AU)</div>
+      <a href="https://maps.google.com/?q=臺東森林公園" target="_blank" class="event-loc">📍臺東森林公園</a>
+    </div>
+  </div>
+  <div class="event" data-end="1031">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">10/31</span></div>
+      <div class="event-title">臺東市觀光夜市・精彩好市券</div>
+      <div class="event-desc">時間：18:00起<br>自備指定環保用品，即可憑100元現金兌換200元好市券！(限量405份，兌完為止)</div>
+      <a href="https://maps.google.com/?q=臺東市正氣路五權街口" target="_blank" class="event-loc">📍正氣路 × 五權街口 (桂田酒店旁)</a>
+    </div>
+  </div>
+</div>
+
+<!-- 11月 -->
+<div class="month-header">
+  <div style="font-size:calc(15px*var(--text-scale));color:#D9534F;font-weight:bold;margin-bottom:-2px;line-height:1;letter-spacing:1px;">臺東縣近期活動資訊</div>
+  <div style="display:flex;align-items:flex-end;">
+    <div style="font-size:calc(20px*var(--text-scale));font-weight:900;color:#333;letter-spacing:.5px;white-space:nowrap;line-height:1;">11月 November</div>
+    <div style="flex-grow:1;border-bottom:3px solid #FFB6B9;margin-left:12px;position:relative;height:28px;">
+      <div style="position:absolute;right:15px;bottom:-2px;font-size:calc(32px*var(--text-scale));font-weight:900;color:#D9534F;font-style:italic;line-height:1;">2026</div>
+    </div>
+  </div>
+</div>
+
+<div class="timeline">
+  <div class="event" data-end="1101">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">11/1</span><span class="tag tag-music">音樂</span><span class="tag tag-free">免費入場</span></div>
+      <div class="event-title">🐷𝟮𝟬𝟮𝟲 𝗧𝗮𝗶𝘄𝗮𝗻 𝗣𝗔𝗦𝗜𝗪𝗔𝗟𝗜 國際原住民音樂節</div>
+      <div class="event-desc">13:00開始進場<br>巴燕庭, 鄒女在Party, 范逸臣, RHYTHM REBELS (Bali), 葛西瓦, Shepherds Reign (NZ)</div>
+      <a href="https://maps.google.com/?q=臺東森林公園" target="_blank" class="event-loc">📍臺東森林公園</a>
+    </div>
+  </div>
+
+  <div class="event" data-end="1101">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">11/1</span><span class="tag tag-sport">路跑</span><span class="tag tag-fee">需報名</span></div>
+      <div class="event-title">♨️跑吧！孩子｜2026知本溫泉公益馬拉松</div>
+      <a href="https://tour.taitung.gov.tw/zh-tw/event-calendar/details/6252" target="_blank" style="display:block;margin:-4px -15px!important;border-radius:0;overflow:hidden;">
+        <img src="https://tour.taitung.gov.tw/image/55231/1024x768" loading="lazy" decoding="async" alt="2026知本溫泉公益馬拉松" style="width:100%;display:block;border-radius:0;margin:0!important;padding:0!important;">
+      </a>
+      <div class="event-desc">06:00~14:30</div>
+      <a href="https://maps.google.com/?q=知本龍泉路" target="_blank" class="event-loc">📍知本龍泉路第二停車場</a>
+    </div>
+  </div>
+
+  <div class="event" data-end="1105">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">11/5</span><span class="tag tag-sport" style="background:#4ECDC4;color:white;">環保</span></div>
+      <div class="event-title">留一天給海洋 淨灘活動</div>
+      <div class="event-desc">09:30~11:00<br>提供餐點及UV100防曬巾一份，為大自然減負擔！</div>
+      <a href="https://maps.google.com/?q=臺東金樽漁港" target="_blank" class="event-loc">📍臺東金樽漁港</a>
+    </div>
+  </div>
+
+  <div class="event" data-end="1107">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">11/6 - 11/7</span><span class="tag tag-market">嘉年華</span><span class="tag tag-art" style="background:#A8E6CF;color:#2C3E50;">文化體驗</span></div>
+      <div class="event-title">🔥115年原住民族教育成果展｜飲食文化饗宴</div>
+      <div class="event-desc">
+        <div style="margin-bottom:8px;text-align:justify;">17所學校 × 7大族群，吃喝玩樂 ALL IN 臺東！結合原民美食、文化手作與趣味闖關的豐富饗宴。</div>
+        <div style="font-weight:bold;color:var(--ink-dark);margin-bottom:2px;">【開幕晚會：在臺東EAT起嗨！】</div>
+        <div style="margin-bottom:8px;"><span style="font-weight:bold;">時間：</span>11/06 (五) 18:00~21:00<br>童趣展演、水管阿民達人秀、跪父樂團、全民大圍舞接力登場！</div>
+        <div style="font-weight:bold;color:var(--ink-dark);margin-bottom:2px;">【走進臺東山海風景｜三大裝置】</div>
+        <div style="margin-bottom:4px;">設有瞭望台、嘉明湖意象，以及超好玩的<span style="font-weight:bold;color:var(--pop-pink);">傳統鞦韆架</span>！</div>
+        <div style="display:flex;align-items:flex-start;margin-bottom:8px;font-size:12.5px;">
+          <span style="flex-shrink:0;color:#856404;font-weight:bold;">⚠️鞦韆體驗：</span>
+          <div style="color:#666;">限11/6-11/7的15:00-16:00及17:00-18:00開放排隊體驗。(建議體重50公斤以下)</div>
+        </div>
+        <div style="font-weight:bold;color:var(--ink-dark);margin-bottom:2px;">【知識延伸：原民論壇與分享】</div>
+        <div style="margin-bottom:4px;">地點：臺東大學台東校區 演藝廳<br>11/06 13:00~17:00 Ponay卜耐、瑞莎主題分享<br>11/07 08:00~17:00 原住民族教育論壇</div>
+      </div>
+      <a href="https://maps.google.com/?q=臺東市新生廣場" target="_blank" class="event-loc" style="margin-top:8px;">📍臺東市新生廣場 (秀泰影城旁)</a>
+    </div>
+  </div>
+
+  <!-- 衝浪第一階段 -->
+  <div class="event" data-end="1108">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">11/6 - 11/8</span><span class="tag tag-sport">衝浪</span><span class="tag tag-free">免費觀賽</span></div>
+      <div class="event-title">🏄‍♂️2026臺灣國際衝浪公開賽｜國內賽</div>
+      <a href="https://www.facebook.com/share/1JC973mqgS/?mibextid=wwXIfr" target="_blank" style="display:block;margin:-4px -15px!important;border-radius:0;overflow:hidden;">
+        <img src="https://file.ttpush.app/ttpush/minucipalities/6aec3d984a9e9.png" loading="lazy" decoding="async" alt="2026臺灣國際衝浪公開賽" style="width:100%;display:block;border-radius:0;margin:0!important;padding:0!important;">
+      </a>
+      <div class="event-desc">
+        <div style="font-weight:bold;color:var(--ink-dark);margin-bottom:2px;">【國內賽事期間】</div>
+        <div>每日約07:00開始賽程 (實際依浪況調整)</div>
+        <div style="color:var(--pop-pink);font-weight:bold;margin-top:4px;">11/06 (五) 10:00~10:30 開幕儀式</div>
+        <div style="margin-top:4px;margin-bottom:10px;">包含男女短板、長板、青少年短板等項目。</div>
+        <a href="https://www.facebook.com/share/p/1FVva4v22c/?mibextid=wwXIfr" target="_blank" style="display:flex;align-items:center;justify-content:center;background-color:#E8F4FD;color:#0056B3;padding:8px;border-radius:8px;font-weight:bold;text-decoration:none;border:1px solid #B8DAFF;box-shadow:2px 2px 0 rgba(0,86,179,.15);">🚌查看「免費接駁專車」時刻表</a>
+      </div>
+      <a href="https://maps.google.com/?q=臺東金樽漁港" target="_blank" class="event-loc">📍臺東金樽漁港</a>
+    </div>
+  </div>
+
+  <div class="event" data-end="1108">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">11/6 - 11/8</span><span class="tag tag-sport" style="background:#4ECDC4;color:white;">極限運動</span></div>
+      <div class="event-title">🛹滑板賽與體驗｜臺灣國際衝浪公開賽系列</div>
+      <div class="event-desc">
+        <div style="font-weight:bold;color:var(--ink-dark);margin-bottom:2px;">【滑板賽 Skate Jam】</div>
+        <div style="margin-bottom:10px;">11/07(六) 13:30~17:30 頂尖滑板人同場較勁！<br><a href="https://reurl.cc/MWmZav" target="_blank" style="display:inline-block;margin-top:4px;color:var(--pop-pink);font-weight:bold;text-decoration:underline;">👉 賽事線上報名</a></div>
+        <div style="font-weight:bold;color:var(--ink-dark);margin-bottom:4px;">【滑板體驗 (採現場報名)】</div>
+        <div style="display:flex;align-items:flex-start;margin-bottom:2px;"><span style="flex-shrink:0;font-weight:bold;">11/06 (五)：</span><div>14:00~16:00</div></div>
+        <div style="display:flex;align-items:flex-start;margin-bottom:2px;"><span style="flex-shrink:0;font-weight:bold;">11/07 (六)：</span><div>10:00~12:00、14:00~16:00</div></div>
+        <div style="display:flex;align-items:flex-start;"><span style="flex-shrink:0;font-weight:bold;">11/08 (日)：</span><div>10:00~12:00</div></div>
+      </div>
+      <a href="https://maps.google.com/?q=臺東金樽漁港" target="_blank" class="event-loc" style="margin-top:8px;">📍臺東金樽漁港</a>
+    </div>
+  </div>
+
+  <div class="event" data-end="1108">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">11/6 - 11/8</span><span class="tag tag-market" style="background:#A8E6CF;color:#2C3E50;">旅遊</span><span class="tag tag-fee">需付費</span></div>
+      <div class="event-title">🏄‍♂️衝浪小旅行 (第一梯次)｜臺灣國際衝浪公開賽</div>
+      <div class="event-desc">
+        <div style="font-weight:bold;color:var(--ink-dark);margin-bottom:6px;">【專案優惠價$500/人】名額有限</div>
+        <div style="display:flex;align-items:flex-start;margin-bottom:6px;">
+          <span style="flex-shrink:0;font-weight:bold;">遊程①：</span>
+          <div>新港職人見學一日遊<br><span style="font-size:.9em;color:#666;">(魚市場見學、職人手作、永續午餐、衝浪導覽)</span><br><a href="https://www.mytaitungtrip.com/surfingtour1" target="_blank" style="display:inline-block;margin-top:2px;color:var(--pop-pink);font-weight:bold;text-decoration:underline;">👉 點此報名</a></div>
+        </div>
+        <div style="display:flex;align-items:flex-start;">
+          <span style="flex-shrink:0;font-weight:bold;">遊程②：</span>
+          <div>山海獵人足跡一日遊<br><span style="font-size:.9em;color:#666;">(傳統射箭、山林走讀、永續午餐、衝浪導覽)</span><br><a href="https://www.mytaitungtrip.com/surfingtour2" target="_blank" style="display:inline-block;margin-top:2px;color:var(--pop-pink);font-weight:bold;text-decoration:underline;">👉 點此報名</a></div>
+        </div>
+      </div>
+      <a href="https://maps.google.com/?q=臺東金樽漁港" target="_blank" class="event-loc" style="margin-top:8px;">📍臺東金樽漁港</a>
+    </div>
+  </div>
+
+  <div class="event" data-end="1108">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">11/6 - 11/8</span><span class="tag tag-market">市集</span><span class="tag tag-art" style="background:#A8E6CF;color:#2C3E50;">環保</span></div>
+      <div class="event-title">🏄‍♂️海洋市集 (第一階段)｜臺灣國際衝浪公開賽</div>
+      <div class="event-desc">
+        <div style="display:flex;align-items:flex-start;margin-bottom:4px;"><span style="flex-shrink:0;font-weight:bold;">時間：</span><div>12:00~17:00</div></div>
+        <div style="display:flex;align-items:flex-start;margin-bottom:4px;"><span style="flex-shrink:0;font-weight:bold;">好康：</span><div>自備環保餐具或提袋消費（不限金額），可至服務台兌換限量「環保海龜杯墊」！</div></div>
+        <div style="display:flex;align-items:flex-start;"><span style="flex-shrink:0;font-weight:bold;">美食：</span><div>集結現炸鬼頭刀、披薩等多家在地人氣美食與文創品牌。</div></div>
+      </div>
+      <a href="https://maps.google.com/?q=臺東金樽漁港" target="_blank" class="event-loc" style="margin-top:8px;">📍臺東金樽漁港</a>
+    </div>
+  </div>
+
+  <div class="event ongoing" data-end="1127">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">11/6 - 11/27</span><span class="tag tag-art">藝文</span></div>
+      <div class="event-title">📸衝浪攝影比賽｜臺灣國際衝浪公開賽系列</div>
+      <div class="event-desc">
+        <div style="display:flex;align-items:flex-start;margin-bottom:4px;"><span style="flex-shrink:0;font-weight:bold;">作品徵件：</span><div>11/06 05:00～11/22 17:00</div></div>
+        <div style="display:flex;align-items:flex-start;margin-bottom:6px;"><span style="flex-shrink:0;font-weight:bold;">全民投票：</span><div>11/23 00:00～11/27 12:00 (參與投票可抽好禮)</div></div>
+        <div style="margin-bottom:6px;">用相機定格金樽的溫度、浪尖的專注與市集的笑意，高額獎金等你帶回家！</div>
+        <a href="https://contest.plus1today.tw/2026taiwanopenofsurfing" target="_blank" style="display:inline-block;color:var(--pop-pink);font-weight:bold;text-decoration:underline;">👉 詳細簡章與報名</a>
+      </div>
+      <a href="https://maps.google.com/?q=臺東金樽漁港" target="_blank" class="event-loc" style="margin-top:4px;">📍臺東金樽漁港</a>
+    </div>
+  </div>
+
+  <div class="event" data-end="1107">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">11/7</span></div>
+      <div class="event-title">臺東市觀光夜市・精彩好市券</div>
+      <div class="event-desc">18:00起<br>自備指定環保用品，即可憑100元現金兌換200元好市券！(限量405份，兌完為止)</div>
+      <a href="https://maps.google.com/?q=臺東市正氣路五權街口" target="_blank" class="event-loc">📍正氣路 × 五權街口 (桂田酒店旁)</a>
+    </div>
+  </div>
+
+  <div class="event" data-end="1108">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">11/7 - 11/8</span><span class="tag tag-art">藝文展演</span><span class="tag tag-fee">需購票</span></div>
+      <div class="event-title">🎭2026臺東藝穗節《找書・人》｜破藝術工作室</div>
+      <div class="event-desc">
+        <div style="font-weight:bold;color:var(--ink-dark);margin-bottom:4px;">圖書館裡看一本正在被書寫的書？</div>
+        <div style="margin-bottom:8px;">以尋找一本神秘之書為起點，讓旅人走進一段與書本、閱讀及認知有關的旅程，在圖書館展開不同的探索。</div>
+        <div style="font-weight:bold;color:var(--ink-dark);margin-bottom:2px;">【展演場次】票價$100</div>
+        <div style="display:flex;align-items:flex-start;margin-bottom:2px;"><span style="flex-shrink:0;font-weight:bold;">11/07 (六)：</span><div>18:00~18:45、19:30~20:15</div></div>
+        <div style="display:flex;align-items:flex-start;margin-bottom:2px;"><span style="flex-shrink:0;font-weight:bold;">11/08 (日)：</span><div>18:00~18:45、19:30~20:15</div></div>
+        <a href="https://www.accupass.com/go/TheMissingChapter" target="_blank" style="display:inline-block;margin-top:6px;color:var(--pop-pink);font-weight:bold;text-decoration:underline;">👉 點此線上購票</a>
+      </div>
+      <a href="https://maps.google.com/?q=臺東縣立圖書館" target="_blank" class="event-loc" style="margin-top:8px;">📍臺東縣立圖書館</a>
+    </div>
+  </div>
+
+  <div class="event" data-end="1108">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">11/8</span><span class="tag tag-sport" style="background:#4ECDC4;color:white;">體能</span></div>
+      <div class="event-title">🏃太平洋體能挑戰賽｜臺灣國際衝浪公開賽系列</div>
+      <div class="event-desc">
+        <div style="font-weight:bold;color:var(--ink-dark);margin-bottom:4px;">09:00~16:00</div>
+        以陸連島與「貓洞」獨特地景為舞台的海岸線障礙賽，無論健身玩家、跑者或新手，一起踏上海灘突破極限！<br>
+        <a href="https://www.focusline.com.tw/261108JB" target="_blank" style="display:inline-block;margin-top:6px;color:var(--pop-pink);font-weight:bold;text-decoration:underline;">👉 賽事線上報名</a>
+      </div>
+      <a href="https://maps.google.com/?q=臺東金樽漁港" target="_blank" class="event-loc" style="margin-top:4px;">📍臺東金樽漁港</a>
+    </div>
+  </div>
+
+  <!-- 山海象限 -->
+  <div class="event" data-end="1113">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">11/13</span><span class="tag tag-art">藝文展演</span></div>
+      <div class="event-title">🎭 2026臺東藝穗節《山海象限》</div>
+      <div class="event-img-container" style="margin:-4px -15px 4px -15px;overflow:hidden;">
+        <img src="https://static.accupass.com/eventbanner/2610050044071937273144.jpg" loading="lazy" decoding="async" alt="2026臺東藝穗節《山海象限》" style="width:100%;height:auto;display:block;border-radius:0;">
+      </div>
+      <div class="event-desc">
+        <div style="font-weight:bold;color:var(--ink-dark);margin-bottom:4px;">19:00</div>
+        <div style="font-weight:bold;color:var(--ink-dark);margin-bottom:4px;">山、海與火的相遇 🔥</div>
+        <div style="margin-bottom:8px;">當山海的壯闊遇上千變萬化的火焰，會交織出什麼樣的風景？邀請你一起見證這場充滿熱烈氣息的戶外演出。</div>
+      </div>
+      <a href="https://maps.google.com/?q=臺東新生公園" target="_blank" class="event-loc" style="margin-top:4px;">📍 臺東新生公園 (秀泰影城旁)</a>
+    </div>
+  </div>
+
+  <!-- 藝穗閉幕週 -->
+  <div class="event" data-end="1115">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">11/13 - 11/15</span><span class="tag tag-art">藝穗閉幕週</span></div>
+      <div class="event-title">🎭 2026臺東藝穗節：精彩閉幕週</div>
+      <div class="event-img-container" style="margin:-4px -15px 4px -15px;overflow:hidden;">
+        <img src="https://oa.taitung.gov.tw/fileView.do?realName=j3013_temp1791339541816.png&filePath=/eip2-slideshow/" loading="lazy" decoding="async" alt="2026臺東藝穗節第四週節目表" style="width:100%;height:auto;display:block;border-radius:0;">
+      </div>
+      <div class="event-desc">
+        <div style="margin-bottom:8px;line-height:1.5;">從山海之間走進城市日常，最後一週環境劇場與藝術工作坊壓軸登場，把週末放進藝穗的座標裡！✨</div>
+        <div style="font-weight:bold;color:var(--ink-dark);margin-bottom:8px;margin-top:12px;font-size:13px;">👇 點擊各節目直接前往 Accupass 索票 / 購票：</div>
+        <div style="display:flex;flex-direction:column;gap:6px;">
+          <a href="https://www.accupass.com/go/ttf0309" target="_blank" style="text-decoration:none;background:#f8f9fa;padding:8px 12px;border-radius:6px;color:#333;border:1px solid #eee;display:flex;justify-content:space-between;align-items:center;"><span style="font-weight:bold;font-size:14px;">《看海的人》</span><span style="font-size:12px;color:#28a745;font-weight:bold;">免費索票</span></a>
+          <a href="https://www.accupass.com/go/ttf0307" target="_blank" style="text-decoration:none;background:#f8f9fa;padding:8px 12px;border-radius:6px;color:#333;border:1px solid #eee;display:flex;justify-content:space-between;align-items:center;"><span style="font-weight:bold;font-size:14px;">《桃妹》雙人演出</span><span style="font-size:12px;color:#0056b3;">售票</span></a>
+          <a href="https://www.accupass.com/go/ttf0303" target="_blank" style="text-decoration:none;background:#f8f9fa;padding:8px 12px;border-radius:6px;color:#333;border:1px solid #eee;display:flex;justify-content:space-between;align-items:center;"><span style="font-weight:bold;font-size:14px;">《雙生之聲》</span><span style="font-size:12px;color:#0056b3;">售票</span></a>
+          <a href="https://www.accupass.com/go/ttf0304" target="_blank" style="text-decoration:none;background:#f8f9fa;padding:8px 12px;border-radius:6px;color:#333;border:1px solid #eee;display:flex;justify-content:space-between;align-items:center;"><span style="font-weight:bold;font-size:14px;">《身體之書—消失》</span><span style="font-size:12px;color:#28a745;font-weight:bold;">免費索票</span></a>
+          <a href="https://www.accupass.com/go/ttf0305" target="_blank" style="text-decoration:none;background:#f8f9fa;padding:8px 12px;border-radius:6px;color:#333;border:1px solid #eee;display:flex;justify-content:space-between;align-items:center;"><span style="font-weight:bold;font-size:14px;">《為了活上去》</span><span style="font-size:12px;color:#28a745;font-weight:bold;">免費索票</span></a>
+          <a href="https://www.accupass.com/go/Writeaplay" target="_blank" style="text-decoration:none;background:#f8f9fa;padding:8px 12px;border-radius:6px;color:#333;border:1px solid #eee;display:flex;justify-content:space-between;align-items:center;"><span style="font-weight:bold;font-size:14px;">《編劇不難》工作坊</span><span style="font-size:12px;color:#0056b3;">售票</span></a>
+          <a href="https://www.accupass.com/go/sound-collage" target="_blank" style="text-decoration:none;background:#f8f9fa;padding:8px 12px;border-radius:6px;color:#333;border:1px solid #eee;display:flex;justify-content:space-between;align-items:center;"><span style="font-weight:bold;font-size:14px;">《記憶疊影》拼貼</span><span style="font-size:12px;color:#0056b3;">售票</span></a>
+          <a href="https://www.accupass.com/go/ttf0406" target="_blank" style="text-decoration:none;background:#f8f9fa;padding:8px 12px;border-radius:6px;color:#333;border:1px solid #eee;display:flex;justify-content:space-between;align-items:center;"><span style="font-weight:bold;font-size:14px;">🤡 《有趣！肢體喜劇》</span><span style="font-size:12px;color:#28a745;font-weight:bold;">免費索票</span></a>
+        </div>
+      </div>
+      <a href="https://www.taitungfringefestival.com/" target="_blank" class="event-loc" style="margin-top:12px;text-align:center;display:block;font-weight:bold;">🌐 前往藝穗節官方網站看更多資訊</a>
+    </div>
+  </div>
+
+  <!-- 勞工大學成果展 -->
+  <div class="event" data-end="1114">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">11/14</span><span class="tag tag-art" style="background:#A8E6CF;color:#2C3E50;">體驗課程</span><span class="tag tag-market" style="background:#E67E22;">打卡好禮</span></div>
+      <div class="event-title">🎓115年臺東縣勞工大學成果展</div>
+      <div class="event-desc">
+        <div style="font-weight:bold;color:var(--ink-dark);margin-bottom:4px;">07:30~10:00 (早鳥限定)</div>
+        <div style="margin-bottom:6px;">現場限量體驗活動、體驗課程拿好物，還有拍照打卡送好禮，邀請大家一起來相聚！</div>
+        <a href="https://ttlu.taitung.gov.tw/news/detail/257?page=1" target="_blank" style="display:inline-block;color:var(--pop-pink);font-weight:bold;text-decoration:underline;">👉 詳細活動公告</a>
+      </div>
+      <a href="https://maps.google.com/?q=臺東森林公園大草坪" target="_blank" class="event-loc" style="margin-top:4px;">📍臺東森林公園 大草坪</a>
+    </div>
+  </div>
+
+  <!-- 旗魚季 -->
+  <div class="event" data-end="1114">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">11/14</span><span class="tag tag-music">嘉年華</span><span class="tag tag-market">市集</span><span class="tag tag-art" style="background:#A8E6CF;color:#2C3E50;">手作闖關</span></div>
+      <div class="event-title">🐟2026東海岸旗魚季｜旗享東岸嘉年華</div>
+      <a href="https://file.ttpush.app/ttpush/news/6af28a0f36ae2.png" target="_blank" style="display:block;margin:-4px -15px!important;border-radius:0;overflow:hidden;">
+        <img src="https://file.ttpush.app/ttpush/news/6af28a0f36ae2.png" loading="lazy" decoding="async" alt="2026東海岸旗魚季" style="width:100%;display:block;border-radius:0;margin:0!important;padding:0!important;">
+      </a>
+      <div class="event-desc">
+        <div style="font-weight:bold;color:var(--ink-dark);margin-bottom:8px;">【旗海永續・十大系列活動】(部分節錄)</div>
+        <div style="display:flex;align-items:flex-start;margin-bottom:6px;"><div style="flex-shrink:0;font-weight:bold;">09:00起｜</div><div>黑潮市集、漁村地圖集章、體驗講堂<br><span style="font-size:12px;color:#666;">集結24組商家</span></div></div>
+        <div style="display:flex;align-items:flex-start;margin-bottom:6px;"><div style="flex-shrink:0;font-weight:bold;">09:30起｜</div><div>海廢重生創意手作 (含現場報名)</div></div>
+        <div style="display:flex;align-items:flex-start;margin-bottom:6px;"><div style="flex-shrink:0;font-weight:bold;">10:30起｜</div><div>親子闖關 (成功獲100元餐券)</div></div>
+        <div style="display:flex;align-items:flex-start;margin-bottom:6px;"><div style="flex-shrink:0;font-weight:bold;">13:00起｜</div><div>旗魚神賜福<br><span style="font-size:12px;color:#666;">成功擲出聖筊可獲好運「旗魚神御守」，送完為止</span></div></div>
+        <div style="display:flex;align-items:flex-start;margin-bottom:12px;"><div style="flex-shrink:0;font-weight:bold;color:var(--pop-pink);">15:30起｜</div><div><span style="color:var(--pop-pink);font-weight:bold;">一盤東海岸 (限量免費品嚐)</span><br><span style="font-size:12px;color:#666;font-weight:bold;">含旗魚生魚片、東海岸白蝦、鬼頭刀魚米花、旗魚丸湯。</span></div></div>
+        <div style="font-weight:bold;color:var(--ink-dark);margin-bottom:2px;">17:30 千人金曲晚宴</div>
+        <div>🎵葉璦菱, 曾心梅, 江志豐, 晨悠, 張芮菲</div>
+      </div>
+      <div style="display:flex;gap:8px;margin-top:15px;flex-wrap:wrap;">
+        <a href="https://maps.google.com/?q=成功鎮海濱公園" target="_blank" class="event-loc" style="margin-top:0;">📍成功鎮海濱公園</a>
+        <a href="https://reurl.cc/0k5xjx" target="_blank" class="event-loc" style="margin-top:0;background:#FFF9E6;border-color:#FAD7A1;color:#D35400;">📱 專屬電子手冊</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 衝浪第二階段 -->
+  <div class="event" data-end="1122">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">11/14 - 11/22</span><span class="tag tag-sport">衝浪</span><span class="tag tag-free">免費觀賽</span></div>
+      <div class="event-title">🏄‍♂️2026臺灣國際衝浪公開賽｜國際賽</div>
+      <a href="https://oa.taitung.gov.tw/fileView.do?realName=j3013_temp1793086842857.jpg&filePath=/eip2-slideshow/" target="_blank" style="display:block;margin:-4px -15px!important;border-radius:0;overflow:hidden;">
+        <img src="https://oa.taitung.gov.tw/fileView.do?realName=j3013_temp1793086842857.jpg&filePath=/eip2-slideshow/" loading="lazy" decoding="async" alt="2026臺灣國際衝浪公開賽" style="width:100%;display:block;border-radius:0;margin:0!important;padding:0!important;">
+      </a>
+      <div class="event-desc">
+        <div style="font-weight:bold;color:var(--ink-dark);margin-bottom:4px;">短版世界積分巡迴賽 INTL 6,000<br>★ WSL全球僅設四站的頂級賽事 ★</div>
+        <div style="font-weight:bold;color:var(--ink-dark);margin-bottom:2px;">【國際賽事期間】 (實際依浪況調整)</div>
+        <div>11/14 08:30～15:30 練習日</div>
+        <div style="color:var(--pop-pink);font-weight:bold;margin-top:4px;margin-bottom:4px;">11/14 (六) 14:00~14:30 開幕儀式 </div>
+        <div style="margin-bottom:10px;">11/15～11/22 06:00～17:00 巡迴賽</div>
+        <a href="https://www.facebook.com/share/p/1FVva4v22c/?mibextid=wwXIfr" target="_blank" style="display:flex;align-items:center;justify-content:center;background-color:#E8F4FD;color:#0056B3;padding:8px;border-radius:8px;font-weight:bold;text-decoration:none;border:1px solid #B8DAFF;box-shadow:2px 2px 0 rgba(0,86,179,.15);">🚌查看「免費接駁專車」時刻表</a>
+      </div>
+      <a href="https://maps.google.com/?q=臺東金樽漁港" target="_blank" class="event-loc">📍臺東金樽漁港</a>
+    </div>
+  </div>
+
+  <div class="event" data-end="1122">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">11/14 - 11/22</span><span class="tag tag-market" style="background:#A8E6CF;color:#2C3E50;">旅遊</span><span class="tag tag-fee">需付費</span></div>
+      <div class="event-title">🏄‍♂️衝浪小旅行 (第二梯次)｜臺灣國際衝浪公開賽</div>
+      <div class="event-desc">
+        <div style="font-weight:bold;color:var(--ink-dark);margin-bottom:6px;">【專案優惠價$500/人】名額有限</div>
+        <div style="display:flex;align-items:flex-start;margin-bottom:6px;">
+          <span style="flex-shrink:0;font-weight:bold;">遊程①：</span>
+          <div>新港職人見學一日遊<br><span style="font-size:.9em;color:#666;">魚市場見學、職人手作、永續午餐、衝浪導覽</span><br><a href="https://www.mytaitungtrip.com/surfingtour1" target="_blank" style="display:inline-block;margin-top:2px;color:var(--pop-pink);font-weight:bold;text-decoration:underline;">👉 點此報名</a></div>
+        </div>
+        <div style="display:flex;align-items:flex-start;">
+          <span style="flex-shrink:0;font-weight:bold;">遊程②：</span>
+          <div>山海獵人足跡一日遊<br><span style="font-size:.9em;color:#666;">傳統射箭、山林走讀、永續午餐、衝浪導覽</span><br><a href="https://www.mytaitungtrip.com/surfingtour2" target="_blank" style="display:inline-block;margin-top:2px;color:var(--pop-pink);font-weight:bold;text-decoration:underline;">👉 點此報名</a></div>
+        </div>
+      </div>
+      <a href="https://maps.google.com/?q=臺東金樽漁港" target="_blank" class="event-loc" style="margin-top:8px;">📍臺東金樽漁港</a>
+    </div>
+  </div>
+
+  <div class="event" data-end="1122">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">11/14 - 11/22</span><span class="tag tag-market">市集</span><span class="tag tag-art" style="background:#A8E6CF;color:#2C3E50;">環保</span></div>
+      <div class="event-title">🏄‍♂️海洋市集 (第二階段)｜臺灣國際衝浪公開賽</div>
+      <div class="event-desc">
+        <div style="display:flex;align-items:flex-start;margin-bottom:4px;"><span style="flex-shrink:0;font-weight:bold;">時間：</span><div>12:00~17:00</div></div>
+        <div style="display:flex;align-items:flex-start;margin-bottom:4px;"><span style="flex-shrink:0;font-weight:bold;">好康：</span><div>自備環保餐具或提袋消費（不限金額），可至服務台兌換限量「環保海龜杯墊」！</div></div>
+        <div style="display:flex;align-items:flex-start;"><span style="flex-shrink:0;font-weight:bold;">美食：</span><div>集結現炸鬼頭刀、披薩等多家在地人氣美食與文創品牌。</div></div>
+      </div>
+      <a href="https://maps.google.com/?q=臺東金樽漁港" target="_blank" class="event-loc" style="margin-top:8px;">📍臺東金樽漁港</a>
+    </div>
+  </div>
+
+  <div class="event" data-end="1115">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">11/14 - 11/15</span><span class="tag tag-music">音樂舞蹈</span><span class="tag tag-free">免費索票</span></div>
+      <div class="event-title">🎭2026臺東藝穗節《身體之書—消失》｜南方跳實驗空間</div>
+      <div class="event-desc">
+        <div style="font-weight:bold;color:var(--ink-dark);margin-bottom:4px;">從真實生命經驗出發的凝視</div>
+        <div style="margin-bottom:8px;">如果書本能留下文字，那麼身體呢？透過音樂與舞蹈呈現，將身體視為另一種可以閱讀的文本，探討消失與記憶的延續。</div>
+        <div style="font-weight:bold;color:var(--ink-dark);margin-bottom:2px;">【展演場次】免費索票</div>
+        <div style="display:flex;align-items:flex-start;margin-bottom:2px;"><span style="flex-shrink:0;font-weight:bold;">11/14 (六)：</span><div>19:30~20:15</div></div>
+        <div style="display:flex;align-items:flex-start;margin-bottom:2px;"><span style="flex-shrink:0;font-weight:bold;">11/15 (日)：</span><div>17:45~18:30</div></div>
+        <a href="https://www.accupass.com/go/ttf0304" target="_blank" style="display:inline-block;margin-top:6px;color:var(--pop-pink);font-weight:bold;text-decoration:underline;">👉 點此免費索票</a>
+      </div>
+      <a href="https://maps.google.com/?q=臺東縣立圖書館" target="_blank" class="event-loc" style="margin-top:8px;">📍臺東縣立圖書館</a>
+    </div>
+  </div>
+
+  <div class="event" data-end="1115">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">11/15</span><span class="tag tag-music">舞蹈</span></div>
+      <div class="event-title">💃街舞大賽 Street Dance Battle｜臺灣國際衝浪公開賽系列</div>
+      <div class="event-desc">
+        <div style="font-weight:bold;color:var(--ink-dark);margin-bottom:4px;">12:00~16:00</div>
+        透過排舞競賽帶來海洋與街頭文化的跨界碰撞，號召各路舞者用最炸的節奏引爆東海岸熱情！<br>
+        <a href="https://forms.gle/cNYKqthWaUTmnnYd8" target="_blank" style="display:inline-block;margin-top:6px;color:var(--pop-pink);font-weight:bold;text-decoration:underline;">👉 賽事線上報名</a>
+      </div>
+      <a href="https://maps.google.com/?q=臺東金樽漁港" target="_blank" class="event-loc" style="margin-top:4px;">📍臺東金樽漁港</a>
+    </div>
+  </div>
+
+  <div class="event" data-end="1121">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">11/21</span><span class="tag tag-market">市集</span><span class="tag tag-art" style="background:#3498DB;color:white;">漁港體驗</span></div>
+      <div class="event-title">🌊2026釣仔魚文化季・富岡旬味日</div>
+      <div class="event-desc">
+        <div style="font-weight:bold;color:var(--ink-dark);margin-bottom:6px;">⏰08:00-15:00｜四大亮點體驗</div>
+        <div style="font-size:13px;line-height:1.5;margin-bottom:6px;">
+          <div style="padding-left:1.2em;text-indent:-1.2em;margin-bottom:3px;">①<b>08:00富岡走讀</b>：認識一支釣與糶手文化(免費/限20名)</div>
+          <div style="padding-left:1.2em;text-indent:-1.2em;margin-bottom:3px;">②<b>10:00海廢再生DIY</b>：親子海洋永續手作(免費/限20份)</div>
+          <div style="padding-left:1.2em;text-indent:-1.2em;margin-bottom:3px;">③<b>NT$299旬味體驗券</b>：4道鮮魚料理+50元市集園遊券</div>
+          <div style="padding-left:1.2em;text-indent:-1.2em;">④<b>13:00鮮魚直銷拍賣</b>：體驗舉牌競標(需預繳保證金)</div>
+        </div>
+        <div style="font-size:12px;color:#666;padding-left:1.1em;text-indent:-1.1em;">※走讀與DIY若尚有名額將開放現場報名；拍賣魚貨請自備保冷箱。</div>
+      </div>
+      <div style="display:flex;gap:8px;margin-top:12px;">
+        <a href="https://maps.google.com/?q=台東縣台東市富岡街305號" target="_blank" class="event-loc" style="margin-top:0;flex:1;text-align:center;">📍富岡漁港</a>
+        <a href="https://forms.gle/zWxeq4AzWRBxFUaC7" target="_blank" class="event-loc" style="margin-top:0;background:#FFF9E6;border-color:#F39C12;color:#D35400;font-weight:bold;flex:1;text-align:center;">📝線上報名/購券</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="event" data-end="1121">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">11/21</span><span class="tag tag-music">嘉年華</span><span class="tag tag-market">市集</span><span class="tag tag-art" style="background:#A8E6CF;color:#2C3E50;">親子毛孩</span></div>
+      <div class="event-title">🎈SHOW WHAT 幸福嘉年華</div>
+      <div class="event-desc">
+        <div style="font-weight:bold;color:var(--ink-dark);margin-bottom:4px;">14:00~18:00</div>
+        <div style="margin-bottom:6px;">歡樂氣墊遊戲、親子繪畫、寵物同樂專區、LIVE演出與特色美食，好玩好吃通通有！🐶🐱</div>
+        <div style="background:#FFF9E6;border-left:3px solid #F39C12;padding:6px 10px;border-radius:0 4px 4px 0;">
+          <div style="font-weight:bold;color:#D35400;font-size:13px;">⚡ 戰鬥吧陀螺交流</div>
+          <div style="font-size:12px;color:#666;margin-top:2px;">帶上自己的戰鬥盤與陀螺現場切磋，參與小朋友有機會獲精美小禮！🎁</div>
+        </div>
+      </div>
+      <a href="https://maps.google.com/?q=台東市南京路市民廣場" target="_blank" class="event-loc" style="margin-top:8px;">📍南京路市民廣場</a>
+    </div>
+  </div>
+</div>
+
+<!-- 12月 -->
+<div class="month-header">
+  <div style="font-size:calc(15px*var(--text-scale));color:#D9534F;font-weight:bold;margin-bottom:-2px;line-height:1;letter-spacing:1px;">臺東縣近期活動資訊</div>
+  <div style="display:flex;align-items:flex-end;">
+    <div style="font-size:calc(20px*var(--text-scale));font-weight:900;color:#333;letter-spacing:.5px;white-space:nowrap;line-height:1;">12月 December</div>
+    <div style="flex-grow:1;border-bottom:3px solid #FFB6B9;margin-left:12px;position:relative;height:28px;">
+      <div style="position:absolute;right:15px;bottom:-2px;font-size:calc(32px*var(--text-scale));font-weight:900;color:#D9534F;font-style:italic;line-height:1;">2026</div>
+    </div>
+  </div>
+</div>
+
+<div class="timeline">
+  <div class="event" data-end="1205">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">12/5</span><span class="tag tag-market">市集</span><span class="tag tag-sport" style="background:#4ECDC4;color:white;">小旅行</span></div>
+      <div class="event-title">🚴‍♂️2026馬到成功 達人帶路</div>
+      <a href="https://www.eastcoast-nsa.gov.tw/image/92472/1024x768" target="_blank" style="display:block;margin:-4px -15px!important;border-radius:0;overflow:hidden;">
+        <img src="https://www.eastcoast-nsa.gov.tw/image/92472/1024x768" loading="lazy" decoding="async" alt="2026 馬到成功 達人帶路" style="width:100%;display:block;border-radius:0;margin:0!important;padding:0!important;">
+      </a>
+      <div class="event-desc">
+        <div style="font-weight:bold;color:var(--ink-dark);margin-bottom:4px;">09:00~17:00</div>
+        <div style="display:flex;align-items:flex-start;margin-bottom:2px;"><span style="flex-shrink:0;font-weight:bold;">🎶達人市集與音樂：</span><div>11:00~17:00(免費入場)</div></div>
+        <div style="display:flex;align-items:flex-start;margin-bottom:2px;"><span style="flex-shrink:0;font-weight:bold;">🎨手作體驗：</span><div>14:00魚皮畫 / 16:00石頭彩繪<br><span style="font-size:12px;color:#666;">免費，須事先報名</span></div></div>
+        <div style="display:flex;align-items:flex-start;"><span style="flex-shrink:0;font-weight:bold;">🚲電輔車小旅行：</span><div>跟著達人走讀(報名費$990)</div></div>
+      </div>
+      <div style="display:flex;gap:8px;margin-top:15px;">
+        <a href="https://maps.google.com/?q=成功鎮海濱公園" target="_blank" class="event-loc" style="margin-top:0;flex:1;text-align:center;">📍成功鎮海濱公園</a>
+        <a href="https://www.accupass.com/event/2608070837426425732540" target="_blank" class="event-loc" style="margin-top:0;background:#FFF9E6;border-color:#FAD7A1;color:#D35400;flex:1;text-align:center;">🔗 點此報名</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="event" data-end="1212">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">12/11 - 12/12</span><span class="tag tag-market">市集</span><span class="tag tag-art" style="background:#A8E6CF;color:#2C3E50;">手作</span></div>
+      <div class="event-title">🌿2026台東香草生活節</div>
+      <a href="https://tour.taitung.gov.tw/image/57456/1024x768" target="_blank" style="display:block;margin:-4px -15px!important;border-radius:0;overflow:hidden;">
+        <img src="https://tour.taitung.gov.tw/image/57456/1024x768" loading="lazy" decoding="async" alt="2026台東香草生活節" style="width:100%;display:block;border-radius:0;margin:0!important;padding:0!important;">
+      </a>
+      <div class="event-desc">
+        <div style="font-weight:bold;color:var(--ink-dark);margin-bottom:4px;">時間：15:00~21:00</div>
+        <div style="margin-bottom:6px;">香草生活市集、手作體驗、森林舞台、風味課程，一起來享受香草療癒時光！</div>
+        <div style="background:#FFF9E6;border-left:3px solid #F39C12;padding:6px 10px;margin-bottom:4px;border-radius:0 4px 4px 0;">
+          <div style="font-weight:bold;color:#D35400;font-size:13px;">✨ 領取市集早鳥 9 折 PASS</div>
+          <div style="font-size:12px;color:#666;margin-top:2px;">12/6(日) 20:00 前完成線上登錄，活動當日憑 PASS 享市集消費 9 折！</div>
+        </div>
+      </div>
+      <div style="display:flex;gap:8px;margin-top:10px;">
+        <a href="https://maps.app.goo.gl/easQZ4Jrz7DrTmKWA?g_st=ic" target="_blank" class="event-loc" style="margin-top:0;flex:1;text-align:center;">📍 鐵花步道旁草坪</a>
+        <a href="https://forms.gle/YTAAaUDTncsBMPTU7" target="_blank" class="event-loc" style="margin-top:0;background:#FFF9E6;border-color:#FAD7A1;color:#D35400;flex:1;text-align:center;">🔗 早鳥9折登錄</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="event" data-end="1220">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">12/20</span><span class="tag tag-music">音樂</span><span class="tag tag-art" style="background:#A8E6CF;color:#2C3E50;">視覺饗宴</span></div>
+      <div class="event-title">🌊聲之海境 冬日音樂會｜臺東大學管樂社</div>
+      <div class="event-desc">
+        <div style="font-weight:bold;color:var(--ink-dark);margin-bottom:4px;">14:15 入場 / 14:30 開始</div>
+        <div style="margin-bottom:6px;">不只是聽覺，更是一場視覺體驗！結合團員親手繪製的電繪投影與情緒燈光，帶來近17首耳熟能詳曲目的90分鐘沉浸式管樂饗宴。</div>
+      </div>
+      <a href="https://maps.google.com/?q=臺東就藝會" target="_blank" class="event-loc" style="margin-top:4px;">📍臺東就藝會 1F小劇場</a>
+    </div>
+  </div>
+
+  <div class="event" data-end="1231">
+    <div class="event-card">
+      <div class="card-header"><span class="event-date">12/31</span><span class="tag tag-music">跨年晚會</span><span class="tag tag-art" style="background:#FF6B6B;color:white;">免費入場</span></div>
+      <div class="event-title">🎉 2027台東跨年晚會－東漂去旅行</div>
+      <a href="https://tour.taitung.gov.tw/image/57158/1024x768" target="_blank" style="display:block;margin:-4px -15px 4px -15px!important;border-radius:0;overflow:hidden;">
+        <img src="https://tour.taitung.gov.tw/image/57158/1024x768" loading="lazy" decoding="async" alt="2027台東跨年晚會" style="width:100%;display:block;border-radius:0;margin:0!important;padding:0!important;">
+      </a>
+      <div class="event-desc">
+        <div style="font-weight:bold;color:var(--ink-dark);margin-bottom:6px;">⏰ 17:30 起｜戶外萬人大合唱</div>
+        <div style="background:#FFF0F5;border-left:3px solid #E91E63;padding:6px 10px;border-radius:0 4px 4px 0;margin-bottom:8px;">
+          <div style="font-weight:bold;color:#C2185B;font-size:13px;">🔥 第2波卡司公布</div>
+          <div style="font-size:13px;color:#333;margin-top:2px;"><b>告五人 Accusefive</b>（台東獨家熱唱50分鐘！）</div>
+        </div>
+        <div style="margin-bottom:4px;"><span style="font-weight:bold;color:var(--ink-dark);">🎵 第1波卡司：</span>徐佳瑩、蔡健雅、彭佳慧、韋禮安<br><span style="font-size:12px;color:#666;">（皆為 Full band 形式演唱 40 分鐘以上）</span></div>
+      </div>
+      <a href="https://maps.google.com/?q=台東市國際地標" target="_blank" class="event-loc" style="margin-top:8px;">📍 台東市國際地標</a>
+    </div>
+  </div>
+</div>
+
+<div class="disclaimer" style="padding-left:5em;text-indent:-5em;">溫馨提醒：本網頁整理之活動資訊僅供旅客參考，實際活動時間、地點與收費標準，請依各主辦單位最新公告為準。</div>
+
+<div style="display:flex;flex-direction:column;align-items:center;gap:15px;margin-top:35px;">
+  <a href="2027.html" class="home-btn" style="background:var(--pop-yellow);width:85%;max-width:320px;box-sizing:border-box;text-align:center;font-size:calc(18px*var(--text-scale));letter-spacing:1px;">搶先看2027</a>
+</div>
+
+</div>
+</div>
+
 <div class="bottom-bar-wrapper">
-    <!-- 標語區 (永遠浮動在按鈕正上方) -->
-    <div class="slogan-footer">
-        <div class="slogan-text">慢下來，感受台東山海與人情的溫度 ❤️</div>
-    </div>
-    
-    <!-- 按鈕區 (永遠貼齊螢幕邊緣) -->
-    <div class="font-floater">
-        <a href="tel:0910557998" title="撥打電話">📞</a>
-        <a href="https://maps.app.goo.gl/YkHK24qn1kZsfBn38?g_st=ic" target="_blank" title="導航">🚗</a>
-        <button onclick="scrollToTop()">🔝</button>
-
-        <button onclick="toggleMenu()" title="選單" style="color: var(--pop-pink); font-weight: 900; font-size: 22px;">☰</button>
-        
-        <button onclick="changeFont(-0.1)">A-</button>
-        <button onclick="resetFont()">A</button>
-        <button onclick="changeFont(0.1)">A+</button>
-    </div>
+  <div class="slogan-footer"><div class="slogan-text">慢下來，感受台東山海與人情的溫度 ❤️</div></div>
+  <div class="font-floater">
+    <a href="tel:0910557998" title="撥打電話" aria-label="撥打電話">📞</a>
+    <a href="https://maps.app.goo.gl/YkHK24qn1kZsfBn38?g_st=ic" target="_blank" title="導航" aria-label="導航">🚗</a>
+    <button onclick="scrollToTop()" aria-label="回到頂端">🔝</button>
+    <button class="menu-btn" onclick="toggleMenu()" title="選單" aria-label="開啟選單">☰</button>
+    <button onclick="changeFont(-0.1)" aria-label="縮小字體">A-</button>
+    <button onclick="resetFont()" aria-label="還原字體">A</button>
+    <button onclick="changeFont(0.1)" aria-label="放大字體">A+</button>
+  </div>
 </div>
 
-<!-- === 彈出式功能選單 === -->
 <div id="menu-overlay" class="menu-overlay" onclick="toggleMenu()"></div>
 <div id="popup-menu" class="popup-menu">
-    <div class="popup-header">
-        <div class="popup-title">✨快速導覽</div>
-        <button class="close-btn" onclick="toggleMenu()">✕</button>
-    </div>
-    <div class="popup-content">
-        <a href="home.html" class="menu-link-clean">🏠 首頁</a>
-        <a href="about.html" class="menu-link-clean">ℹ️ 關於我們</a>
-        <a href="spa.html" class="menu-link-clean">♨️ 關於知本溫泉</a>
-        <a href="2026.html" class="menu-link-clean">📅 臺東近期活動</a>
-    </div>
+  <div class="popup-header">
+    <div class="popup-title">✨快速導覽</div>
+    <button class="close-btn" onclick="toggleMenu()" aria-label="關閉選單">✕</button>
+  </div>
+  <div class="popup-content">
+    <a href="index.html" class="menu-link-clean">🏠 首頁</a>
+    <a href="about.html" class="menu-link-clean">ℹ️ 關於我們</a>
+    <a href="spa.html" class="menu-link-clean">♨️ 關於知本溫泉</a>
+    <a href="2026.html" class="menu-link-clean">📅 2026年末活動倒數</a>
+    <a href="2027.html" class="menu-link-clean">🔮 2027活動預告</a>
+  </div>
 </div>
 
 <script>
-    /* 選單開關功能 */
-    function toggleMenu() {
-        const menu = document.getElementById('popup-menu');
-        const overlay = document.getElementById('menu-overlay');
-        menu.classList.toggle('active');
-        overlay.classList.toggle('active');
-    }
+function toggleMenu(){
+  document.getElementById('popup-menu').classList.toggle('active');
+  document.getElementById('menu-overlay').classList.toggle('active');
+}
+var currentScale=1;
+try{currentScale=parseFloat(localStorage.getItem('userFontScale'))||1}catch(e){}
+function applyFontScale(){
+  document.documentElement.style.setProperty('--text-scale',currentScale);
+  try{localStorage.setItem('userFontScale',currentScale)}catch(e){}
+}
+function changeFont(step){
+  currentScale=Math.min(1.4,Math.max(0.8,Math.round((currentScale+step)*10)/10));
+  applyFontScale();
+}
+function resetFont(){currentScale=1;applyFontScale()}
+function scrollToTop(){window.scrollTo({top:0,behavior:'smooth'})}
+applyFontScale();
 
-    // 字體縮放記憶系統
-    let currentScale = parseFloat(localStorage.getItem('userFontScale')) || 1;
-    function applyFontScale() {
-        document.documentElement.style.setProperty('--text-scale', currentScale);
-        localStorage.setItem('userFontScale', currentScale);
-    }
-    function changeFont(step) {
-        currentScale += step;
-        if (currentScale < 0.8) currentScale = 0.8;
-        if (currentScale > 1.4) currentScale = 1.4;
-        applyFontScale();
-    }
-    function resetFont() {
-        currentScale = 1;
-        applyFontScale();
-    }
-    function scrollToTop() {
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-    }
-    applyFontScale();
+document.querySelectorAll('a[target=_blank]').forEach(function(a){a.rel='noopener'});
 
-    document.addEventListener('DOMContentLoaded', function() {
-        const today = new Date();
-        const currentMonthDay = (today.getMonth() + 1) * 100 + today.getDate(); 
-        
-        const events = document.querySelectorAll('.event[data-end]');
-        let targetEvents = [];
-        let targetEndDate = null;
-        
-        for (let i = 0; i < events.length; i++) {
-            const eventEnd = parseInt(events[i].getAttribute('data-end'));
-            const isPostponed = events[i].querySelector('.postponed') !== null;
-            const isCancelled = events[i].querySelector('.cancelled') !== null;
-            const isOngoing = events[i].classList.contains('ongoing'); // 👈 新增這行：判斷是否為長期活動
-            
-            // 👈 下面這行條件加上 !isOngoing，讓它略過長期活動
-            if (eventEnd >= currentMonthDay && !isPostponed && !isCancelled && !isOngoing) {
-                targetEndDate = eventEnd;
-                break;
-            }
-        }
-
-        
-        if (targetEndDate !== null) {
-            for (let i = 0; i < events.length; i++) {
-                const checkEnd = parseInt(events[i].getAttribute('data-end'));
-                const checkPostponed = events[i].querySelector('.postponed') !== null;
-                const checkCancelled = events[i].querySelector('.cancelled') !== null;
-                
-                if (checkEnd === targetEndDate && !checkPostponed && !checkCancelled) {
-                    targetEvents.push(events[i]);
-                }
-            }
-        }
-        
-        if (targetEvents.length > 0) {
-            setTimeout(function() {
-                const y = targetEvents[0].getBoundingClientRect().top + window.scrollY - 145;
-                window.scrollTo({top: y, behavior: 'smooth'});
-                
-                targetEvents.forEach(function(event) {
-                    const card = event.querySelector('.event-card');
-                    if(card) {
-                        card.style.boxShadow = '0 0 0 4px var(--pop-pink)';
-                        card.style.borderColor = 'var(--pop-pink)';
-                        
-                        setTimeout(() => {
-                            card.style.boxShadow = '4px 4px 0px rgba(44, 62, 80, 0.15)';
-                            card.style.borderColor = 'var(--ink-dark)';
-                        }, 1500);
-                    }
-                });
-            }, 300);
-        }
+/* 自動捲到最近一場尚未結束的活動 */
+document.addEventListener('DOMContentLoaded',function(){
+  var today=new Date(),md=(today.getMonth()+1)*100+today.getDate();
+  var events=document.querySelectorAll('.event[data-end]'),target=null;
+  for(var i=0;i<events.length;i++){
+    var e=events[i],end=parseInt(e.getAttribute('data-end'));
+    if(end>=md&&!e.querySelector('.postponed')&&!e.querySelector('.cancelled')&&!e.classList.contains('ongoing')){target=end;break}
+  }
+  if(target===null)return;
+  var list=[];
+  for(var j=0;j<events.length;j++){
+    var c=events[j];
+    if(parseInt(c.getAttribute('data-end'))===target&&!c.querySelector('.postponed')&&!c.querySelector('.cancelled'))list.push(c);
+  }
+  if(!list.length)return;
+  setTimeout(function(){
+    window.scrollTo({top:list[0].getBoundingClientRect().top+window.scrollY-145,behavior:'smooth'});
+    list.forEach(function(ev){
+      var card=ev.querySelector('.event-card');
+      if(!card)return;
+      card.style.boxShadow='0 0 0 4px var(--pop-pink)';
+      card.style.borderColor='var(--pop-pink)';
+      setTimeout(function(){card.style.boxShadow='4px 4px 0 rgba(44,62,80,.15)';card.style.borderColor='var(--ink-dark)'},1500);
     });
+  },300);
+});
 </script>
-<!-- 隱藏的 Hits 計數器 (用來計算真實網頁瀏覽量) -->
-https://hits.sh/cyc7925.github.io/taitung-poster/2026.html.svg
+<script src="track.js" defer></script>
 </body>
 </html>
