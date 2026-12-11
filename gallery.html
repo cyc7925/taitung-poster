@@ -1,559 +1,265 @@
-<!DOCTYPE html> 
+<!DOCTYPE html>
 <html lang="zh-TW">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-    <title>東泳記影音大廳 - 知本溫泉精選相簿</title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/justfont/open-huninn-font/font.css">
-    
-    <style>
-        :root {
-            --bg-yellow: #FFF9E6;    
-            --ink-dark: #2C3E50;     
-            --pop-blue: #4ECDC4;     
-            --pop-pink: #FF6B6B;     
-            --pop-yellow: #FFE66D;   
-            --text-scale: 1;   
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>東泳記影音大廳 - 知本溫泉精選相簿</title>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preload" as="image" href="Images/tyg-1.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/justfont/open-huninn-font/font.css">
+<script>
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;
+j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-ML95KLKB');
+</script>
+<style>
+:root{--bg-yellow:#FFF9E6;--ink-dark:#2C3E50;--pop-blue:#4ECDC4;--pop-pink:#FF6B6B;--pop-yellow:#FFE66D;--text-scale:1}
+*{-webkit-tap-highlight-color:transparent}
+body{background:linear-gradient(180deg,#A8E6CF 0%,#E0F7FA 30%,#FFF9E6 70%,#FFF9E6 100%);color:var(--ink-dark);font-family:'jf-openhuninn-1.1','PingFang TC','Microsoft JhengHei',sans-serif;margin:0;padding:0;-webkit-text-size-adjust:100%;min-height:100vh}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--pop-pink);outline-offset:2px}
+.container{max-width:500px;margin:0 auto;padding:15px 15px 90px}
 
-        body {
-            /* 明顯的藍綠色漸層，往下融入溫暖的淡黃色 */
-            background: linear-gradient(180deg, #A8E6CF 0%, #E0F7FA 30%, #FFF9E6 70%, #FFF9E6 100%);
-            color: var(--ink-dark);
-            font-family: 'jf-openhuninn-1.1', sans-serif;
-            margin: 0; padding: 0; -webkit-text-size-adjust: 100%;
-            min-height: 100vh;
-        }
+.sticky-navbar{position:sticky;top:0;z-index:100;height:max(80px,calc(60px + env(safe-area-inset-top)));box-sizing:border-box;background:#fff;border-bottom:3px solid var(--ink-dark);padding:max(10px,env(safe-area-inset-top)) 15px 10px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 4px 0 rgba(0,0,0,.05)}
+.nav-info{display:flex;flex-direction:column;gap:2px}
+.nav-store{font-size:calc(22px*var(--text-scale));font-weight:bold;color:var(--pop-pink);letter-spacing:1px;line-height:1.1}
+.nav-loc{color:var(--ink-dark);text-decoration:none;font-size:calc(13px*var(--text-scale));font-weight:bold;display:inline-block}
+.btn-call{background:var(--pop-yellow);border:3px solid var(--ink-dark);border-radius:12px;padding:8px 10px;font-size:calc(13px*var(--text-scale));font-weight:bold;color:var(--ink-dark);text-decoration:none;white-space:nowrap;flex-shrink:0;box-shadow:2px 2px 0 var(--ink-dark);display:flex;align-items:center;gap:4px}
+.btn-call:active{transform:translate(2px,2px);box-shadow:none}
 
-        .container { max-width: 500px; margin: 0 auto; padding: 15px 15px 90px 15px; }
+.slideshow-wrapper{background:transparent;margin-bottom:20px}
+.slideshow-container{width:100%;aspect-ratio:4/3;overflow:hidden;position:relative;border-radius:16px;background:#000;cursor:pointer;border:3px solid var(--ink-dark);box-shadow:4px 4px 0 rgba(44,62,80,.15)}
+.slide-img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1s ease-in-out}
+.slide-img.active{opacity:1}
+.slideshow-controls{display:flex;gap:10px;margin-top:10px;justify-content:center}
+.control-btn{background:var(--pop-yellow);border:2px solid var(--ink-dark);border-radius:10px;padding:8px 16px;font-size:calc(13px*var(--text-scale));font-weight:bold;color:var(--ink-dark);cursor:pointer;box-shadow:2px 2px 0 var(--ink-dark);display:inline-flex;align-items:center;justify-content:center;gap:4px;font-family:inherit}
+.control-btn:active{transform:translate(1px,1px);box-shadow:none}
 
-        /* === 頂部導覽列 === */
-        .sticky-navbar {
-            position: sticky; top: 0; z-index: 100;
-            height: max(80px, calc(60px + env(safe-area-inset-top))); box-sizing: border-box; 
-            background: white; border-bottom: 3px solid var(--ink-dark);
-            padding: max(10px, env(safe-area-inset-top)) 15px 10px 15px; display: flex; align-items: center; justify-content: space-between;
-            box-shadow: 0 4px 0px rgba(0,0,0,0.05);
-        }
-        .nav-info { display: flex; flex-direction: column; gap: 2px; }
-        .nav-store { font-size: calc(22px * var(--text-scale)); font-weight: bold; color: var(--pop-pink); letter-spacing: 1px; line-height: 1.1; }
-        .nav-loc { color: var(--ink-dark); text-decoration: none; font-size: calc(13px * var(--text-scale)); font-weight: bold; display: inline-block; }
-        
-        .btn-call {
-            background: var(--pop-yellow); border: 3px solid var(--ink-dark); border-radius: 12px; padding: 8px 10px; 
-            font-size: calc(13px * var(--text-scale)); font-weight: bold; color: var(--ink-dark); text-decoration: none; transition: 0.2s;
-            white-space: nowrap; flex-shrink: 0; box-shadow: 2px 2px 0px var(--ink-dark); display: flex; align-items: center; gap: 4px;
-        }
-        .btn-call:active { transform: translate(2px,2px); box-shadow: 0px 0px 0px var(--ink-dark); }
+#fullscreen-overlay{position:fixed;top:0;left:0;width:100vw;height:100vh;height:100dvh;background:#000;z-index:99999;display:none;flex-direction:column;align-items:center;justify-content:center}
+#fullscreen-container{width:95vw;height:85vh;height:85dvh;position:relative;overflow:hidden;border-radius:12px}
+.fs-slide{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity 1s ease-in-out}
+.fs-slide.active{opacity:1}
+#fs-close-btn{position:absolute;top:max(20px,env(safe-area-inset-top));right:20px;background:#fff;color:var(--ink-dark);border:none;border-radius:50%;width:45px;height:45px;font-size:22px;font-weight:bold;cursor:pointer;z-index:100000;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 15px rgba(0,0,0,.5)}
 
-        /* === 輪播區塊 === */
-        .slideshow-wrapper {
-            background: transparent; margin-bottom: 20px;
-        }
-        .slideshow-container {
-            width: 100%; aspect-ratio: 4 / 3; overflow: hidden; position: relative;
-            border-radius: 16px; background: #000; cursor: pointer;
-            border: 3px solid var(--ink-dark); box-shadow: 4px 4px 0px rgba(44, 62, 80, 0.15);
-        }
-        .slide-img {
-            position: absolute; top: 0; left: 0; width: 100%; height: 100%;
-            object-fit: cover; opacity: 0; transition: opacity 1s ease-in-out;
-        }
-        .slide-img.active { opacity: 1; }
+details{margin-top:10px;border:2px solid var(--ink-dark);border-radius:12px;padding:10px;background:#fff;box-shadow:2px 2px 0 rgba(44,62,80,.1)}
+details summary{list-style:none;font-size:calc(15px*var(--text-scale));font-weight:bold;color:var(--pop-pink);cursor:pointer;display:flex;align-items:center;justify-content:space-between}
+details summary::-webkit-details-marker{display:none}
+.summary-hint{font-size:calc(12px*var(--text-scale));color:#7f8c8d;font-weight:normal}
+.gallery-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:10px}
+.gallery-thumb{aspect-ratio:4/3;width:100%;object-fit:cover;border-radius:8px;border:2px solid var(--ink-dark);box-shadow:2px 2px 0 rgba(44,62,80,.1);transition:transform .2s;cursor:pointer;display:block;background:#eee}
+.gallery-thumb:active{transform:scale(.96)}
 
-        .slideshow-controls {
-            display: flex; gap: 10px; margin-top: 10px; justify-content: center;
-        }
-        .control-btn {
-            background: var(--pop-yellow); border: 2px solid var(--ink-dark); border-radius: 10px;
-            padding: 8px 16px; font-size: calc(13px * var(--text-scale)); font-weight: bold; color: var(--ink-dark);
-            cursor: pointer; box-shadow: 2px 2px 0px var(--ink-dark); display: inline-flex; align-items: center; justify-content: center; gap: 4px;
-            font-family: inherit; transition: 0.2s;
-        }
-        .control-btn:active { transform: translate(1px, 1px); box-shadow: none; }
+#lightbox{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.9);z-index:9999;display:none;align-items:center;justify-content:center;padding:20px;box-sizing:border-box}
+#lightbox img{max-width:100%;max-height:85vh;object-fit:contain;border-radius:8px;border:3px solid #fff;box-shadow:0 5px 25px rgba(0,0,0,.6)}
+#lightbox-close{position:absolute;top:max(20px,env(safe-area-inset-top));right:20px;background:#fff;color:var(--ink-dark);border:none;border-radius:50%;width:40px;height:40px;font-size:20px;font-weight:bold;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 10px rgba(0,0,0,.3)}
 
-        /* === 滿版輪播展示模式 (全螢幕) === */
-        #fullscreen-overlay {
-            position: fixed; top: 0; left: 0; width: 100vw; height: 100vh;
-            background: black; z-index: 99999; display: none;
-            flex-direction: column; align-items: center; justify-content: center;
-        }
-        #fullscreen-container {
-            width: 95vw; height: 85vh; position: relative; overflow: hidden; border-radius: 12px;
-        }
-        .fs-slide {
-            position: absolute; top: 0; left: 0; width: 100%; height: 100%;
-            object-fit: contain; opacity: 0; transition: opacity 1s ease-in-out;
-        }
-        .fs-slide.active { opacity: 1; }
-        #fs-close-btn {
-            position: absolute; top: 20px; right: 20px; background: white; color: var(--ink-dark);
-            border: none; border-radius: 50%; width: 45px; height: 45px; font-size: 22px; font-weight: bold;
-            cursor: pointer; z-index: 100000; display: flex; align-items: center; justify-content: center;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
-        }
+@media (min-width:768px){.container{max-width:800px;padding:30px 40px}.nav-store{font-size:26px}.gallery-grid{grid-template-columns:repeat(3,1fr);gap:12px}}
 
-        /* === 飯店相簿折疊選單 === */
-        details { margin-top: 10px; border: 2px solid var(--ink-dark); border-radius: 12px; padding: 10px; background: white; box-shadow: 2px 2px 0px rgba(44,62,80,0.1); }
-        details summary { list-style: none; font-size: calc(15px * var(--text-scale)); font-weight: bold; color: var(--pop-pink); cursor: pointer; display: flex; align-items: center; justify-content: space-between; }
-        details summary::-webkit-details-marker { display: none; }
-        .summary-hint { font-size: calc(12px * var(--text-scale)); color: #7f8c8d; font-weight: normal; }
+.font-floater{position:fixed;bottom:0;left:0;width:100%;display:flex;justify-content:space-around;background:rgba(255,255,255,.95);border-top:1.5px solid rgba(44,62,80,.2);border-radius:16px 16px 0 0;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);z-index:990;box-shadow:0 -2px 10px rgba(0,0,0,.05);padding:8px 0 calc(8px + env(safe-area-inset-bottom))}
+.font-floater button,.font-floater a{background:transparent;border:none;padding:8px 0;font-size:16px;font-weight:bold;font-family:inherit;color:#666;cursor:pointer;text-decoration:none;text-align:center;flex:1}
+.font-floater>*:not(:last-child){border-right:1px solid rgba(0,0,0,.08)}
+.font-floater>*:active{background:#F0F0F0;color:var(--pop-pink)}
+.menu-btn{color:var(--pop-pink)!important;font-weight:900!important;font-size:22px!important}
 
-        .gallery-grid {
-            display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 10px;
-        }
-        .gallery-thumb {
-            aspect-ratio: 4 / 3; width: 100%; object-fit: cover; border-radius: 8px;
-            border: 2px solid var(--ink-dark); box-shadow: 2px 2px 0px rgba(44,62,80,0.1);
-            transition: transform 0.2s; cursor: pointer; display: block; background: #eee;
-        }
-        .gallery-thumb:active { transform: scale(0.96); }
-
-        /* === 一般單張放大燈箱 === */
-        #lightbox {
-            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
-            background: rgba(0, 0, 0, 0.9); z-index: 9999;
-            display: none; align-items: center; justify-content: center; padding: 20px; box-sizing: border-box;
-        }
-        #lightbox img {
-            max-width: 100%; max-height: 85vh; object-fit: contain; border-radius: 8px;
-            border: 3px solid white; box-shadow: 0 5px 25px rgba(0,0,0,0.6);
-        }
-        #lightbox-close {
-            position: absolute; top: 20px; right: 20px; background: white; color: var(--ink-dark);
-            border: none; border-radius: 50%; width: 40px; height: 40px; font-size: 20px; font-weight: bold;
-            cursor: pointer; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 10px rgba(0,0,0,0.3);
-        }
-
-        /* === 平板以上大螢幕排版 === */
-        @media (min-width: 768px) {
-            .container { max-width: 800px; padding: 30px 40px; }
-            .nav-store { font-size: 26px; }
-            .gallery-grid { grid-template-columns: repeat(3, 1fr); gap: 12px; }
-        }
-
-        /* =========================================
-           以下是展開後的完整底部選單 CSS，保證讀取成功
-           ========================================= */
-
-        /* 底部工具列框架 */
-        .font-floater { 
-            position: fixed; 
-            bottom: 0; 
-            left: 0; 
-            width: 100%; 
-            display: flex; 
-            flex-direction: row; 
-            justify-content: space-around; 
-            background: rgba(255, 255, 255, 0.95); 
-            border-top: 1.5px solid rgba(44, 62, 80, 0.2); 
-            border-radius: 16px 16px 0 0; 
-            backdrop-filter: blur(8px); 
-            -webkit-backdrop-filter: blur(8px); 
-            z-index: 990; 
-            box-shadow: 0 -2px 10px rgba(0,0,0,0.05); 
-            padding: 8px 0 calc(8px + env(safe-area-inset-bottom)) 0; 
-        }
-        /* 工具列內的按鈕 */
-        .font-floater button, .font-floater a { 
-            background: transparent; 
-            border: none; 
-            outline: none; 
-            padding: 8px 0; 
-            font-size: 16px; 
-            font-weight: bold; 
-            font-family: inherit; 
-            color: #666; 
-            cursor: pointer; 
-            transition: 0.2s; 
-            text-decoration: none; 
-            text-align: center; 
-            flex: 1; 
-        }
-        /* 按鈕分隔線 */
-        .font-floater button:not(:last-child), .font-floater a:not(:last-child) { 
-            border-right: 1px solid rgba(0,0,0,0.08); 
-        }
-        /* 按鈕點擊效果 */
-        .font-floater button:active, .font-floater a:active { 
-            background: #F0F0F0; 
-            color: var(--pop-pink); 
-        }
-
-        /* 彈出選單的黑色半透明遮罩 */
-        .menu-overlay { 
-            position: fixed; 
-            top: 0; 
-            left: 0; 
-            width: 100%; 
-            height: 100%; 
-            background: rgba(0,0,0,0.5); 
-            z-index: 995; 
-            opacity: 0; 
-            visibility: hidden; 
-            transition: 0.3s ease; 
-        }
-        .menu-overlay.active { 
-            opacity: 1; 
-            visibility: visible; 
-        }
-
-        /* 彈出選單本體 */
-        .popup-menu { 
-            position: fixed; 
-            bottom: -100%; 
-            left: 0; 
-            width: 100%; 
-            background: white; 
-            border-radius: 20px 20px 0 0; 
-            z-index: 999; 
-            transition: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.1); 
-            box-shadow: 0 -5px 20px rgba(0,0,0,0.1); 
-            padding-bottom: env(safe-area-inset-bottom); 
-        }
-        .popup-menu.active { 
-            bottom: 0; 
-        }
-
-        /* 彈出選單頂部標題區 */
-        .popup-header { 
-            display: flex; 
-            justify-content: space-between; 
-            align-items: center; 
-            padding: 15px 20px; 
-            border-bottom: 1px solid #eee; 
-        }
-        .popup-title { 
-            font-size: calc(16px * var(--text-scale)); 
-            font-weight: bold; 
-            color: var(--ink-dark); 
-        }
-        .close-btn { 
-            background: #f0f0f0; 
-            border: none; 
-            width: 30px; 
-            height: 30px; 
-            border-radius: 15px; 
-            font-weight: bold; 
-            color: #555; 
-            cursor: pointer; 
-        }
-
-        /* 彈出選單按鈕區 */
-        .popup-content { 
-            padding: 5px 20px 25px 20px; 
-            display: flex; 
-            flex-direction: column; 
-        }
-        .menu-link-clean { 
-            display: block; 
-            padding: 16px 10px; 
-            border-bottom: 1px dashed #e0e0e0; 
-            text-decoration: none; 
-            color: var(--ink-dark); 
-            font-weight: bold; 
-            font-size: calc(15px * var(--text-scale)); 
-            transition: 0.2s; 
-        }
-        .menu-link-clean:last-child { 
-            border-bottom: none; 
-        }
-        .menu-link-clean:active { 
-            background: #FFF9E6; 
-            color: var(--pop-pink); 
-            padding-left: 15px; 
-        }
-
-    </style>
+.menu-overlay{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:995;opacity:0;visibility:hidden;transition:.3s ease}
+.menu-overlay.active{opacity:1;visibility:visible}
+.popup-menu{position:fixed;bottom:0;left:0;width:100%;background:#fff;border-radius:20px 20px 0 0;z-index:999;transform:translateY(105%);visibility:hidden;transition:transform .35s ease,visibility .35s;box-shadow:0 -5px 20px rgba(0,0,0,.1);padding-bottom:env(safe-area-inset-bottom)}
+.popup-menu.active{transform:translateY(0);visibility:visible}
+.popup-header{display:flex;justify-content:space-between;align-items:center;padding:15px 20px;border-bottom:1px solid #eee}
+.popup-title{font-size:calc(16px*var(--text-scale));font-weight:bold}
+.close-btn{background:#f0f0f0;border:none;width:30px;height:30px;border-radius:15px;font-weight:bold;color:#555;cursor:pointer}
+.popup-content{padding:5px 20px 25px;display:flex;flex-direction:column}
+.menu-link-clean{display:block;padding:16px 10px;border-bottom:1px dashed #e0e0e0;text-decoration:none;color:var(--ink-dark);font-weight:bold;font-size:calc(15px*var(--text-scale))}
+.menu-link-clean:last-child{border-bottom:none}
+.menu-link-clean:active{background:#FFF9E6;color:var(--pop-pink)}
+</style>
 </head>
 <body>
 
-<!-- === 頂部導覽列 === -->
 <div class="sticky-navbar">
-    <div class="nav-info">
-        <div class="nav-store">東泳記泳裝店</div>
-        <a href="https://maps.app.goo.gl/YkHK24qn1kZsfBn38?g_st=ic" target="_blank" class="nav-loc">卑南鄉溫泉路370號🚗</a>
-    </div>
-    <a href="tel:0910557998" class="btn-call">📞 0910-557-998</a>
+  <div class="nav-info">
+    <div class="nav-store">東泳記泳裝店</div>
+    <a href="https://maps.app.goo.gl/YkHK24qn1kZsfBn38?g_st=ic" target="_blank" class="nav-loc">卑南鄉溫泉路370號🚗</a>
+  </div>
+  <a href="tel:0910557998" class="btn-call">📞 0910-557-998</a>
 </div>
 
 <div class="container">
-    
-    <!-- 📺 電子相簿輪播區塊 -->
-    <div class="slideshow-wrapper">
-        <div class="slideshow-container" id="slideshowArea" title="點擊畫面可暫停/播放">
-            <img src="Images/tyg-1.jpg" class="slide-img active" alt="東遊季">
-            <img src="Images/tyg-2.jpg" class="slide-img" alt="東遊季">
-            <img src="Images/tyg-3.jpg" class="slide-img" alt="東遊季">
-            <img src="Images/tyg-4.jpg" class="slide-img" alt="東遊季">
-            <img src="Images/tyg-5.jpg" class="slide-img" alt="東遊季">
-            <img src="Images/tyg-6.jpg" class="slide-img" alt="東遊季">
-            <img src="Images/tyg-7.jpg" class="slide-img" alt="東遊季">
-            
-            <img src="Images/royal-1.jpg" class="slide-img" alt="知本老爺">
-            <img src="Images/royal-2.jpg" class="slide-img" alt="知本老爺">
-            <img src="Images/royal-3.jpg" class="slide-img" alt="知本老爺">
-            <img src="Images/royal-4.jpg" class="slide-img" alt="知本老爺">
-            <img src="Images/royal-5.jpg" class="slide-img" alt="知本老爺">
-            <img src="Images/royal-6.jpg" class="slide-img" alt="知本老爺">
-            <img src="Images/royal-7.jpg" class="slide-img" alt="知本老爺">
-            <img src="Images/royal-8.jpg" class="slide-img" alt="知本老爺">
-            <img src="Images/royal-9.jpg" class="slide-img" alt="知本老爺">
-
-            <img src="Images/yy-1.jpg" class="slide-img" alt="ㄚㄧㄚ旺">
-            <img src="Images/yy-2.jpg" class="slide-img" alt="ㄚㄧㄚ旺">
-            <img src="Images/yy-3.jpg" class="slide-img" alt="ㄚㄧㄚ旺">
-            <img src="Images/yy-4.jpg" class="slide-img" alt="ㄚㄧㄚ旺">
-
-            <img src="Images/dt-1.jpg" class="slide-img" alt="東台">
-            <img src="Images/dt-2.jpg" class="slide-img" alt="東台">
-            <img src="Images/dt-3.jpg" class="slide-img" alt="東台">
-            <img src="Images/dt-4.jpg" class="slide-img" alt="東台">
-            <img src="Images/dt-5.jpg" class="slide-img" alt="東台">
-            <img src="Images/dt-6.jpg" class="slide-img" alt="東台">
-            <img src="Images/dt-7.jpg" class="slide-img" alt="東台">
-            <img src="Images/dt-8.jpg" class="slide-img" alt="東台">
-            <img src="Images/dt-9.jpg" class="slide-img" alt="東台">
-        </div>
-
-        <div class="slideshow-controls">
-            <button class="control-btn" id="togglePlayBtn">⏸︎ 暫停</button>
-            <button class="control-btn" id="togglePlayBtnPlay" style="display:none;">▶︎ 播放</button>
-            <button class="control-btn" onclick="openFullscreenMode()">⛶ 全螢幕</button>
-        </div>
+  <!-- 電子相簿輪播 -->
+  <div class="slideshow-wrapper">
+    <div class="slideshow-container" id="slideshowArea" title="點擊畫面可暫停/播放"></div>
+    <div class="slideshow-controls">
+      <button class="control-btn" id="togglePlayBtn">⏸︎ 暫停</button>
+      <button class="control-btn" id="togglePlayBtnPlay" style="display:none;">▶︎ 播放</button>
+      <button class="control-btn" onclick="openFullscreenMode()">⛶ 全螢幕</button>
     </div>
+  </div>
 
-    <!-- 📁 各飯店折疊相簿分類區塊 (預設收合) -->
-    <details>
-        <summary>
-            <span>♨️ 東遊季溫泉渡假村相簿</span>
-            <span class="summary-hint">點擊看更多照片 ▼</span>
-        </summary>
-        <div class="gallery-grid">
-            <img src="Images/tyg-1.jpg" class="gallery-thumb" alt="東遊季 1" onclick="openLightbox(this.src)">
-            <img src="Images/tyg-2.jpg" class="gallery-thumb" alt="東遊季 2" onclick="openLightbox(this.src)">
-            <img src="Images/tyg-3.jpg" class="gallery-thumb" alt="東遊季 3" onclick="openLightbox(this.src)">
-            <img src="Images/tyg-4.jpg" class="gallery-thumb" alt="東遊季 4" onclick="openLightbox(this.src)">
-            <img src="Images/tyg-5.jpg" class="gallery-thumb" alt="東遊季 5" onclick="openLightbox(this.src)">
-            <img src="Images/tyg-6.jpg" class="gallery-thumb" alt="東遊季 6" onclick="openLightbox(this.src)">
-            <img src="Images/tyg-7.jpg" class="gallery-thumb" alt="東遊季 7" onclick="openLightbox(this.src)">
-        </div>
-    </details>
-
-    <details>
-        <summary>
-            <span>♨️ 知本老爺酒店相簿</span>
-            <span class="summary-hint">點擊看更多照片 ▼</span>
-        </summary>
-        <div class="gallery-grid">
-            <img src="Images/royal-1.jpg" class="gallery-thumb" alt="老爺 1" onclick="openLightbox(this.src)">
-            <img src="Images/royal-2.jpg" class="gallery-thumb" alt="老爺 2" onclick="openLightbox(this.src)">
-            <img src="Images/royal-3.jpg" class="gallery-thumb" alt="老爺 3" onclick="openLightbox(this.src)">
-            <img src="Images/royal-4.jpg" class="gallery-thumb" alt="老爺 4" onclick="openLightbox(this.src)">
-            <img src="Images/royal-5.jpg" class="gallery-thumb" alt="老爺 5" onclick="openLightbox(this.src)">
-            <img src="Images/royal-6.jpg" class="gallery-thumb" alt="老爺 6" onclick="openLightbox(this.src)">
-            <img src="Images/royal-7.jpg" class="gallery-thumb" alt="老爺 7" onclick="openLightbox(this.src)">
-            <img src="Images/royal-8.jpg" class="gallery-thumb" alt="老爺 8" onclick="openLightbox(this.src)">
-            <img src="Images/royal-9.jpg" class="gallery-thumb" alt="老爺 9" onclick="openLightbox(this.src)">
-        </div>
-    </details>
-
-    <details>
-        <summary>
-            <span>♨️ Y—Y旺溫泉渡假村相簿</span>
-            <span class="summary-hint">點擊看更多照片 ▼</span>
-        </summary>
-        <div class="gallery-grid">
-            <img src="Images/yy-1.jpg" class="gallery-thumb" alt="ㄚㄧㄚ旺 1" onclick="openLightbox(this.src)">
-            <img src="Images/yy-2.jpg" class="gallery-thumb" alt="ㄚㄧㄚ旺 2" onclick="openLightbox(this.src)">
-            <img src="Images/yy-3.jpg" class="gallery-thumb" alt="ㄚㄧㄚ旺 3" onclick="openLightbox(this.src)">
-            <img src="Images/yy-4.jpg" class="gallery-thumb" alt="ㄚㄧㄚ旺 4" onclick="openLightbox(this.src)">
-        </div>
-    </details>
-
-    <details>
-        <summary>
-            <span>♨️ 東台溫泉飯店相簿</span>
-            <span class="summary-hint">點擊看更多照片 ▼</span>
-        </summary>
-        <div class="gallery-grid">
-            <img src="Images/dt-1.jpg" class="gallery-thumb" alt="東台 1" onclick="openLightbox(this.src)">
-            <img src="Images/dt-2.jpg" class="gallery-thumb" alt="東台 2" onclick="openLightbox(this.src)">
-            <img src="Images/dt-3.jpg" class="gallery-thumb" alt="東台 3" onclick="openLightbox(this.src)">
-            <img src="Images/dt-4.jpg" class="gallery-thumb" alt="東台 4" onclick="openLightbox(this.src)">
-            <img src="Images/dt-5.jpg" class="gallery-thumb" alt="東台 5" onclick="openLightbox(this.src)">
-            <img src="Images/dt-6.jpg" class="gallery-thumb" alt="東台 6" onclick="openLightbox(this.src)">
-            <img src="Images/dt-7.jpg" class="gallery-thumb" alt="東台 7" onclick="openLightbox(this.src)">
-            <img src="Images/dt-8.jpg" class="gallery-thumb" alt="東台 8" onclick="openLightbox(this.src)">
-            <img src="Images/dt-9.jpg" class="gallery-thumb" alt="東台 9" onclick="openLightbox(this.src)">
-        </div>
-    </details>
-
+  <!-- 各飯店折疊相簿（由下方 JS 產生） -->
+  <div id="albums"></div>
 </div>
 
-<!-- 🔥 全螢幕輪播展示層 -->
 <div id="fullscreen-overlay">
-    <button id="fs-close-btn" onclick="closeFullscreenMode()">✕</button>
-    <div id="fullscreen-container">
-        <!-- 自動同步載入 -->
-    </div>
+  <button id="fs-close-btn" onclick="closeFullscreenMode()" aria-label="關閉全螢幕">✕</button>
+  <div id="fullscreen-container"></div>
 </div>
 
-<!-- 一般單張放大燈箱 -->
 <div id="lightbox" onclick="closeLightbox()">
-    <button id="lightbox-close">✕</button>
-    <img id="lightbox-img" src="" alt="放大預覽">
+  <button id="lightbox-close" aria-label="關閉">✕</button>
+  <img id="lightbox-img" src="" alt="放大預覽">
 </div>
 
-<!-- ==============================================
-     安全區：把選單跟工具列移到網頁最底下，不會干擾版面
-     ============================================== -->
-
-<!-- === 底部工具列 (主選單置中，3+1+3 對稱排版) === -->
 <div class="font-floater">
-    <!-- 左側：行動與位置 -->
-    <a href="tel:0910557998" title="撥打電話">📞</a>
-    <a href="https://maps.app.goo.gl/YkHK24qn1kZsfBn38?g_st=ic" target="_blank" title="導航">🚗</a>
-    <button onclick="scrollToTop()">🔝</button>
-
-    <!-- 正中間：功能選單 (字體稍微放大一點點，強調核心) -->
-    <button onclick="toggleMenu()" title="選單" style="color: var(--pop-pink); font-weight: 900; font-size: 22px;">☰</button>
-    
-    <!-- 右側：閱讀控制 -->
-    <button onclick="changeFont(-0.1)">A-</button>
-    <button onclick="resetFont()">A</button>
-    <button onclick="changeFont(0.1)">A+</button>
+  <a href="tel:0910557998" title="撥打電話" aria-label="撥打電話">📞</a>
+  <a href="https://maps.app.goo.gl/YkHK24qn1kZsfBn38?g_st=ic" target="_blank" title="導航" aria-label="導航">🚗</a>
+  <button onclick="scrollToTop()" aria-label="回到頂端">🔝</button>
+  <button class="menu-btn" onclick="toggleMenu()" title="選單" aria-label="開啟選單">☰</button>
+  <button onclick="changeFont(-0.1)" aria-label="縮小字體">A-</button>
+  <button onclick="resetFont()" aria-label="還原字體">A</button>
+  <button onclick="changeFont(0.1)" aria-label="放大字體">A+</button>
 </div>
 
-
-<!-- === 彈出式功能選單 === -->
 <div id="menu-overlay" class="menu-overlay" onclick="toggleMenu()"></div>
 <div id="popup-menu" class="popup-menu">
-    <div class="popup-header">
-        <div class="popup-title">✨快速導覽</div>
-        <button class="close-btn" onclick="toggleMenu()">✕</button>
-    </div>
-    <div class="popup-content">
-        <a href="index.html" class="menu-link-clean">🏠 首頁</a>
-        <a href="about.html" class="menu-link-clean">ℹ️ 關於我們</a>
-        <a href="spa.html" class="menu-link-clean">♨️ 關於知本溫泉</a>
-        <a href="2026.html" class="menu-link-clean">📅 臺東近期活動</a>
-    </div>
+  <div class="popup-header">
+    <div class="popup-title">✨快速導覽</div>
+    <button class="close-btn" onclick="toggleMenu()" aria-label="關閉選單">✕</button>
+  </div>
+  <div class="popup-content">
+    <a href="index.html" class="menu-link-clean">🏠 首頁</a>
+    <a href="about.html" class="menu-link-clean">ℹ️ 關於我們</a>
+    <a href="spa.html" class="menu-link-clean">♨️ 關於知本溫泉</a>
+    <a href="2026.html" class="menu-link-clean">📅 2026年末活動倒數</a>
+    <a href="2027.html" class="menu-link-clean">🔮 2027活動預告</a>
+  </div>
 </div>
 
-<!-- === ⚙️ 輪播與滿版展示控制指令碼 === -->
 <script>
-    /* 選單開關功能 */
-    function toggleMenu() {
-        const menu = document.getElementById('popup-menu');
-        const overlay = document.getElementById('menu-overlay');
-        menu.classList.toggle('active');
-        overlay.classList.toggle('active');
-    }
+function toggleMenu(){
+  document.getElementById('popup-menu').classList.toggle('active');
+  document.getElementById('menu-overlay').classList.toggle('active');
+}
+var currentScale=1;
+try{currentScale=parseFloat(localStorage.getItem('userFontScale'))||1}catch(e){}
+function applyFontScale(){
+  document.documentElement.style.setProperty('--text-scale',currentScale);
+  try{localStorage.setItem('userFontScale',currentScale)}catch(e){}
+}
+function changeFont(step){
+  currentScale=Math.min(1.4,Math.max(0.8,Math.round((currentScale+step)*10)/10));
+  applyFontScale();
+}
+function resetFont(){currentScale=1;applyFontScale()}
+function scrollToTop(){window.scrollTo({top:0,behavior:'smooth'})}
+applyFontScale();
+document.querySelectorAll('a[target=_blank]').forEach(function(a){a.rel='noopener'});
 
-    let currentScale = parseFloat(localStorage.getItem('userFontScale')) || 1;
-    function applyFontScale() {
-        document.documentElement.style.setProperty('--text-scale', currentScale);
-        localStorage.setItem('userFontScale', currentScale);
-    }
-    function changeFont(step) {
-        currentScale += step;
-        if (currentScale < 0.8) currentScale = 0.8;
-        if (currentScale > 1.4) currentScale = 1.4;
-        applyFontScale();
-    }
-    function resetFont() {
-        currentScale = 1;
-        applyFontScale();
-    }
-    function scrollToTop() {
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-    }
-    applyFontScale();
+/* ===== 相簿資料：[檔名前綴, 輪播alt, 縮圖alt, 張數, 相簿標題] 要加減照片只改這裡的張數 ===== */
+var SETS=[
+  ['tyg','東遊季','東遊季',7,'♨️ 東遊季溫泉渡假村相簿'],
+  ['royal','知本老爺','老爺',9,'♨️ 知本老爺酒店相簿'],
+  ['yy','ㄚㄧㄚ旺','ㄚㄧㄚ旺',4,'♨️ Y—Y旺溫泉渡假村相簿'],
+  ['dt','東台','東台',9,'♨️ 東台溫泉飯店相簿']
+];
 
-    // 主頁面輪播控制
-    const slides = document.querySelectorAll('.slide-img');
-    let currentIndex = 0;
-    let slideshowInterval = setInterval(nextSlide, 3000);
-    let isPlaying = true;
+/* 折疊相簿：縮圖都用 lazy，收合時不會下載 */
+var albums=document.getElementById('albums');
+var urls=[],slideAlts=[];
+SETS.forEach(function(s){
+  var d=document.createElement('details');
+  d.innerHTML='<summary><span>'+s[4]+'</span><span class="summary-hint">點擊看更多照片 ▼</span></summary><div class="gallery-grid"></div>';
+  var g=d.querySelector('.gallery-grid');
+  for(var n=1;n<=s[3];n++){
+    var src='Images/'+s[0]+'-'+n+'.jpg';
+    urls.push(src);slideAlts.push(s[1]);
+    var im=document.createElement('img');
+    im.src=src;im.className='gallery-thumb';im.alt=s[2]+' '+n;
+    im.loading='lazy';im.decoding='async';im.width=400;im.height=300;
+    im.onclick=function(){openLightbox(this.src)};
+    g.appendChild(im);
+  }
+  albums.appendChild(d);
+});
 
-    function nextSlide() {
-        slides[currentIndex].classList.remove('active');
-        currentIndex = (currentIndex + 1) % slides.length;
-        slides[currentIndex].classList.add('active');
-        
-        if (fsActive) {
-            fsSlides[fsIndex].classList.remove('active');
-            fsIndex = currentIndex;
-            fsSlides[fsIndex].classList.add('active');
-        }
-    }
+/* 主輪播：只載入目前與下一張 */
+var area=document.getElementById('slideshowArea');
+var slides=urls.map(function(u,i){
+  var im=document.createElement('img');
+  im.className='slide-img'+(i===0?' active':'');
+  im.alt=slideAlts[i];im.decoding='async';
+  im.dataset.src=u;
+  area.appendChild(im);
+  return im;
+});
+function ensure(list,i){
+  var im=list[i%list.length];
+  if(im&&!im.src)im.src=im.dataset.src;
+}
+ensure(slides,0);ensure(slides,1);
 
-    const slideshowArea = document.getElementById('slideshowArea');
-    const pauseBtn = document.getElementById('togglePlayBtn');
-    const playBtn = document.getElementById('togglePlayBtnPlay');
+var currentIndex=0,isPlaying=true,slideshowInterval=null;
+var fsActive=false,fsSlides=[],fsIndex=0;
 
-    function togglePlay() {
-        if (isPlaying) {
-            clearInterval(slideshowInterval);
-            isPlaying = false;
-            pauseBtn.style.display = 'none';
-            playBtn.style.display = 'inline-flex';
-        } else {
-            slideshowInterval = setInterval(nextSlide, 3000);
-            isPlaying = true;
-            playBtn.style.display = 'none';
-            pauseBtn.style.display = 'inline-flex';
-        }
-    }
+function nextSlide(){
+  if(document.hidden)return;
+  slides[currentIndex].classList.remove('active');
+  currentIndex=(currentIndex+1)%slides.length;
+  ensure(slides,currentIndex);ensure(slides,currentIndex+1);
+  slides[currentIndex].classList.add('active');
+  if(fsActive)fsShow(currentIndex);
+}
+function startShow(){clearInterval(slideshowInterval);slideshowInterval=setInterval(nextSlide,3000)}
+startShow();
 
-    pauseBtn.addEventListener('click', togglePlay);
-    playBtn.addEventListener('click', togglePlay);
-    slideshowArea.addEventListener('click', function(e) {
-        if (e.target.tagName !== 'BUTTON') { togglePlay(); }
+var pauseBtn=document.getElementById('togglePlayBtn'),playBtn=document.getElementById('togglePlayBtnPlay');
+function togglePlay(){
+  if(isPlaying){
+    clearInterval(slideshowInterval);isPlaying=false;
+    pauseBtn.style.display='none';playBtn.style.display='inline-flex';
+  }else{
+    startShow();isPlaying=true;
+    playBtn.style.display='none';pauseBtn.style.display='inline-flex';
+  }
+}
+pauseBtn.addEventListener('click',togglePlay);
+playBtn.addEventListener('click',togglePlay);
+area.addEventListener('click',togglePlay);
+
+/* 全螢幕：開啟時才建立，同樣只載入目前與下一張 */
+function fsShow(i){
+  fsIndex=i;
+  fsSlides.forEach(function(s,k){s.classList.toggle('active',k===i)});
+  ensure(fsSlides,i);ensure(fsSlides,i+1);
+}
+function openFullscreenMode(){
+  var box=document.getElementById('fullscreen-container');
+  if(!fsSlides.length){
+    fsSlides=urls.map(function(u){
+      var im=document.createElement('img');
+      im.className='fs-slide';im.dataset.src=u;im.decoding='async';
+      box.appendChild(im);
+      return im;
     });
+  }
+  document.getElementById('fullscreen-overlay').style.display='flex';
+  fsActive=true;
+  fsShow(currentIndex);
+}
+function closeFullscreenMode(){
+  document.getElementById('fullscreen-overlay').style.display='none';
+  fsActive=false;
+}
 
-    // 滿版輪播模式
-    let fsActive = false;
-    let fsIndex = 0;
-    const fsContainer = document.getElementById('fullscreen-container');
-    
-    slides.forEach((img, idx) => {
-        const fsImg = document.createElement('img');
-        fsImg.src = img.src;
-        fsImg.className = 'fs-slide' + (idx === 0 ? ' active' : '');
-        fsContainer.appendChild(fsImg);
-    });
-    const fsSlides = fsContainer.querySelectorAll('.fs-slide');
-
-    function openFullscreenMode() {
-        const overlay = document.getElementById('fullscreen-overlay');
-        fsIndex = currentIndex;
-        fsSlides.forEach((s, i) => {
-            if (i === fsIndex) s.classList.add('active');
-            else s.classList.remove('active');
-        });
-        overlay.style.display = 'flex';
-        fsActive = true;
-    }
-
-    function closeFullscreenMode() {
-        document.getElementById('fullscreen-overlay').style.display = 'none';
-        fsActive = false;
-    }
-
-    // 燈箱放大功能
-    function openLightbox(imgSrc) {
-        const lightbox = document.getElementById('lightbox');
-        document.getElementById('lightbox-img').src = imgSrc;
-        lightbox.style.display = 'flex';
-    }
-
-    function closeLightbox() {
-        document.getElementById('lightbox').style.display = 'none';
-    }
+/* 燈箱 */
+function openLightbox(src){
+  document.getElementById('lightbox-img').src=src;
+  document.getElementById('lightbox').style.display='flex';
+}
+function closeLightbox(){document.getElementById('lightbox').style.display='none'}
+document.addEventListener('keydown',function(e){
+  if(e.key==='Escape'){closeLightbox();closeFullscreenMode()}
+});
 </script>
-<!-- 隱藏的 Hits 計數器 (用來計算真實網頁瀏覽量) -->
-<img src="<img src="https://hits.sh/cyc7925.github.io/taitung-poster/gallery.html.svg" style="display:none;" alt="Hits">" style="display:none;" alt="Hits">
+<script src="track.js" defer></script>
 </body>
 </html>
