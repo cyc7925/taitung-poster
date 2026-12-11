@@ -35,16 +35,18 @@ body{margin:0;padding:0;background:#e0f2f1;font-family:'PingFang TC','Microsoft 
 .phone a,.address a{color:inherit;text-decoration:none;display:block;font-weight:bold}
 .section-title{position:absolute;top:51mm;left:0;width:100%;text-align:center;font-family:'Noto Sans TC',sans-serif!important;font-weight:700!important;font-size:22pt;color:#003366;background:transparent;text-shadow:-1.5px -1.5px 1px rgba(255,255,255,.8),1.5px -1.5px 1px rgba(255,255,255,.8),-1.5px 1.5px 1px rgba(255,255,255,.8),1.5px 1.5px 1px rgba(255,255,255,.8),0 3px 6px rgba(0,0,0,.25);letter-spacing:1px}
 .a4-page{height:297mm;overflow:hidden}
-.list{margin-top:16mm;padding:0 6mm}
-.ev{display:flex;gap:6mm;align-items:flex-start;margin-bottom:6.5mm}
-.dt{width:38mm;flex-shrink:0;font-family:'Noto Sans TC',sans-serif;font-weight:900;font-size:23pt;line-height:1;color:#6a1b9a;text-shadow:-1.5px -1.5px 1px rgba(255,255,255,.9),1.5px -1.5px 1px rgba(255,255,255,.9),-1.5px 1.5px 1px rgba(255,255,255,.9),1.5px 1.5px 1px rgba(255,255,255,.9)}
-.dt small{display:block;font-size:12pt;font-weight:700;margin-top:1.5mm;color:#8e24aa}
-.tx{flex:1;text-shadow:-1px -1px 1px rgba(255,255,255,.95),1px -1px 1px rgba(255,255,255,.95),-1px 1px 1px rgba(255,255,255,.95),1px 1px 1px rgba(255,255,255,.95),0 0 8px rgba(255,255,255,.9)}
-.nm{font-family:'Noto Sans TC',sans-serif;font-weight:900;font-size:16pt;line-height:1.25;color:#0d2b4e}
-.ds{font-size:10.5pt;line-height:1.5;color:#1f3b57;font-weight:500;margin-top:1mm}
-.lc{font-size:10.5pt;font-weight:700;color:#01579b;margin-top:1mm}
-.posters{position:absolute;left:12mm;right:12mm;bottom:70mm;display:flex;gap:3mm}
-.posters img{flex:1;min-width:0;width:100%;height:auto;border-radius:7px;box-shadow:0 3px 9px rgba(0,0,0,.22);display:block}
+.list{margin-top:15mm;padding:0 8mm}
+.ev{display:flex;gap:5mm;align-items:center;padding:3.2mm 0;border-bottom:1.5px dashed rgba(1,87,155,.38)}
+.ev:last-child{border-bottom:none}
+.tx{flex:1;min-width:0;text-shadow:-1px -1px 1px rgba(255,255,255,.95),1px -1px 1px rgba(255,255,255,.95),-1px 1px 1px rgba(255,255,255,.95),1px 1px 1px rgba(255,255,255,.95),0 0 8px rgba(255,255,255,.9)}
+.hd{display:flex;align-items:baseline;flex-wrap:wrap;column-gap:3mm}
+.dt{font-family:'Noto Sans TC',sans-serif;font-weight:900;font-size:20pt;line-height:1.1;color:#6a1b9a}
+.dt small{font-size:11pt;font-weight:700;color:#8e24aa;margin-left:1mm}
+.nm{font-family:'Noto Sans TC',sans-serif;font-weight:900;font-size:15pt;line-height:1.25;color:#0d2b4e}
+.ds{font-size:10pt;line-height:1.5;color:#1f3b57;font-weight:500;margin-top:1mm}
+.lc{font-size:10pt;font-weight:700;color:#01579b;margin-top:1mm}
+.ph{width:46mm;flex-shrink:0}
+.ph img{width:100%;height:auto;display:block;border-radius:7px;box-shadow:0 3px 9px rgba(0,0,0,.22)}
 </style>
 </head>
 <body>
@@ -63,47 +65,40 @@ body{margin:0;padding:0;background:#e0f2f1;font-family:'PingFang TC','Microsoft 
   <div class="list">
 
     <div class="ev">
-      <div class="dt">12/5</div>
       <div class="tx">
-        <div class="nm">🚴‍♂️2026馬到成功 達人帶路</div>
+        <div class="hd"><div class="dt">12/5</div><div class="nm">🚴‍♂️2026馬到成功 達人帶路</div></div>
         <div class="ds">達人市集與音樂 11:00~17:00（免費）<br>手作體驗 14:00魚皮畫／16:00石頭彩繪（免費，需報名）<br>電輔車小旅行（報名費$990）</div>
         <div class="lc">📍成功鎮海濱公園　⏰09:00~17:00</div>
       </div>
+      <div class="ph"><img src="https://www.eastcoast-nsa.gov.tw/image/92472/1024x768" alt="2026馬到成功達人帶路"></div>
     </div>
 
     <div class="ev">
-      <div class="dt">12/11–12</div>
       <div class="tx">
-        <div class="nm">🌿2026台東香草生活節</div>
+        <div class="hd"><div class="dt">12/11–12</div><div class="nm">🌿2026台東香草生活節</div></div>
         <div class="ds">香草市集、手作體驗、森林舞台、風味課程<br>早鳥9折PASS：12/6(日) 20:00前線上登錄</div>
         <div class="lc">📍鐵花步道旁草坪　⏰15:00~21:00</div>
       </div>
+      <div class="ph"><img src="https://tour.taitung.gov.tw/image/57456/1024x768" alt="2026台東香草生活節"></div>
     </div>
 
     <div class="ev">
-      <div class="dt">12/20</div>
       <div class="tx">
-        <div class="nm">🌊聲之海境 冬日音樂會</div>
+        <div class="hd"><div class="dt">12/20</div><div class="nm">🌊聲之海境 冬日音樂會</div></div>
         <div class="ds">臺東大學管樂社鉅獻，結合電繪投影與情緒燈光的90分鐘管樂饗宴</div>
         <div class="lc">📍臺東就藝會1F小劇場　⏰14:30開始</div>
       </div>
     </div>
 
     <div class="ev">
-      <div class="dt">12/31<small>→ 1/1</small></div>
       <div class="tx">
-        <div class="nm">🎉2027台東跨年晚會－東漂去旅行</div>
+        <div class="hd"><div class="dt">12/31<small>→1/1</small></div><div class="nm">🎉2027台東跨年晚會－東漂去旅行</div></div>
         <div class="ds">12/31 17:30 – 1/1 01:00 戶外萬人大合唱（免費入場）<br>🎵告五人（台東獨家50分）、徐佳瑩、蔡健雅、彭佳慧、韋禮安、滅火器<br>🔥K-POP 韓流偶像壓軸，近期揭曉</div>
         <div class="lc">📍台東市國際地標</div>
       </div>
+      <div class="ph"><img src="https://tour.taitung.gov.tw/image/57158/1024x768" alt="2027台東跨年晚會"></div>
     </div>
 
-  </div>
-
-  <div class="posters">
-    <img src="https://www.eastcoast-nsa.gov.tw/image/92472/1024x768" alt="2026馬到成功達人帶路">
-    <img src="https://tour.taitung.gov.tw/image/57456/1024x768" alt="2026台東香草生活節">
-    <img src="https://tour.taitung.gov.tw/image/57158/1024x768" alt="2027台東跨年晚會">
   </div>
 </div>
 <script src="track.js" defer></script>
